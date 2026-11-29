@@ -12,6 +12,7 @@ from src.dashboard_presentation import (
     COMMUNITY_MODE, COST_MODE, MODES, POOLING, DIRECTION, default_weights,
     comparison_table, current_warnings, score_contributions, small_sample_messages,
     period_grid, trend_figure, recent_provider_rows, channel_period_details, quarter_label,
+    pricing_caveats,
 )
 from src.load_data import load_data, load_preparation_metadata
 from src.load_relevance import load_relevance, validate_relevance
@@ -188,7 +189,7 @@ def provider_table(rows):
         raw_table(rows)
 
 
-def show_results(results):
+def show_results(results, source_quotes):
     m = results.metadata
     st.subheader('Saved analysis')
     names = [d.destination_name for d in m.resolved_destinations]
@@ -210,6 +211,8 @@ def show_results(results):
     counts[1].metric('Eligible cost quotes', int(results.corridor_summary.observations.sum()))
     counts[2].metric('Non-transparent quotes', int(results.corridor_summary.non_transparent_quotes.sum()))
     st.caption('Historical sampled services, not customers, transaction volumes, or market shares. Non-transparent and missing costs are excluded from cost medians, not from disclosure denominators.')
+    for message in pricing_caveats(results, source_quotes):
+        st.warning(message)
     if m.matching_row_count == 0:
         st.info('No matching quotes for these receiving countries and periods. Choose another selection and Update analysis; no cost or score is available.')
     else:
@@ -430,7 +433,7 @@ def main():
     if session.last_successful_results is not None and session.current_run_valid:
         if not current:
             st.warning('Selected controls or evidence differ from the displayed results. Update analysis to apply them; export is blocked until the results match.')
-        show_results(session.last_successful_results)
+        show_results(session.last_successful_results, session.quotes)
     else:
         st.info('Choose settings, then click Update analysis to display results.')
     st.subheader('Offline HTML briefing')

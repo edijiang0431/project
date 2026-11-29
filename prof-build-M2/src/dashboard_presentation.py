@@ -90,6 +90,41 @@ def small_sample_messages(results, threshold=5):
             for r in results.channel_summary.itertuples() if 0 < r.observations <= threshold]
 
 
+def pricing_caveats(results, source_quotes, reference_gap=0.04):
+    """Summarize unusual published values beside the selected analysis."""
+    messages = []
+    details = results.provider_details
+    for country, rows in details.groupby('receiving_country', sort=True):
+        negative = rows.loc[rows.total_cost_pct.lt(0)]
+        if not negative.empty:
+            lowest = negative.loc[negative.total_cost_pct.idxmin()]
+            messages.append(
+                f'{country}: {len(negative)} of {len(rows)} selected historical quotes have a negative '
+                f'total cost. Lowest: {lowest.total_cost_pct:.2f}% (service {lowest.service_id}, '
+                f'{quarter_label(lowest.reporting_period)}). Check the original quote and current terms '
+                'before treating a negative value as an available saving.'
+            )
+
+    selected = source_quotes.loc[source_quotes.id.isin(details.service_id)]
+    rate_field = 'cc1_lcu_fx_rate' if results.metadata.transfer_amount_usd == 200 else 'cc2_lcu_fx_rate'
+    for (country, period), rows in selected.groupby(['destination_name', 'period'], sort=True):
+        references = rows.inter_lcu_bank_fx.dropna().unique()
+        rates = rows[rate_field].dropna()
+        if len(references) != 1 or rates.empty:
+            continue
+        reference = float(references[0])
+        highest = float(rates.max())
+        if reference > 0 and highest > 0 and (reference - highest) / reference >= reference_gap:
+            messages.append(
+                f'{country}, {quarter_label(period)}: the published reference exchange rate is '
+                f'{reference:g}, at least {reference_gap:.0%} above every reported provider rate '
+                f'(highest {highest:g}; {len(rates)} quotes with rates). This reference affects '
+                'exchange-rate margins and cost comparisons. Check the source rates before using '
+                'the result to compare providers.'
+            )
+    return messages
+
+
 def period_grid(results):
     """Calendar positions for display only, including explicitly classified gaps."""
     m = results.metadata
