@@ -189,7 +189,7 @@ def provider_table(rows):
         raw_table(rows)
 
 
-def show_results(results, source_quotes):
+def show_results(results):
     m = results.metadata
     st.subheader('Saved analysis')
     names = [d.destination_name for d in m.resolved_destinations]
@@ -211,7 +211,7 @@ def show_results(results, source_quotes):
     counts[1].metric('Eligible cost quotes', int(results.corridor_summary.observations.sum()))
     counts[2].metric('Non-transparent quotes', int(results.corridor_summary.non_transparent_quotes.sum()))
     st.caption('Historical sampled services, not customers, transaction volumes, or market shares. Non-transparent and missing costs are excluded from cost medians, not from disclosure denominators.')
-    for message in pricing_caveats(results, source_quotes):
+    for message in pricing_caveats(results):
         st.warning(message)
     if m.matching_row_count == 0:
         st.info('No matching quotes for these receiving countries and periods. Choose another selection and Update analysis; no cost or score is available.')
@@ -433,7 +433,7 @@ def main():
     if session.last_successful_results is not None and session.current_run_valid:
         if not current:
             st.warning('Selected controls or evidence differ from the displayed results. Update analysis to apply them; export is blocked until the results match.')
-        show_results(session.last_successful_results, session.quotes)
+        show_results(session.last_successful_results)
     else:
         st.info('Choose settings, then click Update analysis to display results.')
     st.subheader('Offline HTML briefing')

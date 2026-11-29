@@ -10,7 +10,7 @@ from src.dashboard_workflow import DashboardSession
 from src.load_data import load_data, load_preparation_metadata
 
 
-def test_real_mexico_negative_quote_and_bangladesh_reference_gap():
+def test_real_mexico_negative_quote_without_reference_rate_warning():
     path = Path(__file__).resolve().parents[1] / 'data' / 'rpw_usa_clean.csv.gz'
     preparation = load_preparation_metadata(str(path) + '.validation.json', path)
     quotes = load_data(path, preparation)
@@ -19,10 +19,10 @@ def test_real_mexico_negative_quote_and_bangladesh_reference_gap():
         pd.DataFrame(columns=RELEVANCE),
     )
 
-    messages = pricing_caveats(results, quotes)
+    messages = pricing_caveats(results)
 
     assert any('Mexico' in message and '-2.44%' in message and '1212256148' in message for message in messages)
-    assert any('Bangladesh' in message and '127' in message and '121.6' in message for message in messages)
+    assert not any('Bangladesh' in message for message in messages)
 
 
 def test_dashboard_displays_caveats_with_selected_results():
@@ -39,4 +39,4 @@ def test_dashboard_displays_caveats_with_selected_results():
     assert not app.exception
     warning_text = ' '.join(item.value for item in app.warning)
     assert 'Mexico' in warning_text and '-2.44%' in warning_text
-    assert 'Bangladesh' in warning_text and '121.6' in warning_text
+    assert 'published reference exchange rate' not in warning_text
