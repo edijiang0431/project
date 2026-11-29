@@ -314,7 +314,9 @@ def show_results(results):
                 plt.close(figure)
         with providers:
             st.caption(f'Historical sampled quotes: all {m.matching_row_count} matching service rows are accessible. Initial order: most recent selected quarter, collection date, then provider/country/service ID. Search and sort affect only this table; complete exports retain all matching rows.')
-            query = st.text_input('Search provider evidence', placeholder='Provider, receiving country, quarter or service ID', key='provider_search')
+            query = st.text_input('Search provider evidence', placeholder='e.g. MoneyGram 2025 Q3',
+                                  help='Every term must match the provider, destination, quarter, or service ID.',
+                                  key='provider_search')
             sort = st.selectbox('Provider table ordering', ['Most recent selected records', 'Total cost (%)', 'Transfer fee', 'FX margin (%)', 'Provider'], key='provider_sort')
             ascending = st.checkbox('Ascending order for the selected field', key='provider_ascending')
             with st.expander('Optional provider-table numeric filters'):

@@ -215,12 +215,17 @@ def trend_figure(results, metric='cost', scale='Start at zero'):
 def recent_provider_rows(results, query='', sort='Most recent selected records', ascending=False, filters=None, keep_unavailable=True):
     from .evidence_summaries import filter_service_rows
     df = filter_service_rows(results.provider_details, filters, keep_unavailable)
-    if query.strip():
-        mask = pd.Series(False, index=df.index)
-        for col in ['provider', 'receiving_country', 'service_id', 'reporting_period']:
-            mask |= df[col].astype(str).str.contains(query.strip(), case=False, regex=False, na=False)
-        mask |= df.reporting_period.map(quarter_label).str.contains(query.strip(), case=False, regex=False, na=False)
-        df = df.loc[mask].copy()
+    terms = query.split()
+    if terms:
+        search_fields = df[['provider', 'receiving_country', 'service_id', 'reporting_period']].astype('string')
+        search_fields['quarter_label'] = df.reporting_period.map(quarter_label)
+        matches = pd.Series(True, index=df.index)
+        for term in terms:
+            term_matches = search_fields.apply(
+                lambda field: field.str.contains(term, case=False, regex=False, na=False)
+            )
+            matches &= term_matches.any(axis=1)
+        df = df.loc[matches].copy()
     fields = {'Total cost (%)': 'total_cost_pct', 'Transfer fee': 'transfer_fee', 'FX margin (%)': 'exchange_rate_margin', 'Provider': 'provider'}
     if sort in fields:
         return df.sort_values([fields[sort], 'reporting_period', 'collection_date', 'service_id'], ascending=[ascending, False, False, True], na_position='last', kind='stable')
