@@ -42,3 +42,18 @@ def test_provider_numeric_sorting_both_directions_missing_last():
             actual = recent_provider_rows(results, sort=field, ascending=ascending)
             assert actual.provider.tolist() == expected
     pd.testing.assert_frame_equal(details, before)
+
+
+def test_provider_search_matches_terms_across_fields():
+    details = pd.DataFrame({
+        "provider": ["MoneyGram", "MoneyGram", "Other Provider"],
+        "service_id": ["1212255489", "earlier-quote", "other-provider"],
+        "receiving_country": ["Mexico"] * 3,
+        "reporting_period": ["2025_3Q", "2025_1Q", "2025_3Q"],
+        "collection_date": pd.to_datetime(["2025-08-20", "2025-02-03", "2025-08-20"]),
+    })
+    results = SimpleNamespace(provider_details=details)
+
+    for query in ("MoneyGram 2025 Q3", "2025 Q3  moneygram MEXICO", "MoneyGram 1212255489"):
+        actual = recent_provider_rows(results, query=query)
+        assert actual.service_id.tolist() == ["1212255489"], query
