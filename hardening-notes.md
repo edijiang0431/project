@@ -452,3 +452,104 @@ Professor p.7 explicitly does **not** require responses to additional peer-only 
 - The first normal push was rejected (fetch first), because Kanishk independently pushed 0a9dfd3c50fcbc0f5a47a3832ded107f947b1083 during this audit. Fetched and inspected its actual diff: only .gitattributes and my-contribution-kanishk.md, no app/test/data/validation changes. Rebased the single local notes-only audit commit onto that remote tip without conflict or force-push. Existing conclusions about unchanged application code and pending R5 remain applicable.
 - Inspected the new contribution record's relevant sections: it preserves R1 before-fix failures, missing-payout display correction and historical local-browser/export checks. This supports fixed-bug test history, but is not a current main-result calculation-mutation matrix or final-live evidence. Do not confuse its instructional median example with a performed R6 experiment.
 - New .gitattributes explicitly marks `/my-contribution-kanishk.md export-ignore`. Preserve that teammate's choice and work. The personal log is available in Git but excluded from a normal git archive/GitHub source ZIP; any final response/validation claim needing its evidence must carry the relevant evidence in a submitted deliverable or other included artifact. Do not rely on an excluded personal record to satisfy R6/R7/R10. The audit's own difference from the fetched integration tip remains hardening-notes.md only.
+
+## R6 scoped implementation — quarterly median regression (2026-12-01 PST)
+
+- Read AGENTS.md and the latest notes, including ef2c96e's requirements/results inventory, before editing. Initial checkout was clean on integration/module13-team at ef2c96e61b3c6593fd076164f46b2c85b4402c7f. Fetched origin before work and again after verification; both times HEAD versus origin/integration/module13-team was 0/0. Preserved Kanishk's concurrent 0a9dfd3 contribution record and export-ignore attribute; no teammate work was discarded.
+- The user explicitly chose the method and reason: a deliberately skewed small dataset, exercised through the actual app quarterly-result path, should distinguish median from mean and prevent recurrence of the R6 failure. Scope here is one regression plus its actual deliberate-error evidence. No production calculation change was needed or made in the working checkout.
+- Inspected tests/test_calculation.py::test_pooled_and_order (skew protects pooled corridor median), test_amount_consistency.py and test_selection_workflow.py (quarter groups of two, whose mean equals median), the R2 presentation tests, DashboardSession.analyze and calculate_summaries/measure_groups. Existing coverage did not adequately assert skewed, independently expected quarterly medians across multiple quarters, so the new test is not a duplicate of an adequate quarterly oracle.
+
+## R6 quarterly regression — fixture, assertions and main result protected
+
+- Added only `prof-build-M2/tests/test_quarterly_median.py`, function `test_quarterly_median_uses_each_quarters_eligible_quotes`, parameterized into two collected cases. It calls DashboardSession.analyze with MEX, USD200, Cost & disclosure and both 2024_1Q/2024_2Q, which invokes the same calculate_summaries result construction used by the Streamlit app.
+- Synthetic eligible cost percentages: Q1 `[1, 1, 9]` -> independently known median **1**, mean **11/3**; Q2 `[10, 10, 20, 80]` -> median **15**, mean **30**. The seven eligible rows pooled together have median **10**, wrong for either quarterly point. Expectations are literal arithmetic, not computed by app helpers or copied from observed results. Both odd/even eligible counts are protected, with randomized input order.
+- Each quarter adds one transparent missing cost and one non-transparent cost of1000. Assertions verify exactly two unique quarter rows for MEX,11 matching quotes overall; Q1 eligible3/total5/flagged1/disclosure1/5; Q2 eligible4/total6/flagged1/disclosure1/6; and each quarter's median. Missing/non-transparent costs must not enter either median, and a pooled value cannot satisfy either median assertion. All earlier assertions were retained unchanged throughout the demonstration; no existing test was weakened or edited.
+- Main-results inventory connection: directly protects **E1**, the built-in per-quarter cost medians and their observation counts underlying Elena's historical-trend interpretation, against the professor's specific quarterly mean substitution. It protects the shared quarterly aggregation semantics, not a fresh original-workbook check of Elena's actual4.620/4.715/4.485 values. It does not implement the case-only E2/E3 profile/sensitivity calculations. This is **partial R6 coverage**; it does not close R6.1 for every main result or update validation Part4.
+
+## R6 quarterly regression — passing correct-code check
+
+Commands ran from `work/project/prof-build-M2` using the existing locked uv environment (CPython3.14.7). Environment: PYTHONUTF8=1, PYTHONDONTWRITEBYTECODE=1, UV_CACHE_DIR set to the task's work/uv-cache, TEMP/TMP to the task's work directory. No dependency/lockfile change.
+
+```text
+uv run pytest -q -p no:cacheprovider tests/test_quarterly_median.py --basetemp ../../pytest-r6-correct
+..                                                                       [100%]
+2 passed in 0.43s
+Correct-code pytest exit: 0
+```
+
+Full command output was retained in task-local `work/r6-correct.txt`; the above is the actual output, not an expected result.
+
+## R6 deliberate-error check — isolated production mutation and actual failures
+
+- Created a fresh **temporary copy**, not a linked/shared working checkout, outside the Git repository at the task's `work/r6-quarterly-mean`. From the correct repository root ran `git archive --format=zip --output=../r6-quarterly-baseline.zip HEAD prof-build-M2`, extracted that archive into the fresh directory, then copied the new test into its tests directory. No .venv/data preparation or R5 implementation was duplicated. Tests used the original environment's Python executable with the isolated prof-build-M2 as current directory and pytest's configured pythonpath `.`.
+- Before mutation, printed/import-checked src.calculate_summaries.__file__: it resolved inside `work/r6-quarterly-mean/prof-build-M2/src/calculate_summaries.py`, not the real checkout. Main and isolated production-file SHA-256 matched `317aab581163d6df65c6318cc7f0e4e1a2bf11d375fc9b6906cf4dddbd6aa33f`. Ran the new test in that isolated baseline: **2 passed in0.46s**, establishing a working import/environment before the fault.
+- Changed exactly one line in the isolated **production** measure_groups aggregation, so only the actual quarterly-result calculation uses mean. Corridor/channel aggregation remained median. Reproduction diff (never applied to the working branch):
+
+```diff
+-        median_total_cost=('_eligible_cost','median'), observations=('_eligible_cost','count'),
++        median_total_cost=('_eligible_cost','mean' if 'reporting_period' in extra else 'median'), observations=('_eligible_cost','count'),
+```
+
+From `work/r6-quarterly-mean/prof-build-M2`, the actual command was:
+
+```text
+../../project/prof-build-M2/.venv/Scripts/python.exe -B -m pytest -q -p no:cacheprovider tests/test_quarterly_median.py --basetemp ../../pytest-r6-mutant
+```
+
+The captured output in task-local `work/r6-mutant.txt` contained these actual assertion excerpts (fixture/source echo omitted here):
+
+```text
+FF                                                                       [100%]
+__ test_quarterly_median_uses_each_quarters_eligible_quotes[2024_1Q-1.0-3-5] __
+>       assert point.median_total_cost == pytest.approx(expected_median)
+E       assert np.float64(3.6666666666666665) == 1.0 ± 1.0e-06
+E         comparison failed
+E         Obtained: 3.6666666666666665
+E         Expected: 1.0 ± 1.0e-06
+tests\test_quarterly_median.py:56: AssertionError
+
+_ test_quarterly_median_uses_each_quarters_eligible_quotes[2024_2Q-15.0-4-6] __
+>       assert point.median_total_cost == pytest.approx(expected_median)
+E       assert np.float64(30.0) == 15.0 ± 1.5e-05
+E         comparison failed
+E         Obtained: 30.0
+E         Expected: 15.0 ± 1.5e-05
+tests\test_quarterly_median.py:56: AssertionError
+
+FAILED tests/test_quarterly_median.py::test_quarterly_median_uses_each_quarters_eligible_quotes[2024_1Q-1.0-3-5]
+FAILED tests/test_quarterly_median.py::test_quarterly_median_uses_each_quarters_eligible_quotes[2024_2Q-15.0-4-6]
+2 failed in 0.56s
+Mutant pytest exit: 1
+```
+
+Both cases reached the final median-value assertion after passing the counts, flags, grouping and metadata assertions. The obtained numbers are exactly the introduced means. There was no import, fixture, collection or environment error. The orchestration checked pytest's exit was1 (the intended test-failure code); it did not reinterpret a crash as successful fault detection.
+
+## R6 mutation disposal and final correct-code verification
+
+- Discarded the intentional source edit by overwriting **only the temporary copy's** calculate_summaries.py with the untouched production file from the real checkout. The baseline ZIP already contains correct code. Rechecked main/restored temporary source hashes: both equal the original317aab58... hash above. `git diff --exit-code HEAD -- prof-build-M2/src prof-build-M2/streamlit_app.py prof-build-M2/uv.lock prof-build-M2/pyproject.toml` returned0; the real working branch's production median was never changed.
+- From the restored temporary prof-build-M2 ran the same Python/pytest command with `--basetemp ../../pytest-r6-restored`. Actual output retained in `work/r6-restored.txt`:
+
+```text
+..                                                                       [100%]
+2 passed in 0.43s
+Restored-isolation pytest exit: 0
+```
+
+- Staged the new test before the complete run, so it is part of the tracked test inventory. Ran the documented full pytest suite once on final correct code, from the main prof-build-M2 with the environment above:
+
+```text
+uv run pytest -q --basetemp ../../pytest-r6-full
+........................................................................ [ 48%]
+........................................................................ [ 96%]
+......                                                                   [100%]
+150 passed in 51.21s
+Full suite pytest exit: 0
+```
+
+- Full output retained at task-local `work/r6-full.txt`. The prior148 tests plus the two new parameter cases pass. `git diff --check`/staged whitespace check passed. Reviewed the final diff: only the new regression and appended evidence notes are intended for commit; production code, old tests, PDFs, validation documents, screenshots, .gitattributes and teammate contribution record are unchanged by this task. Historical earlier test counts remain historical, not overwritten.
+
+## R6 status after this task — partial evidence, remaining work
+
+- The scoped quarterly median task now has correct-code pass -> isolated production quarterly-mean failure -> restored-code pass -> full150-test pass evidence. This supersedes F0 **only for E1's quarterly median-versus-mean calculation mechanism**. Counts are asserted but no separate deliberate denominator/count mutation was demonstrated. Do not claim all E1 sensitivity/real-source values, all main results, or R6.1 fully complete.
+- Remaining deliberate-error matrix includes default/pooled medians and exclusions, basket/filter scope, scoring/reference/ACS calculations, channel dollar gaps, ranking membership/order, payout/provider mappings, fees/components, case-only profile/starting-window analyses and paired-schedule calculations, as relevant to inventory D1/D2,E2/E3,W1,C1,L1/L2,I1/I2,A1 and any adopted N1/video results. Existing passing tests and source-reported peer experiments remain useful starting points, not replacements for actual current submitted failure evidence.
+- Original-workbook verification remains **R5 in progress externally; branch and evidence pending**; synthetic arithmetic here neither duplicates nor certifies it. No R9/R10 implementation, final report or PDF update in this task. Transfer the scoped R6 evidence into final Part4 only in a separately authorized document task; final-live screenshots/video and release requirements remain open. No intentional error is staged/committed, no shared-branch merge or deployment is included.
