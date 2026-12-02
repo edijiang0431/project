@@ -1014,3 +1014,98 @@ Compared with b5e2115: calculation/workflow/presentation-formula/export/renderin
 Local companion behavior is verified as described. Remaining limitations/checks: the retained interactive grid still has its known raw-precision/blank-missing-cell accessibility behavior; users must opt into its readable companion. Grid-header sorts and companion sorts are deliberately independent. Wide tables require horizontal navigation; semantic DOM/keyboard inspection is not screen-reader certification. Perform actual assistive-technology testing and final-live keyboard/table/page/caution/download checks after authorized deployment. Fresh native CSV file capture in this run was unconfirmed as stated. No further product decision was needed to implement the selected companion approach.
 
 Final diff review: staged only the five scoped files named above; `git diff --cached --check` passed. Confirmed the provider producer already masks non-transparent costs/margins to missing values before either view receives them, so missing-last sorting also respects that eligibility boundary. Existing tests and R6/R10 evidence files are unstaged/unchanged. Stopped the local test server created for this task after the final browser checks. No intentional calculation error, generated CSV, scratch probe or unrelated file is included in the commit.
+
+## Module 13 HTML briefing consistency check
+
+- Started from a clean checkout of `integration/module13-team` at `eefba24` and worked on local branch `fix/module13-export-reference`. Reviewed the repository rules, change requests, prior hardening findings and export/dashboard tests. The standalone professor and peer feedback PDFs cited above were unavailable in this environment. Their requirement summaries in these notes supplied the feedback context.
+- The dashboard guards export against pending analytical changes and sends the saved results to the briefing writer. The writer renders the saved selection and complete provider evidence into standalone HTML with embedded static figures. View-only search and sorting are independent of that export.
+- Generated a briefing for Mexico and Cuba, 2025 Q3, USD 200, Cost & disclosure, with cost weight 0.6 and disclosure weight 0.4. Before the fix it omitted the negative-total-cost warning and both of Cuba's four-quote median cautions. Its comparison table displayed Mexico's score as 0.188759 while the readable dashboard comparison displayed 0.188758782 for the same saved result.
+- Reused the dashboard's selected-quote warning, pooled and grouped-quarterly warnings, and readable comparison formatter in the shared HTML renderer. Small samples and quarters with zero eligible costs get separate lists near their results. On regeneration, the three missing warnings appeared and Mexico's displayed score matched the dashboard at 0.188758782. The same renderer also serves the notebook preview. Full-precision tables and chart data continue to use the saved result fields.
+
+## Module 13 historical exchange-rate reference check
+
+- The preparation schema reads the World Bank RPW workbook's `inter lcu bank fx`, both basket-specific provider rates and both published margins as numeric fields. The app selects the published margin and total-cost columns for the active basket and masks them for undisclosed rates. Scoring separately normalizes published total-cost medians across the USA-origin corridor reference set. The app uses no external historical-rate feed at runtime. The World Bank describes RPW as a historical price snapshot and names FXC Intelligence as its underlying data provider. [RPW methodology](https://remittanceprices.worldbank.org/methodology) · [About RPW](https://remittanceprices.worldbank.org/about-remittance-prices-worldwide)
+- Compared published margins with the diagnostic formula `100 * (1 - provider_rate / interbank_rate)` on transparent prepared rows with positive rates and a nonmissing published margin. Of 29,519 USD 200 rows, 29,377 agreed within 0.02 percentage points (142 outside). Of 28,976 USD 500 rows, 28,975 agreed within that tolerance (one outside). This arithmetic assumes compatible units and quoting direction. For example, Eritrea service 620163864 lists 1 and 16.1 for the two USD 200 rate inputs and a published 1% margin. Substituting the implied −1,510% would require evidence that the rate fields are directly comparable and correct.
+- All 46 Mexico quotes in 2025 Q3 spanned nine collection dates and 21 benchmark values. The retired 4% warning in `fc26537` assumed a single reference in the group, so it would skip this selection. For service 1212256148 the recorded reference of 18.6635 and provider rate of 19.1181 imply about −2.44%, matching the published margin. Service 1212255632's rates (18.8125 and 18.6687) imply about 0.76%, also matching the published margin. Both records' benchmark, provider rates and margins agree with the same-named local workbook. That workbook has SHA-256 `02e7ec01e461d027e4c805413839e3378f58366d2660cfeadfff140db288cf82`; preparation metadata records `f1d7265b1856d61812c158d3d03fae686dbff58735deabe016a6bfe23482d2a8`. Limit the workbook check to these spot comparisons. The exact archived preparation source and the cause of the outliers remain unverified.
+- Kept published values and existing scoring formulas. Any replacement benchmark or anomaly warning requires a decision about comparable rate units and evidence for the flagging rule. The earlier reference-rate warning remains retired.
+
+## Module 13 export and exchange-rate regression checks
+
+- Used the locked project environment with Python UTF-8 mode and pytest temporary directories under the workspace. Baseline suite passed 186 tests. After the HTML change, 44 targeted integration, dashboard, pricing, small-sample and payout tests passed.
+- Added two tests in `prof-build-M2/tests/test_export_consistency.py`. One verifies warnings in their relevant sections, separate zero-count quarters, summary precision, complete provider records and preservation of all saved frames. The other verifies that altering the raw benchmark and provider-rate fields does not replace the published margin or cost.
+- The new test file passed both tests in 8.31 seconds. The complete suite passed 188 tests in 175.61 seconds. Run from `prof-build-M2` in the locked environment with `PYTHONUTF8=1`: `python -B -m pytest -q -p no:cacheprovider --basetemp ../../pytest-final`. This evidence covers the local checkout and actual generated HTML files. TODO: Verify the download on the final hosted version.
+
+### Suggested response-letter wording
+
+We extended the dashboard's negative-cost and small-sample cautions to the offline HTML briefing. We verified the repair with the Mexico and Cuba 2025 Q3 USD 200 selection and automated checks for warning placement, summary precision and exported provider rows. We identified the historical reference fields in the RPW workbook format and spot-matched two records against a local workbook whose checksum differs from the recorded preparation source. The app continues to use the published margins and costs. Regression tests verify that changing raw rate inputs leaves the saved results identical for both baskets. The final local suite passed all 189 tests. Verification of the final hosted download is pending.
+
+## Module 13 review of the export and reference-rate work
+
+- Fetched `integration/module13-team`. The fetched tip, the remote-tracking ref and the local branch base all resolved to `eefba24b44a9d8bde093f7cb4967541cdaabfe86`. The upstream commit range and file diff were empty. No upstream overlap was present at that tip.
+- Reviewed the patch and obtained a separate fresh-context review under AGENTS.md. The renderer reuses the saved-results warning helpers and readable comparison formatter. Comparing the saved before/after HTML for Mexico and Cuba, 2025 Q3, USD 200, showed identical embedded chart images and 11 of 12 identical data tables. The only changed data table was the readable corridor comparison. The exported provider table contained 50 actual body rows. Calculation, scoring, preparation, workflow and source data files matched the fetched base.
+- Independently reproduced the prepared-data rate diagnostics above. The separate reviewer also changed the raw benchmark and both provider-rate fields for the real Mexico/Cuba selection and confirmed exact equality for all saved result tables on both baskets. The added automated rate test covers USD 200. The new HTML test checks the displayed provider count and nonmutation of saved frames. Direct HTML inspection supplied the actual row count for the real-data sample.
+- For final response-letter wording, specify that the review identified the RPW workbook fields and spot-matched two rows against a local workbook with a different checksum. TODO: Exact preparation-source provenance, the cause of rate discrepancies, the standalone feedback PDFs and the final hosted download remain unverified.
+- Reran the full suite from `prof-build-M2` with `PYTHONUTF8=1` in the locked environment: `python -B -m pytest -q -p no:cacheprovider --basetemp ../../pytest-review-confirm`. All 188 tests passed in 174.19 seconds. The review edited only these notes. No existing tests were edited, and nothing was staged, merged, committed or pushed.
+
+## Module 13 final regression evidence
+
+- Parameterized the rate regression for USD 200 and USD 500. Each case supplies a deliberately inconsistent raw benchmark and basket-specific provider rate, then compares every saved result frame with the original run.
+- Parsed the HTML provider table and compared all six actual rows, in order, against the saved service IDs, provider names, quarters, payout methods and total costs. This detects missing, duplicated or reordered rows even if the displayed count is correct. The fixture also verifies escaped provider text and the presentation of a missing total cost.
+- The focused run passed all three cases in 8.41 seconds. The full suite passed 189 tests in 174.51 seconds using the locked environment with `PYTHONUTF8=1` from `prof-build-M2`: `python -B -m pytest -q -p no:cacheprovider --basetemp ../../pytest-strengthened-final`. `git diff --check` passed.
+
+## Integration review: export/reference contribution (2026-12-02)
+
+### Reviewed merge and accepted changes
+
+Started clean at integration/module13-team eefba24b44a9d8bde093f7cb4967541cdaabfe86. Fetched source fix/module13-export-reference, which resolves to 86f1f435687ae42b2e45f00a2a7805b7fddad43e (Edison Jiang). Inspected the patch and applied `git merge --no-ff --no-commit 86f1f435687ae42b2e45f00a2a7805b7fddad43e`: no conflicts. A subsequent fetch confirmed unchanged tips and integration HEAD/upstream 0/0. Preserve attribution through the merge parent, and preserve both branches' existing notes. The current integration request authorizes accepting the previously deferred HTML-caution extension.
+
+Accepted shared-renderer saved-result negative-cost cautions, nearby pooled corridor small-sample cautions, grouped quarterly small-sample lists and separate zero-eligible-quarter explanations. Corridor summary presentation now shares the R9 readable formatter/adaptive score precision. Provider records remain complete, including identifiers and payout methods. Notebook preview uses the same renderer. No reference-rate runtime logic/warning changed or was restored; that investigation adds documentation and dependency regression coverage. The dashboard-display changes are two docstrings.
+
+Calculation/scoring/weights/data/preparation/workflow/dependency files, accessible companion implementation, R9 startup, Elena R10 verifier and R6 tests/evidence are unchanged. Integrated code/tests match source 86f1f43; only this notes section extends it. Existing R6 mutations and R10 archive evidence remain applicable and were not needlessly repeated. Their regressions remain in the full suite.
+
+### Actual saved-result exports and browser checks
+
+Used actual DashboardSession/export/rendering paths. Parsed real provider body rows and compared ordered IDs, providers, quarters, payout methods and numerical costs against saved evidence. All saved result frames remained exactly equal after export.
+
+| Selection | Saved/exported rows | Expected and observed |
+| --- | ---: | --- |
+| Mexico, 2025 Q3, USD 200 | 46/46 | Median 4.485%; negative warning 2/46, minimum Walmart2World service 1212256148, 2025 Q3, -2.44%. No pooled/quarterly tiny warning; existing Other/unknown-channel two-quote caution remains. |
+| Cuba, 2025 Q3, USD 200 | 4/4 | Median 7.75%; four-quote pooled caution beside comparison and grouped Cuba 2025 Q3 (4) caution beside quarterly results. No negative warning. |
+| Eritrea, 2016 Q2, USD 200 | 3/3 | Median 5.25%; pooled/quarterly three-quote cautions. Rate-outlier service 620163864 retains published margin 1% and total cost 6%; no retired reference warning restored. |
+| Brazil, 2025 Q3, USD 200 | 32/32 | Median 4.89%; no selected negative, pooled, quarterly or channel tiny-group warning (Internet 26/Counter 6). |
+
+Compared against the baseline renderer from eefba24 for each selection: both embedded chart PNGs identical; 11 of 12 data tables identical, with only readable corridor-comparison presentation changed (13 tables including selection/provenance metadata). An initial Philippines candidate for a no-warning case had a legitimate existing two-quote channel caution. The scratch assertion expecting none failed; selected Brazil instead. No app defect was inferred, test weakened or warning suppressed.
+
+Interactive checks used the integrated local Streamlit app, not public deployment. Fresh-session default Mexico results and negative warning appeared automatically. Keyboard Space opened the companion; semantic cells included Mexico, 4.485, 46, 0/46 (0%), 0.20973198, Available. Provider search `MoneyGram 2025 Q3` showed three rows. Clicking Create HTML briefing generated a new actual file; parsing it confirmed all 46 saved rows, payout information, Walmart ID, negative warning and Showing 46 of 46. View-only search therefore did not truncate the briefing. This confirms browser-triggered creation, not a newly completed native download or final-host check. Browser inspection of generated Cuba/Mexico/Eritrea/Brazil files confirmed nearby warnings and published outlier values. No actual screen reader was used. Automated stale-result/export guards and companion tests passed; not every workflow was manually repeated.
+
+Scratch commands from repository root: `prof-build-M2/.venv/Scripts/python.exe -B ../review_export_reference.py` and `prof-build-M2/.venv/Scripts/python.exe -B ../review_export_reference_normal.py`. First run completed the first three case comparisons before the Philippines scratch assumption failed; second completed Brazil and diagnostics with all assertions passing. Actual generated HTML copies are in task outputs/export-reference-review-86f1f43; scratch scripts are outside tracked deliverables. Local servers were stopped after testing. No historical screenshots/final reports changed.
+
+### Reference investigation: independently reproduced and still open
+
+Reproduced the prepared-data diagnostic `100*(1-provider_rate/interbank_rate)` on positive-rate, transparent rows with published margins. USD 200: 29,519 eligible, 29,377 within 0.02 percentage points, 142 outside; USD 500: 28,976 eligible, 28,975 within tolerance, one outside. Mexico's 46 records span nine collection dates and 21 benchmark values. The retired single-reference heuristic is unsuitable for that selection. These diagnostics assume compatible units/direction; they do not establish benchmark correctness or identify which field is wrong. Eritrea's raw 1 versus 16.1 implies -1510% under that assumption, whereas published margin is 1%; source/units/provenance remain unresolved.
+
+For all four real selections and both baskets, in-memory raw benchmark/provider-rate perturbations to 20/15 left every saved result frame exactly unchanged. New parametrized tests likewise protect the published-cost/margin path. This demonstrates calculation dependency, not original-workbook accuracy. The historical FX reference is distinct from the unchanged shared USA-corridor cost-normalization reference used for scores.
+
+Prepared CSV SHA-256 remains fe8d6f2921450494ca27ff9503e50e1d24f53934af1bc4bddb02566bac205910. Teammate reports two Mexico row spot-matches against local workbook SHA-256 02e7ec01e461d027e4c805413839e3378f58366d2660cfeadfff140db288cf82, while preparation metadata expects f1d7265b1856d61812c158d3d03fae686dbff58735deabe016a6bfe23482d2a8. The workbook is not supplied by this patch; this integration review did not independently repeat that spot-match. Exact archived-source provenance, rate units/direction and outlier causes remain open. Official RPW methodology/about pages support historical snapshot/provider context, not row-level benchmark validation. No replacement benchmark or anomaly threshold was chosen.
+
+### Commands and actual test results
+
+From prof-build-M2 with existing uv/.venv, PYTHONUTF8=1, PYTHONDONTWRITEBYTECODE=1, task-work UV_CACHE_DIR and TEMP/TMP:
+
+```text
+uv run pytest -q -p no:cacheprovider tests/test_export_consistency.py tests/test_recipient_payout.py tests/test_small_sample_cautions.py tests/test_pricing_caveats.py tests/test_accessible_tables.py tests/test_r9_display.py --basetemp ../../pytest-export-integration-focused
+47 passed in 56.88s
+
+uv run pytest -q --basetemp ../../pytest-export-integration-full
+189 passed in 164.48s (0:02:44)
+```
+
+Both exited 0. Full correct-code suite ran once on final merged source; no code/test edits followed. Three added cases protect local warning placement, grouped/zero-count distinctions, summary precision, complete ordered provider rows with escaping/payout/missing cost, saved-frame preservation and both-basket independence from raw rates. Existing assertions were not weakened. A notes-append attempt using the unavailable Windows `python` alias failed before writing; retried through PowerShell. This tooling failure is unrelated to app/test results.
+
+### Separate remaining statuses
+
+- Export cautions: implemented and verified locally in complete saved-result HTML. Final hosted create/download/open checks and final-report reconciliation remain pending authorized deployment/document work; screenshots remain historical.
+- Reference-rate concern: investigated, still open. Require exact-source provenance and comparable unit/date evidence before selecting corrections or flags. Published values/formulas unchanged.
+- R5: this patch does not deliver or complete original-publisher verification. Review the separate teammate branch, accepted source provenance, script and run evidence when available. Prepared-data diagnostics are not R5 verification.
+- R7: concrete consistency, tiny-group and data-problem evidence is strengthened; this does not complete all five hardening categories or final validation/final-live documentation. Preserve the category inventory and prior findings.
+- R6/R10/R9/accessibility evidence preserved; previous report-wording/final-live/assistive-technology limitations remain. No shared-branch merge, deployment, PDF/report/screenshot edit or unrelated repair is included.
