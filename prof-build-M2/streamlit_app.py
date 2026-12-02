@@ -8,6 +8,7 @@ import streamlit as st
 
 from src.contracts import CHANNELS, RELEVANCE, ScoringWeights, period_key
 from src.dashboard_workflow import DashboardSession
+from src.accessible_tables import companion
 from src.dashboard_display import display_table, comparison_display, number
 from src.dashboard_presentation import (
     COMMUNITY_MODE, COST_MODE, MODES, POOLING, DIRECTION, default_weights,
@@ -31,13 +32,14 @@ EVIDENCE = ROOT / 'inputs' / 'community_relevance.csv'
 ACS_EVIDENCE = ROOT / 'inputs' / 'acs_b05006_la.csv'
 
 
-def table(data, undisclosed=None):
+def table(data, name, undisclosed=None, scope="Saved analysis results; selections shown under Saved analysis apply.", cautions=()):
     """Only displayed text is rounded; numeric sorting and CSV retain precision."""
     styled = display_table(data, undisclosed)
     # All selected provider rows remain accessible, including large pooled views.
     with pd.option_context('styler.render.max_elements', max(262144, data.size),
                            'styler.render.max_rows', None, 'styler.render.max_columns', None):
         st.dataframe(styled, hide_index=True, width='stretch')
+    companion(data, name, scope, cautions, undisclosed)
 
 
 def evidence_controls(session):
@@ -57,7 +59,7 @@ def evidence_controls(session):
                 st.caption('Scoring rule: rating = 5 × country estimate / ALL county foreign-born residents. The composite divides by 5, so its community input is that population share. This is a design choice, not a Census rating. Evidence date is retrieval date; the survey covers 2020–2024. Uncertainty is shown but is not propagated into the score.')
                 if details.margin_of_error.ge(details.population_estimate).any():
                     st.warning('Some population estimates have a margin of error as large as or larger than the estimate. Their small differences do not provide firm evidence for ranking communities; review the uncertainty before using the score.')
-                table(details[['destination_name', 'acs_category', 'population_estimate', 'margin_of_error', 'county_foreign_born_total', 'county_total_margin_of_error', 'match_status']])
+                table(details[['destination_name', 'acs_category', 'population_estimate', 'margin_of_error', 'county_foreign_born_total', 'county_total_margin_of_error', 'match_status']], 'ACS evidence preview', scope='Optional population evidence preview; loading and Update analysis are required to apply it.')
                 st.download_button('Download ACS evidence details', raw, file_name=ACS_EVIDENCE.name, mime='text/csv', key='acs_details', on_click='ignore')
             elif source == 'Project CSV':
                 exists = EVIDENCE.exists()
@@ -81,7 +83,7 @@ def evidence_controls(session):
                 if preview.empty:
                     st.info('This CSV has a header but no evidence rows. No ratings will be inferred; community relevance remains unavailable.')
                 else:
-                    table(preview.head(10))
+                    table(preview.head(10), 'Community CSV preview', scope='First ten CSV preview rows only; these are not necessarily applied to saved results.')
             except (ValueError, UnicodeError) as exc:
                 st.error(f'CSV preview could not be read: {exc}')
         if 'relevance' not in st.session_state:
@@ -126,12 +128,12 @@ def evidence_controls(session):
     return ready
 
 
-def raw_table(data):
+def raw_table(data, name, cautions=(), scope="Saved analysis technical values; technical identifiers remain available."):
     if data.empty:
         st.info('No rows for this view. No values have been substituted for missing evidence.')
         return
     st.caption('Display values are rounded; numeric sorting and table CSV downloads retain stored precision. Missing values are unavailable, not zero. Technical identifiers remain available.')
-    table(data)
+    table(data, name, cautions=cautions, scope=scope)
 
 
 def period_summary_text(results):
@@ -143,7 +145,7 @@ def period_summary_text(results):
     return f'{first} to {last} | {len(m.resolved_periods)} selected survey quarters; {observed} observed with matching quotes'
 
 
-def provider_table(rows):
+def provider_table(rows, name, cautions=()):
     if rows.empty:
         st.info('No historical sampled quotes match this view-only search or drill-down. The saved analysis is unchanged.')
         return
@@ -155,9 +157,9 @@ def provider_table(rows):
     # Formatting helper preserves original eligibility and labels undisclosed cost/margin.
     display = out[visible + ['transparent', 'access_point']].copy()
     st.caption(PAYOUT_NOTE)
-    table(display.drop(columns=['transparent', 'access_point']), undisclosed=display.transparent.eq('no'))
+    table(display.drop(columns=['transparent', 'access_point']), name, undisclosed=display.transparent.eq('no'), cautions=cautions, scope='Current view-only provider search/filter or channel drill-down rows from the saved analysis. Complete HTML briefings retain all saved provider rows. ' + PAYOUT_NOTE)
     with st.expander('Technical identifiers and stored provider values'):
-        raw_table(rows)
+        raw_table(rows, name + ' technical values', cautions=cautions, scope='The same current view-only provider rows, including stored identifiers and the transfer basket. Full saved briefings retain all rows.')
 
 
 def show_results(results):
@@ -182,7 +184,10 @@ def show_results(results):
     counts[1].metric('Eligible cost quotes', f'{int(results.corridor_summary.observations.sum()):,}')
     counts[2].metric('Non-transparent quotes', f'{int(results.corridor_summary.non_transparent_quotes.sum()):,}')
     st.caption('Historical sampled services, not customers, transaction volumes, or market shares. Non-transparent and missing costs are excluded from cost medians, not from disclosure denominators.')
-    for message in pricing_caveats(results):
+    negative_cautions = tuple(pricing_caveats(results))
+    pooled_cautions = (COST_SAMPLE_CAUTION, *cost_sample_messages(results, 'ranking'), *negative_cautions)
+    channel_cautions = (COST_SAMPLE_CAUTION, *small_sample_messages(results), *negative_cautions)
+    for message in negative_cautions:
         st.warning(message)
     if m.matching_row_count == 0:
         st.info('No matching quotes for these receiving countries and periods. Choose another selection and Update analysis; no cost or score is available.')
@@ -190,7 +195,7 @@ def show_results(results):
         summary, trends, channels, fees, providers = st.tabs(['Corridor comparison', 'Survey quarters', 'Channels', 'Fees and FX margins', 'Provider evidence'])
         with summary:
             st.caption('Pooled actual costs and counts come first. Missing scores do not erase descriptive price evidence.')
-            table(comparison_display(results))
+            table(comparison_display(results), 'Corridor comparison', cautions=pooled_cautions)
             st.caption(COST_SAMPLE_CAUTION)
             ranking_cautions = cost_sample_messages(results, 'ranking')
             if ranking_cautions:
@@ -207,8 +212,8 @@ def show_results(results):
                 st.write('Contribution = applicable weight times component. A missing zero-weight component contributes zero but its component value stays unavailable. Positive-weight missing components leave the total score unavailable.')
                 st.write('Relative cost uses all available USA-origin corridors for the selected periods and basket, before displayed-country filtering. At least two valid reference medians are required. Equal medians normalize to zero; actual costs are unchanged.')
                 st.write(vars(m.cost_reference) if m.cost_reference is not None else 'Reference metadata unavailable.')
-                raw_table(score_contributions(results))
-                raw_table(results.corridor_summary)
+                raw_table(score_contributions(results), 'Score contributions', cautions=pooled_cautions)
+                raw_table(results.corridor_summary, 'Corridor calculated fields', cautions=pooled_cautions)
         with trends:
             st.caption(POOLING)
             if m.calendar_window:
@@ -231,7 +236,12 @@ def show_results(results):
                 st.info('No eligible cost quotes; no median is available for:\n\n' + '\n'.join('- ' + message for message in zero_cost_quarters))
             st.subheader('Usable-cost coverage for the selected basket')
             st.caption('Eligible costs / all matching quotes. Transparent quotes with missing costs are separate from non-transparent exclusions. Missing surveys and zero-quote selections have unavailable coverage.')
-            table(cost_coverage(results))
+            quarter_cautions = (COST_SAMPLE_CAUTION, *negative_cautions)
+            if trend_cautions:
+                quarter_cautions += (QUARTERLY_COST_SAMPLE_CAUTION + '\n\n' + '\n'.join('- ' + message for message in trend_cautions),)
+            if zero_cost_quarters:
+                quarter_cautions += ('No eligible cost quotes; no median is available for:\n' + '\n'.join(zero_cost_quarters),)
+            table(cost_coverage(results), 'Usable-cost coverage', cautions=quarter_cautions)
             st.caption('Hover for country, quarter, actual median cost percentage and eligible quote count. One observed point does not establish a trend.')
             st.subheader('Disclosure trend')
             st.caption('Flagged quotes / all matching quotes, displayed as a percentage. A zero means no sampled quote was flagged; it is not proof about every service in the market.')
@@ -240,8 +250,8 @@ def show_results(results):
             with st.expander('Quarter-by-quarter values and gap classifications'):
                 display = grid.copy()
                 display['Non-transparent share (%)'] = 100 * display.pop('Disclosure share')
-                table(display.drop(columns=['Code', 'Period']))
-                raw_table(results.period_summary)
+                table(display.drop(columns=['Code', 'Period']), 'Quarterly values and gaps', cautions=quarter_cautions)
+                raw_table(results.period_summary, 'Quarterly calculated fields', cautions=quarter_cautions)
         with channels:
             st.caption('Internet-only, Counter-only, Mixed and Other/unknown remain separate. These are different sampled services and periods; comparisons do not show that switching causes savings or identify a best channel.')
             with st.expander('Internet-access discussion checklist'):
@@ -252,10 +262,10 @@ def show_results(results):
             channel_display = results.channel_summary[columns].copy()
             channel_display['non_transparent_quote_share'] *= 100
             channel_display = channel_display.rename(columns={'non_transparent_quote_share': 'Non-transparent quotes (%)'})
-            table(channel_display)
+            table(channel_display, 'Channel comparison', cautions=channel_cautions)
             st.subheader('Channel median difference in dollars')
             st.caption('Counter-only minus Internet-only, in percentage points and USD-equivalent dollars for the selected basket. Positive means counter services have the higher median; this is not guaranteed individual savings.')
-            table(channel_cost_comparison(results))
+            table(channel_cost_comparison(results), 'Channel median differences', cautions=channel_cautions)
             for message in small_sample_messages(results):
                 st.warning(message)
             with st.expander('Channel period and provider details (view-only drill-down)'):
@@ -267,15 +277,15 @@ def show_results(results):
                     st.info('No observations for this channel and receiving country in the saved selection. No median is fabricated.')
                 else:
                     details['reporting_period'] = details.reporting_period.map(quarter_label)
-                    table(details)
-                    provider_table(rows)
+                    table(details, 'Channel quarterly details', cautions=channel_cautions, scope='Current view-only channel/country drill-down from the saved analysis.')
+                    provider_table(rows, 'Channel provider evidence', cautions=negative_cautions)
         with fees:
             st.caption('Transfer fees are in the stated fee currency; exchange-rate margins are percentages. Each has its own eligible observation count. Separately calculated medians cannot simply be added to reproduce median total cost, even after converting units.')
-            table(results.fee_summary)
-            table(results.fx_margin_summary)
+            table(results.fee_summary, 'Transfer fee medians', cautions=negative_cautions)
+            table(results.fx_margin_summary, 'Exchange-rate margin medians', cautions=negative_cautions)
             st.subheader('Visible-fee distribution')
             st.caption('Transparent nonmissing fees only, grouped by actual currency. Zero visible fee is not zero total cost. Box plots describe sampled services, not customer usage.')
-            table(fee_distribution(results))
+            table(fee_distribution(results), 'Visible-fee distribution', cautions=negative_cautions)
             for figure in fee_distribution_figures(results):
                 st.pyplot(figure)
                 plt.close(figure)
@@ -301,7 +311,7 @@ def show_results(results):
                 rows = results.provider_details.iloc[:0].copy()
             st.caption('Dollar breakdown: FX margin (%) × selected USD-equivalent basket / 100; component total adds the USD fee. Full precision is retained. Published totals remain visible and may differ slightly due to source rounding. No non-USD fee conversion is assumed; unknown components stay unavailable.')
             st.caption(f'Showing {len(rows):,} of {m.matching_row_count:,} matching quotes. Missing costs are unavailable, not free. Row order is not a recommendation.')
-            provider_table(rows)
+            provider_table(rows, 'Provider evidence', cautions=negative_cautions)
     with st.expander('Complete executed settings'):
         st.write({'Origin': 'USA', 'Scoring mode': m.scoring_mode,
                   'Requested destinations': list(m.requested_destination_codes) or 'All available',
@@ -313,7 +323,7 @@ def show_results(results):
     with st.expander('Community evidence applied to displayed results'):
         st.caption('This is the executed evidence snapshot. A newly chosen upload or loaded CSV is not applied until Update analysis succeeds.')
         if m.validated_relevance_snapshot:
-            raw_table(pd.DataFrame([vars(r) for r in m.validated_relevance_snapshot]))
+            raw_table(pd.DataFrame([vars(r) for r in m.validated_relevance_snapshot]), 'Applied community evidence')
         else:
             st.info('No community evidence was applied. Descriptive costs and disclosure remain available; a positive community weight requires complete documented evidence for a composite score.')
         if m.scoring_mode == COST_MODE:

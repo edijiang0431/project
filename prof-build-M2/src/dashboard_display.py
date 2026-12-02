@@ -87,8 +87,8 @@ def number(value, decimals=3, trim=True):
     return text.lstrip('-') if value == 0 else text
 
 
-def display_table(data, undisclosed=None):
-    """Styler keeps numeric Arrow/CSV values and sorting separate from display text."""
+def _display_parts(data, undisclosed=None):
+    """Shared precision/labels for the grid and explicitly readable cell text."""
     out = data.copy(deep=True)
     formatters = {}
     for col in out:
@@ -107,16 +107,41 @@ def display_table(data, undisclosed=None):
                 formatters[col] = lambda value: number(value * 100)
             else:
                 formatters[col] = lambda value, d=decimals, trim=col not in MONEY: number(value, d, trim)
-    style = out.style.format(formatters, na_rep='Unavailable')
+    indices, columns = [], []
     if undisclosed is not None:
         columns = [c for c in ('total_cost_pct', 'exchange_rate_margin') if c in out]
         indices = out.index[undisclosed.reindex(out.index, fill_value=False)]
         if columns and len(indices):
             # These are unavailable by eligibility; retain NaN in numeric downloads.
             out.loc[indices, columns] = float('nan')
-            style.format(na_rep='Unknown: non-transparent', subset=pd.IndexSlice[indices, columns])
-    out.rename(columns={c: LABELS.get(c, c.replace('_', ' ').capitalize() if '_' in c else c) for c in out}, inplace=True)
+    labels = {c: column_label(c) for c in out}
+    out.rename(columns=labels, inplace=True)
+    return out, {labels[c]: f for c, f in formatters.items()}, indices, [labels[c] for c in columns]
+
+
+def column_label(column):
+    return LABELS.get(column, column.replace('_', ' ').capitalize() if '_' in column else column)
+
+
+def display_table(data, undisclosed=None):
+    """Styler keeps numeric Arrow/CSV values and sorting separate from display text."""
+    out, formatters, indices, columns = _display_parts(data, undisclosed)
+    style = out.style.format(formatters, na_rep='Unavailable')
+    if len(indices) and columns:
+        style.format(na_rep='Unknown: non-transparent', subset=pd.IndexSlice[indices, columns])
     return style
+
+
+def readable_frame(data, positions, undisclosed=None):
+    """Format only the requested rows, choosing score precision over the full view."""
+    out, formatters, indices, columns = _display_parts(data, undisclosed)
+    out = out.iloc[list(positions)].copy()
+    for column in out:
+        formatter = formatters.get(column, str)
+        out[column] = out[column].map(lambda value: 'Unavailable' if pd.isna(value) else formatter(value))
+        if column in columns:
+            out.loc[out.index.isin(indices), column] = 'Unknown: non-transparent'
+    return out
 
 
 def comparison_display(results):
