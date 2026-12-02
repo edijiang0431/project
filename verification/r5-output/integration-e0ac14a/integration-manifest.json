@@ -1,0 +1,27 @@
+{
+  "analysis_base_commit": "e0ac14ac0617d1b921019619c7fa443deb2f77d7",
+  "r5_merge_parent": "34455962fc2230beee08af89244ee06cf0500d4c",
+  "earlier_comparisons": 20741,
+  "integrated_comparisons": 23935,
+  "failures": 0,
+  "all_earlier_metric_keys_retained": true,
+  "all_common_independent_values_identical": true,
+  "common_app_representation_differences": 236,
+  "maximum_common_app_absolute_difference": "1E-14",
+  "comparison_tolerance": "1e-9",
+  "additional_pickup_method_comparisons": 3194,
+  "additional_comparisons_by_selection": {
+    "All USA corridors | Q3 2025 | USD 200 | Community + ACS": 1010,
+    "All USA corridors | Q3 2025 | USD 200 | Cost & disclosure": 1010,
+    "All USA corridors | Q3 2025 | USD 500 | Cost & disclosure": 1010,
+    "Mexico | Q1 2017 | USD 200 | exclusion check": 26,
+    "Mexico | latest four calendar quarters | USD 200": 138
+  },
+  "files_sha256": {
+    "numeric-representation-differences.csv": "7f61cb9a7566455131513a0660aac308b12c8a5b3e3e946a9aaccefe19856b6b",
+    "original-number-comparisons.csv": "3426e444330337cca5e38edfb05144a0318fc648b7f0ed275e8236858322b101",
+    "original-number-output.txt": "c2edf0226f760536a2218e4e0233a339049f1080f487b5049bd4a2e69387e4c8",
+    "original-number-summary.json": "df1c1498a1f1ead7409405cce09e50d85c718e52cdb857c5e244d4d91a35433b",
+    "source-provenance.json": "b0d4891dc6ba17db2a6178d3700d5dfec7a5bae86c29c763860626e9ff9d8ec2"
+  }
+}

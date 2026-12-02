@@ -52,3 +52,15 @@ Credit: Remittance Prices Worldwide, World Bank Group, CC BY 4.0. Adaptation inc
 - Viewing access must allow anyone with the link without signing in; the repository can remain private.
 
 See [implementation notes](MVP_CHANGE_REQUESTS.md), [change requests](change-requests.md) and [detailed app instructions](prof-build-M2/README.md).
+
+## Final-project original-data verification (R5)
+
+After the setup above, run from `prof-build-M2`:
+
+```text
+uv run python ../verification/check_original_workbook.py --download
+```
+
+This downloads the pinned original World Bank Q3 2025 workbook only if absent, preserves it unchanged in `data/raw/`, computes independent expectations from original rows, and compares them with the app. An existing original can be supplied with `--workbook PATH`. It works from an extracted ZIP without Git history and exits nonzero on disagreement. The source provenance, full side-by-side comparison ledger and output are saved in `verification/r5-output/`; validation Section 3.9 describes the scope. This is a verification command, not a prerequisite for dashboard startup.
+
+The preserved Section 3.9 output records the teammate's MVP-branch run (20,741 comparisons). The integration run passed 23,935 comparisons, including recipient-payout checks. See the [R5 integration evidence and remaining coverage gaps](verification/r5-output/integration-e0ac14a/README.md). Passing comparisons do not establish complete coverage of every final main result or resolve the source-data anomalies. Use a separate `--output-dir` when preserving historical run evidence.

@@ -1,0 +1,511 @@
+{
+  "local_references": 84,
+  "failed": [],
+  "checks": [
+    {
+      "source": "README.md",
+      "target": "validation.pdf",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "README.md",
+      "target": "MVP_CHANGE_REQUESTS.md",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "README.md",
+      "target": "change-requests.md",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "README.md",
+      "target": "prof-build-M2/README.md",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "README.md",
+      "target": "verification/r5-output/integration-e0ac14a/README.md",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "00-vision.md",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "cases/ana/ana-mexico-workshop-final.md",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "cases/elena/elena-remittance-trends-final.md",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "cases/jiayi/Jiayi_Liu_Module11_Individual_Case_CR-14.pdf",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "cases/ana-cash-pickup/ana-mexico-remittance-final.md",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "cases/lea/case-lea-remittance.pdf",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "cases/elena/elena-remittance-trends-final.md",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "prof-build-M2/README.md",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "cases/ana/ana-mexico-workshop-final.md",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "prof-build-M2/streamlit_app.py",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "cases/jiayi/Jiayi_Liu_Module11_Individual_Case_CR-14.pdf",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "prof-build-M2/src/dashboard_presentation.py",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "data_overview_wb-remittance-prices.md",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "prof-build-M2/src/calculate_summaries.py",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "prof-build-M2/src/dashboard_workflow.py",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "prof-build-M2/src/acs_evidence.py",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "prof-build-M2/src/dashboard_workflow.py",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "cases/elena/elena-remittance-trends-final.md",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "one-shot-prompt.md",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "auxiliary.md",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "change-requests.md",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "one-shot-prompt.md",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "cases/elena/screenshots/elena-mexico-analysis-summary.jpg",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "cases/elena/screenshots/elena-mexico-chart-coverage.jpg",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "cases/elena/screenshots/elena-mexico-coverage.jpg",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "cases/elena/screenshots/elena-mexico-quarterly-values.jpg",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "cases/elena/screenshots/elena-mexico-settings.jpg",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "cases/elena/screenshots/elena-mexico-provenance.jpg",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "verification/screenshots/r41/case-2.2-figure-1.png",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "verification/screenshots/r41/case-2.2-figure-2.png",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "cases/ana-cash-pickup/screenshots/ana-overview.png",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "verification/screenshots/r41/case-2.3-provider-left.png",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "verification/screenshots/r41/case-2.3-provider-right.png",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "verification/screenshots/r41/case-2.4-figure-1.png",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "verification/screenshots/r41/case-2.4-figure-2.png",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "verification/screenshots/r41/case-2.4-figure-1.png",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "validation-draft-assets/jiayi-source-page-3-visible-1.png",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "verification/screenshots/r41/case-2.5-figure-1-guidance.png",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "verification/screenshots/r41/case-2.5-figure-2.png",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "validation-draft-assets/jiayi-source-page-5-visible-1.png",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "validation-draft-assets/jiayi-source-page-5-visible-2.png",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "validation-draft-assets/jiayi-source-page-6-visible-1.png",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "validation-draft-assets/jiayi-source-page-6-visible-2.png",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "verification/check_mvp_numbers.py",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "verification/mvp-number-comparisons.csv",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "verification/mvp-number-output.txt",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "verification/mvp-number-summary.json",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "verification/screenshots/mvp-mexico-live.jpg",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "verification/screenshots/mvp-acs-live.jpg",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.md",
+      "target": "cases/README.md",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.pdf",
+      "target": "00-vision.md",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.pdf",
+      "target": "cases/ana/ana-mexico-workshop-final.md",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.pdf",
+      "target": "cases/elena/elena-remittance-trends-final.md",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.pdf",
+      "target": "cases/jiayi/Jiayi_Liu_Module11_Individual_Case_CR-14.pdf",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.pdf",
+      "target": "cases/ana-cash-pickup/ana-mexico-remittance-final.md",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.pdf",
+      "target": "cases/lea/case-lea-remittance.pdf",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.pdf",
+      "target": "cases/elena/elena-remittance-trends-final.md",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.pdf",
+      "target": "prof-build-M2/README.md",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.pdf",
+      "target": "cases/ana/ana-mexico-workshop-final.md",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.pdf",
+      "target": "prof-build-M2/streamlit_app.py",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.pdf",
+      "target": "prof-build-M2/streamlit_app.py",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.pdf",
+      "target": "cases/jiayi/Jiayi_Liu_Module11_Individual_Case_CR-14.pdf",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.pdf",
+      "target": "prof-build-M2/src/dashboard_presentation.py",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.pdf",
+      "target": "data_overview_wb-remittance-prices.md",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.pdf",
+      "target": "prof-build-M2/src/calculate_summaries.py",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.pdf",
+      "target": "prof-build-M2/src/dashboard_workflow.py",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.pdf",
+      "target": "prof-build-M2/src/acs_evidence.py",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.pdf",
+      "target": "prof-build-M2/src/acs_evidence.py",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.pdf",
+      "target": "prof-build-M2/src/dashboard_workflow.py",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.pdf",
+      "target": "cases/elena/elena-remittance-trends-final.md",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.pdf",
+      "target": "one-shot-prompt.md",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.pdf",
+      "target": "auxiliary.md",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.pdf",
+      "target": "change-requests.md",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.pdf",
+      "target": "one-shot-prompt.md",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.pdf",
+      "target": "verification/check_mvp_numbers.py",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.pdf",
+      "target": "verification/mvp-number-comparisons.csv",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.pdf",
+      "target": "verification/mvp-number-output.txt",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.pdf",
+      "target": "verification/mvp-number-summary.json",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    },
+    {
+      "source": "validation.pdf",
+      "target": "cases/README.md",
+      "exists_exact_case": true,
+      "anchor_resolves": true
+    }
+  ],
+  "external_urls": "Not live-crawled; actual pinned publisher download completed in preserved verification run."
+}

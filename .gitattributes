@@ -1,2 +1,6 @@
 
 /my-contribution-kanishk.md export-ignore
+/validation.pdf binary
+/verification/r5-validation.pdf binary
+verification/r5-output/*.csv whitespace=cr-at-eol
+verification/r5-output/integration-e0ac14a/*.csv whitespace=cr-at-eol

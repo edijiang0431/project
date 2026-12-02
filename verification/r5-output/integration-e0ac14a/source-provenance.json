@@ -1,0 +1,13 @@
+{
+  "source_url": "https://datacatalogfiles.worldbank.org/ddh-published/0037898/DR0095523/rpw_dataset_2011_2025_q3.xlsx",
+  "filename": "rpw_dataset_2011_2025_q3.xlsx",
+  "bytes": 50780339,
+  "sha256": "f1d7265b1856d61812c158d3d03fae686dbff58735deabe016a6bfe23482d2a8",
+  "downloaded_at_utc": "2026-12-02T22:36:05.106626+00:00",
+  "read_at_utc": "2026-12-02T22:37:08.236093+00:00",
+  "sheet": "Dataset (from Q2 2016)",
+  "published_columns": 42,
+  "modern_rows_read": 204469,
+  "usa_rows": 29542,
+  "original_modified": false
+}

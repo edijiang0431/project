@@ -1395,3 +1395,64 @@ Fresh local state tests agreed with the known default46/46/0and4.485% baseline a
 ```
 
 Scratch drivers/output and synthetic files are under /private/tmp/r7* and are not added to the team product. Generated app briefings are ignored runtime artifacts. Only hardening-notes.md is changed by this audit.
+
+## Preserved R5 contribution notes (Kanishk, 3445596)
+
+# Hardening notes
+
+## R5 — original-workbook verification (Kanishk)
+
+User chose direct calculation from the original workbook before implementation. Reason, copied exactly:
+
+> The values are more likely to be accurate and the workbook already contains the relevant formulas and data
+
+The checker computes statistics itself from published quote values; workbook formulas for dashboard summaries are not assumed. User requested “Finish R5” and authorized pushing to the team branch. Based on the newly fetched integration branch `40a495f`, preserving teammates’ merged work. No app arithmetic or prepared data is changed.
+
+### R5 first run and correction
+
+The first original-workbook check reached the supporting service-profile comparison, then stopped with `decimal.InvalidOperation` when attempting to convert an unavailable common-profile median to Decimal. The original workbook mixes numeric cell representations that the prepared CSV makes uniform. Added semantic Decimal normalization only to numeric profile-key fields; missing medians remain missing and become failed comparisons instead of conversion errors. Source workbook and app code are unchanged. The next run must establish the resulting profile counts rather than assume they match.
+
+### R5 passing run on integrated snapshot
+
+Command from prof-build-M2: `.venv/bin/python ../verification/check_original_workbook.py`. Completed successfully: 23,935 numeric/state/identity comparisons, zero failures. Expected price values are read from all 204,469 rows in the untouched modern worksheet, independently selecting 29,542 USA rows. The matching original-source SHA-256 is f1d7265b1856d61812c158d3d03fae686dbff58735deabe016a6bfe23482d2a8. Source date, filename and size are in verification/r5-output/source-provenance.json. Full stdout and side-by-side comparison ledger are committed evidence candidates, not a count of tests or survey respondents.
+
+Section 3.9 was added to validation.md and as a three-page R5 supplement before Part 4 in validation.pdf; original report pages remain intact. The standalone supplement is verification/r5-validation.pdf. The first PDF-render attempt could not import mistune in the bundled environment; a read-only import path to the existing app environment supplied that pure-Python parser. Re-render then succeeded. This was a document-building dependency issue, not an app/checker failure.
+
+The user explicitly requested publishing their individual my-contribution file on the team branch. It is published separately on integration/module13-team, with .gitattributes export-ignore there keeping it out of source-archive submission ZIPs. The individual file is not part of this R5 branch. No student reasons or Part B text were changed.
+
+
+### Destination correction
+
+User instructed R5 to target feature/mvp-change-requests, with the individual record kept on integration/module13-team. Rechecking the MVP branch independently; integrated-branch counts above describe an earlier run and will not be misrepresented as the target-branch result.
+
+### R5 final destination and matching evidence
+
+Final target: origin/feature/mvp-change-requests, base 1bb8577. A dedicated fix/r5-original-workbook worktree preserves separation from teammate integration work. Ran the same checker against this exact MVP app: **20,741 comparisons, zero failures**. The earlier integrated run had 23,935 comparisons because it additionally checked the 3,194 payout-field values carried by R1; the MVP branch lacks that result field. No scalar calculation or data disagreement was hidden by this count change. The final committed comparison ledger, summary, stdout and Section 3.9 evidence all come from the requested MVP branch.
+
+A separate exported integration snapshot without a .git directory also ran the checker successfully (23,935 comparisons, zero failures), proving the new checker does not depend on Git history. This does not fix the separate R10 case script, which remains another work item.
+
+Rendered and visually inspected all three R5 PDF pages: methods/provenance/command, side-by-side values and discrepancy explanation, exact output and source-record inspection. Original report pages are preserved. Poppler initially produced fontconfig/cache errors; a working alternate renderer was used for visual QA. No app code or prepared data changed.
+
+Git initially treated the rewritten PDF as text and reported trailing whitespace in valid PDF xref entries. Marked only the two R5-touched PDF paths as binary in .gitattributes, preventing text newline conversion and irrelevant whitespace diagnostics. The PDF bytes were not trimmed.
+
+### R5 clean-export verification, requested MVP branch
+
+Created a Git archive of the target MVP snapshot, added the two new R5 script files, and verified the directory has no .git history and initially no original workbook. Ran the existing app environment Python against the exported checker with `--download`. It downloaded the pinned official workbook successfully and exited 0: **20,741 comparisons, zero failures**. Its entire comparison ledger is byte-identical to the requested-branch local ledger. Preserved full stdout in verification/r5-output/archive-check-output.txt and its new download provenance in archive-source-provenance.json. No workbook/Git cache was needed for that run.
+
+The final report has 50 pages: the 47 previous pages retain identical content streams, with the three R5 pages inserted before Part 4. All R5 pages were rendered and inspected. App source, dependencies and prepared data are unchanged; no full app-suite rerun was necessary for this documentation/checker-only change. The earlier baseline suite was 129 passed; this is separate from the 20,741 scalar comparisons. Remaining final-project feedback and live release checks are not declared complete by R5.
+
+## R5 integration finalized — preserved merge, evidence and status (2026-12-02)
+
+Resumed only the pending R5 integration, not the previously approved R7 application repairs. Confirmed HEAD e0ac14ac0617d1b921019619c7fa443deb2f77d7, MERGE_HEAD 34455962fc2230beee08af89244ee06cf0500d4c and no unresolved conflicts; fresh origin fetch showed integration0/0. Reviewed all16 staged contribution paths and retained Kanishk's original authorship through the merge parent. Earlier integration work, both complete notes sets and e0ac14a's newer R7 audit remain preserved. Existing app/data/tests/cases/R6/R10 and prior R7 artifacts are unchanged. No shared-branch update/deployment or new anomaly/performance behavior is included.
+
+The completed pre-pause original-workbook run exited0 with23,935comparisons/0failures. It downloaded the pinned50,780,339-byte original at2026-12-02T22:36:05.106626UTC, SHA f1d7265b1856d61812c158d3d03fae686dbff58735deabe016a6bfe23482d2a8; prepared SHA fe8d6f2921450494ca27ff9503e50e1d24f53934af1bc4bddb02566bac205910. Original-data expectations use independent dictionary/Decimal calculations; app helpers supply observed values. Kept all four generated outputs byte-for-byte, relocating verification/r7/r5-integrated-run/ to verification/r5-output/integration-e0ac14a/. The earlier20,741-comparison MVP ledger, archive evidence and original Section3.9 remain unchanged/historical. Raw original data, scratch console logs and rendered images are excluded from the commit. README now distinguishes the two runs and links the integration evidence; a separate --output-dir command avoids overwriting historical evidence. Verifier --help and the declared existing openpyxl dependency/README setup were inspected; no dependency installation or expensive rerun was needed.
+
+Keyed reconciliation retains every20,741original metric and identical independent answer/PASS state; exactly3,194additional checks are recipient-payout comparisons enabled by R1 (1,010each latest200/latest500/latest200ACS,138Mexico calendar-window,26Mexico2017Q1). There are236 common app-value string differences, all numeric and at most1e-14, below the existing1e-9tolerance. An initial byte-exact reconciliation assertion exposed these; keyed/numeric inspection explains the distinction without changing the verifier, source data or tolerance. Ledgers are not described as byte-identical. Detailed counts, difference ledger, provenance and hashes are retained in the new R5 evidence directory.
+
+R5 evidence is **integrated and its covered comparisons freshly verified**, not certified complete for the13-group final inventory. Fresh-context reviewer findings remain explicit in the evidence index: stricter/common-profile and alternative-start sensitivities, the named paired-basket exception, provider/location breadth, conditional warning/search main-result coverage, and copy-specific download-date provenance. Zero failures is not complete coverage. The reader's fixed earlier retrieval-date fallback for arbitrary existing matching copies remains a caveat; this actual fresh download records its real retrieval date. The source anomaly questions remain unresolved; no competing R5 pipeline or source correction was implemented.
+
+PDF conflict resolution mechanically preserves our current47pages and inserts the teammate's three unchanged R5 pages at46–48 before Part4. Final50pages rendered using pdftoppm -scale-to1000; visually inspected both full-document contact sheets and all inserted pages. All47original pages have identical rendered pixels, text, content streams and link annotations; prior Jiayi link/screenshot repairs remain intact. Source R5 supplement and appended Markdown are preserved, with no independent final-report rewrite. Poppler's missing Symbol/ArialUnicode display-font notices are recorded; same-host preservation checks and visual inspection passed, not a new font fix. A link-audit helper initially tried enumerating an inaccessible ancestor directory; restricted exact-case checking to the repository, then audited all scoped local Markdown/PDF references/anchors successfully. Final link and document preservation outputs are included with the integration evidence.
+
+The [R5 integration evidence index and single consolidated remaining-work list](verification/r5-output/integration-e0ac14a/README.md) is the current handoff for R5 gaps, deferred approved R7 repairs/source questions and final release/report/live requirements. Both contributors' R7 checks retain original dates/commits/environments; no R7 check was rerun or relabelled as new. Existing R7 performance/anomaly method approvals remain valid but were not acted on in this finalize-only task. R5 full completion, R7 closure and final-live certification remain pending. No full app suite/mutation replay warranted: production app/tests/dependencies are unchanged;189passes remains prior evidence, not a new run.
+
+Finalization checks: exact README frontend uv run python ../verification/check_original_workbook.py --help from prof-build-M2 exited0 without recalculation; final scoped audit passed84local Markdown/image/PDF targets/anchors with exact filename case. Repeat origin fetch still0/0 at e0ac14a. All original notes/output and50-page preservation checks passed; only R5 merge/docs/evidence are staged. Raw workbook remains ignored, scratch artifacts excluded. No R7 repairs or repeated R7 checks.
