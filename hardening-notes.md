@@ -1456,3 +1456,149 @@ PDF conflict resolution mechanically preserves our current47pages and inserts th
 The [R5 integration evidence index and single consolidated remaining-work list](verification/r5-output/integration-e0ac14a/README.md) is the current handoff for R5 gaps, deferred approved R7 repairs/source questions and final release/report/live requirements. Both contributors' R7 checks retain original dates/commits/environments; no R7 check was rerun or relabelled as new. Existing R7 performance/anomaly method approvals remain valid but were not acted on in this finalize-only task. R5 full completion, R7 closure and final-live certification remain pending. No full app suite/mutation replay warranted: production app/tests/dependencies are unchanged;189passes remains prior evidence, not a new run.
 
 Finalization checks: exact README frontend uv run python ../verification/check_original_workbook.py --help from prof-build-M2 exited0 without recalculation; final scoped audit passed84local Markdown/image/PDF targets/anchors with exact filename case. Repeat origin fetch still0/0 at e0ac14a. All original notes/output and50-page preservation checks passed; only R5 merge/docs/evidence are staged. Raw workbook remains ignored, scratch artifacts excluded. No R7 repairs or repeated R7 checks.
+
+## R5 recorded-gap closure — 2026-12-02, integration base6019e2a
+
+Read AGENTS.md, current notes and `verification/r5-output/integration-e0ac14a/README.md`;
+initial origin fetch confirmed clean6019e2a, integration0/0. Preserve Kanishk's
+original20,741-comparison work, the23,935 integration ledger, both contributors'
+R7 records, all app changes and R6/R10 evidence. User authorized independent
+original-source extensions and copy-date correction; no new production behavior.
+The [gap-closure evidence index](verification/r5-output/closure-6019e2a/README.md)
+contains exact commands, scope/method, all13 result-group mappings and provenance.
+
+### Gap classification and disposition
+
+| Original recorded gap | Type | Current disposition |
+| --- | --- | --- |
+| E2 strict11-field sensitivity, pair/unmatched counts/lists | Missing original-source supporting main-result checks | Covered against actual unchanged Elena case functions: basic43/strict31; IDs, pair/unmatched counts, medians and endpoint differences |
+| E3 alternative starts | Missing original-source main-result checks | Covered: all37 Mexico quarters' counts/medians from case code, four starts and endpoint from actual DashboardSession quarter results |
+| L2 Western Union exception | Missing original-source case assertion | Covered: originalID1212255507/provider and both actual saved basket values; case scheduleUSD34.60 versus53.60, delta−19 |
+| I2 raw provider-name/location breadth | Missing original-source case analysis | Covered against existing composition script for AFG/CUB/BGD/GUY/ARM: names3/3/9/5/5, missing locations5/4/22/19/15, full name/count lists and cash counts |
+| N1 negative warning and combined MoneyGram search | Conditional main-result evidence | Covered from original rows against actual warning/search helpers:2/46, minimum−2.44%, Walmart2World1212256148/Q3; exact negative IDs;3Mexico IDs and140all-history records in correct order |
+| Existing-copy date fallback | Provenance metadata/instructions defect | Corrected: unknown unless matching explicit retrieval metadata; fresh downloads record actual UTC copy date, separate from historical retrieval and verification |
+| ACS input | Supporting analysis with different original publisher | Existing independent saved official Census source-row/label checks retained, not incorrectly relabelled as World Bank verification; no remittance/member/need inference |
+| Nepal, duplicate-looking services, material component residuals, raw reference-rate units | Broader R7 data-quality/source questions | Still recorded/open as appropriate. Not missing independent arithmetic of this13-group inventory; do not claim factual accuracy/erratum or silently alter observations |
+
+Added `verification/r5_case_coverage.py` and a call from the existing
+`check_original_workbook.py`; original workbook dictionaries/Decimal supply new
+expectations. Existing application/case helpers supply only observed values.
+No app helper calculates an independent expected value. Case-only profile,
+composition and installment illustrations remain supporting analyses, not new
+dashboard metrics. Original numeric profile amounts use semantic Decimal
+normalization for200/200.0, preserving the prior checker's established remedy;
+other matching rules unchanged, ambiguous keys rejected, no company aliases.
+Raw/app values sit side-by-side in full and gap-only ledgers; no invented source
+correction, rounding inputs, relaxed tolerance or copied app expectations.
+
+### Actual commands/results and difference explanation
+
+From `prof-build-M2`, existing locked Python3.14.7, UTF-8/no bytecode:
+
+```text
+.venv/Scripts/python.exe -B ../verification/check_original_workbook.py --output-dir ../verification/r5-output/closure-6019e2a/local
+Numeric and state comparisons: 24146; failures: 0
+
+.venv/Scripts/python.exe -B -m pytest -q --basetemp ../../r5-final-pytest-temp tests/test_r5_verification.py tests/test_r6_main_results.py tests/test_elena_zip_verification.py
+25 passed in 7.66s
+
+# Final staged code in fresh extracted tracked-file archive, no .git, PATH='':
+<absolute locked Python> -B ../verification/check_original_workbook.py --download --output-dir <absolute closure-6019e2a/archive>
+Numeric and state comparisons: 24149; failures: 0
+exit0
+
+.venv/Scripts/python.exe -B ../verification/r5-output/closure-6019e2a/reconcile.py
+previous23935; final24149; added214; failures0; all previous independent answers identical
+```
+
+Local preliminary run contained211 new rows. Before the final archive run, added
+two explicit profile endpoint-change assertions and the minimum-cost provider
+label assertion; final214 added comparisons cover every recorded missing group.
+All original23,935 metrics remain; none removed/weakened. All new counts, labels,
+memberships and order agree exactly.51 new numeric representations differ, at
+most3.0E-15, within the unchanged1e-9 absolute tolerance. Example strict Q1 median
+original4.590000000000001 versus prepared-case4.5900000000000007; both display
+4.590%. Start changes+0.185/−0.215/0/−0.135pp agree. No genuine calculation defect
+was found in these newly covered results. This does not establish every
+publisher observation's accuracy or row-equivalence for every retained field.
+
+New13 focused tests protect date unknown/fresh/reuse behavior, identity metadata,
+missing/mismatched source rejection, skewed independent median and cross-field
+search ordering/non-cost-eligible evidence, plus numeric profile equivalence and
+ambiguity rejection. Existing R6/R10 regressions included in25passes; no production
+code/data/dependency or mutation target changed, so prior R6/R10 evidence remains
+valid. No repeated mutation sweep/full app suite/R7 check warranted;189passes is
+prior suite evidence, not newly run here. Initial default-temp pytest attempt had
+10setup permission errors; workspace temp rerun10passed0.93s. No assertions
+relaxed. First archive preparation needed command-scoped safe.directory for the
+sandbox user; first source download hit sandbox network WinError10013 before
+comparisons. Authorized identical-code network retry succeeded. Initial archive
+byte-equality audit exposed configured CRLF checkout versus LF index; source
+content matches after only newline normalization, hashes retained. These are
+environment/evidence-check issues, not app defects.
+
+### Provenance and archive reproducibility
+
+Actual fresh copy `rpw_dataset_2011_2025_q3.xlsx`,50,780,339bytes, SHA-256
+`f1d7265b1856d61812c158d3d03fae686dbff58735deabe016a6bfe23482d2a8`, official URL
+retained in source-provenance.json and linked evidence README.204,469 modern rows,
+29,542USA uniqueIDs,37periods,42corridors; prepared fingerprint remains
+`fe8d6f2921450494ca27ff9503e50e1d24f53934af1bc4bddb02566bac205910`.
+Fresh copy retrieval2026-12-02T23:01:08.765912+00:00; verification began23:00:44.123223,
+workbook reading completed23:01:53.962775UTC. Original hash checked before/after
+read. Historical project retrieval2026-12-02T03:26:48+00:00 retains attribution to
+the unchanged earlier provenance file, never assigned automatically to another
+copy. Exact publisher release date remains explicitly unknown; release label,
+workbook coverage and actual USA period list are separately recorded.
+
+`r5_original_source.py` writes matching filename/size/hash/URL/timezone-aware
+retrieval sidecars on download. Existing copy with absent/invalid/mismatched
+metadata reports null/Unknown; never uses filesystem mtime. Each verification
+gets fresh start/read timestamps. Legacy downloaded_at_utc now truthfully agrees
+with copy_retrieved_at_utc, including null. Local unaccompanied input date was
+unknown; archive fresh download supplies known actual-copy provenance.
+
+Git archive of staged tree d55f0b80103f2ae182ff514f1199569abd670cdb included the
+intended tracked source/data/cases and four new/changed code/test files, no .git,
+no venv and no original workbook. Extracted checker downloaded the pinned file
+itself; no untracked input was overlaid. Used the existing locked environment's
+absolute Python for dependencies, with PATH empty to exclude Git. All four
+archived runtime/test sources match final staged content after Git EOL conversion.
+Later evidence/notes do not change runtime inputs. Archive manifest, actual full
+output, source metadata, final ledger, focused gap ledger and reproducible keyed
+reconciliation script are committed under `verification/r5-output/closure-6019e2a/`.
+50MB downloads/archive, scratch logs/drivers and environment are excluded. README
+documents `uv sync --locked`, the explicit `--download` prerequisite, pinned URL/
+fingerprint, alternative supplied-copy handling and separate output directories.
+
+### Combined current status and deferred wording
+
+**No remaining technical R5 blocker for the current13 audited groups.** Zero
+failures alone is not the reason: each original gap is mapped to actual independent
+publisher-input calculations, observed app/case outputs and reproducible evidence.
+Future final-video additions need their exact new selection/result inventory;
+current evidence is not universal-query certification. Both contributors' R7
+records and their original attribution remain untouched; broader source questions
+and approved performance/anomaly repairs retain their existing single work list.
+No R7 check/repair, shared-branch push or deployment performed.
+
+**Report/response updates still pending:** reconcile validation Part3/§3.9 and R5
+response with20,741historical MVP,23,935integration and24,149expanded checks; add
+the new side-by-side sensitivities/exception/composition/warning-search evidence,
+representation explanation, correct retrieval-date distinctions and ZIP command.
+Retire obsolete technical-gap wording while retaining genuine R7 source limits.
+R10 case2.1's obsolete Git/frozen-input wording remains its already-recorded report
+task. Final-live code/data/results/download checks, final screenshots/video and
+final-report inclusion remain separate dependencies, not claimed complete here.
+No final report/PDF/screenshots changed.
+
+Final scoped review:19paths contain only R5 scripts, the new regression file,
+evidence and notes; app/data/dependency/case/R6/R10/R7/report/PDF paths unchanged.
+Evidence references resolve and `git diff --cached --check` passes. Reconciliation
+also ran from outside the app directory without Git/network, retaining23935+214
+checks. Fresh authorized origin fetch confirmed0/0 at6019e2a, with no newer
+integration commit to overwrite. Duplicate preliminary ledger/summary and raw
+console output remain scratch only: all24,146 preliminary rows were checked
+byte-for-text identical to rows in the final24,149 ledger, with this preservation
+record in local/ledger-manifest.json. Commit only scoped evidence; no downloaded
+workbook/environment/archive included.

@@ -1,0 +1,8 @@
+{
+  "preliminary_comparisons": 24146,
+  "preliminary_failures": 0,
+  "all_preliminary_rows_identical_to_final": true,
+  "final_additional_rows": 3,
+  "preliminary_ledger_sha256": "5a112bdfe2c3cff065ce079205c47375e0e228135d1697dbf720dc5ce9b2d4ec",
+  "evidence": "Keep local stdout/provenance and this reconciliation; final archive ledger retains every preliminary row"
+}

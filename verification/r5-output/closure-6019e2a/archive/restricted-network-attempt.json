@@ -1,0 +1,20 @@
+{
+  "archive_tree": "d55f0b80103f2ae182ff514f1199569abd670cdb",
+  "archive_sha256": "f127c9af7279e4b72b490d40463ed5b670aa6d62df1afac7fcf7464a902e8152",
+  "no_git_metadata": true,
+  "PATH_during_verification": "",
+  "original_absent_before_run": true,
+  "original_downloaded_by_checker": false,
+  "command": [
+    "C:\\Users\\nr_pr\\Documents\\Codex\\2026-12-01\\integrate-our-five-teammates-module-13\\work\\project\\prof-build-M2\\.venv\\Scripts\\python.exe",
+    "-B",
+    "C:\\Users\\nr_pr\\Documents\\Codex\\2026-12-01\\integrate-our-five-teammates-module-13\\work\\r5-closure-archive\\extracted\\verification\\check_original_workbook.py",
+    "--download",
+    "--output-dir",
+    "C:\\Users\\nr_pr\\Documents\\Codex\\2026-12-01\\integrate-our-five-teammates-module-13\\work\\project\\verification\\r5-output\\closure-6019e2a\\archive"
+  ],
+  "cwd": "C:\\Users\\nr_pr\\Documents\\Codex\\2026-12-01\\integrate-our-five-teammates-module-13\\work\\r5-closure-archive\\extracted\\prof-build-M2",
+  "python_version": "Python 3.14.7",
+  "exit_code": 1,
+  "elapsed_seconds": 2.706
+}

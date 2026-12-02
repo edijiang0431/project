@@ -1,0 +1,35 @@
+{
+  "archive_tree": "d55f0b80103f2ae182ff514f1199569abd670cdb",
+  "archive_sha256": "f127c9af7279e4b72b490d40463ed5b670aa6d62df1afac7fcf7464a902e8152",
+  "no_git_metadata": true,
+  "PATH_during_verification": "",
+  "original_absent_before_run": true,
+  "original_downloaded_by_checker": true,
+  "command": [
+    "C:\\Users\\nr_pr\\Documents\\Codex\\2026-12-01\\integrate-our-five-teammates-module-13\\work\\project\\prof-build-M2\\.venv\\Scripts\\python.exe",
+    "-B",
+    "C:\\Users\\nr_pr\\Documents\\Codex\\2026-12-01\\integrate-our-five-teammates-module-13\\work\\r5-closure-archive\\extracted\\verification\\check_original_workbook.py",
+    "--download",
+    "--output-dir",
+    "C:\\Users\\nr_pr\\Documents\\Codex\\2026-12-01\\integrate-our-five-teammates-module-13\\work\\project\\verification\\r5-output\\closure-6019e2a\\archive"
+  ],
+  "cwd": "C:\\Users\\nr_pr\\Documents\\Codex\\2026-12-01\\integrate-our-five-teammates-module-13\\work\\r5-closure-archive\\extracted\\prof-build-M2",
+  "python_version": "Python 3.14.7",
+  "exit_code": 0,
+  "downloaded_bytes": 50780339,
+  "downloaded_sha256": "f1d7265b1856d61812c158d3d03fae686dbff58735deabe016a6bfe23482d2a8",
+  "copy_retrieved_at_utc": "2026-12-02T23:01:08.765912+00:00",
+  "archive_code_sha256": {
+    "verification/check_original_workbook.py": "668de9e430810fc11abbed2920b0f1fb7b36c7af785c32668474ef13efea8a50",
+    "verification/r5_original_source.py": "d5615eb6e47a7e5390ee6f3cc808ebc8c6d6b63eca2ec409222c48a2ca33aa99",
+    "verification/r5_case_coverage.py": "e0121f91004c5a7abb933141e9253e64db93b882c5fcc785c5b9440e1adbbdc0",
+    "prof-build-M2/tests/test_r5_verification.py": "6fa269adedbdb68f182bc882bb292580f7e73844b45446b328cd0e80d91e0b9f"
+  },
+  "archive_code_matches_staged_after_EOL_normalization": true,
+  "archive_line_endings": "core.autocrlf=true: CRLF checkout versus LF index; content otherwise identical",
+  "comparisons": 24149,
+  "failures": 0,
+  "retry": "Authorized network retry of the identical extracted code; PATH remained empty",
+  "actual_retry_command": "python.exe -B ../verification/check_original_workbook.py --download --output-dir C:\\Users\\nr_pr\\Documents\\Codex\\2026-12-01\\integrate-our-five-teammates-module-13\\work\\project\\verification\\r5-output\\closure-6019e2a\\archive",
+  "captured_stdout_matches_saved_output_ignoring_terminal_blank_lines": true
+}

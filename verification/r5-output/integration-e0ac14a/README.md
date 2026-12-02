@@ -1,5 +1,9 @@
 # R5 integration evidence and status
 
+**Historical integration record:** the specific remaining R5 gaps below are
+addressed by the later [R5 gap-closure evidence](../closure-6019e2a/README.md).
+This original run and its limits are preserved rather than rewritten as new work.
+
 Integration base: `e0ac14ac0617d1b921019619c7fa443deb2f77d7`.
 Merged contribution: Kanishk Balasubramaniae's
 `34455962fc2230beee08af89244ee06cf0500d4c`. This supplements, rather than replaces,

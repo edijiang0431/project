@@ -1,0 +1,12 @@
+Original workbook: rpw_dataset_2011_2025_q3.xlsx; 50780339 bytes
+Original SHA-256: f1d7265b1856d61812c158d3d03fae686dbff58735deabe016a6bfe23482d2a8
+Original downloaded (UTC): None
+Original sheet: Dataset (from Q2 2016); modern rows read: 204469
+Prepared SHA-256 (app input only): fe8d6f2921450494ca27ff9503e50e1d24f53934af1bc4bddb02566bac205910
+Original USA rows / unique IDs / periods / corridors: 29542 / 29542 / 37 / 42
+Latest-quarter quotes: 1010
+Numeric and state comparisons: 24146; failures: 0
+ACS matched countries: 41; Mexico population share: 34.803171406%; community score: 0.244306914
+Philippines paired: {'pairs': 57, 'favors_two': 50, 'ties': 6, 'favors_five': 1, 'median_difference_usd': '13.10'}
+Common Mexico basic profiles: 43; medians: {'2024_4Q': Decimal('4.61'), '2025_1Q': Decimal('4.7'), '2025_3Q': Decimal('4.6')}
+Scope: independent price expectations start from the untouched official workbook and use Decimal arithmetic and dictionary grouping; ACS expectations use the saved official Census source row. App code supplies comparison values only. No live-price or campaign-suitability claim. No Git history is needed.

@@ -30,6 +30,7 @@ from src.evidence_summaries import channel_cost_comparison, cost_coverage, fee_d
 from src.period_presets import latest_four_calendar_quarters
 
 from r5_original_source import read_original
+from r5_case_coverage import verify_gaps
 # Independent expectations use ORIGINAL Excel records, never the prepared CSV.
 records, source_provenance, OUT = read_original(ROOT)
 DATA = APP / 'data/rpw_usa_clean.csv.gz'
@@ -298,8 +299,9 @@ check('Preserved live provider export', 'median_cost_pct', measures(mex_rows, 'c
 
 def records_json(frame):
     return json.loads(frame.to_json(orient='records', date_format='iso', double_precision=12))
+gap_coverage = verify_gaps(ROOT, records, latest200, latest500, analyze, check)
 inspected = [{key: row[key] for key in ['id','period','firm','access_point','pickup_method','transparent','cc1_total_cost_pct']} for row in latest_rows if row['id'] in {'1212256148','1212256111','1212256112'}]
-summary = dict(inspected_original_records=inspected, source_provenance=source_provenance, prepared_sha256=digest,
+summary = dict(gap_coverage=gap_coverage, inspected_original_records=inspected, source_provenance=source_provenance, prepared_sha256=digest,
                rows=len(records), distinct_ids=len({r['id'] for r in records}), periods=len(available), corridors=len({r['destination_code'] for r in records}),
                latest_rows=len(latest_rows), matched_acs_countries=len(shares),
                comparisons=len(ledger), failures=sum(r['result'] == 'FAIL' for r in ledger),
@@ -312,19 +314,19 @@ summary = dict(inspected_original_records=inspected, source_provenance=source_pr
                common_basic_profiles=len(common), common_profile_medians={p: None if value is None else str(value) for p,value in common_medians.items()})
 OUT.mkdir(parents=True, exist_ok=True)
 (OUT / 'source-provenance.json').write_text(json.dumps(source_provenance, indent=2) + '\n', encoding='utf-8')
-with (OUT / 'original-number-comparisons.csv').open('w', newline='') as stream:
+with (OUT / 'original-number-comparisons.csv').open('w', newline='', encoding='utf-8') as stream:
     writer = csv.DictWriter(stream, fieldnames=list(ledger[0]))
     writer.writeheader()
     writer.writerows(ledger)
-(OUT / 'original-number-summary.json').write_text(json.dumps(summary, indent=2) + '\n')
-lines = [f'Original workbook: {source_provenance["filename"]}; {source_provenance["bytes"]} bytes', f'Original SHA-256: {source_provenance["sha256"]}', f'Original downloaded (UTC): {source_provenance["downloaded_at_utc"]}', f'Original sheet: {source_provenance["sheet"]}; modern rows read: {source_provenance["modern_rows_read"]}', f'Prepared SHA-256 (app input only): {digest}',
+(OUT / 'original-number-summary.json').write_text(json.dumps(summary, indent=2) + '\n', encoding='utf-8')
+lines = [f'Original workbook: {source_provenance["filename"]}; {source_provenance["bytes"]} bytes', f'Original SHA-256: {source_provenance["sha256"]}', f'Copy retrieved (UTC): {source_provenance["copy_retrieved_at_utc"] or "Unknown"}; {source_provenance["copy_retrieval_basis"]}', f'Original sheet: {source_provenance["sheet"]}; modern rows read: {source_provenance["modern_rows_read"]}', f'Prepared SHA-256 (app input only): {digest}',
          f'Original USA rows / unique IDs / periods / corridors: {len(records)} / {summary["distinct_ids"]} / {len(available)} / {summary["corridors"]}',
          f'Latest-quarter quotes: {len(latest_rows)}', f'Numeric and state comparisons: {len(ledger)}; failures: {summary["failures"]}',
          f'ACS matched countries: {len(shares)}; Mexico population share: {shares["MEX"]:.9%}; community score: {summary["acs_mexico_score"]:.9f}',
          f'Philippines paired: {paired_summary}', f'Common Mexico basic profiles: {len(common)}; medians: {common_medians}',
          'Scope: independent price expectations start from the untouched official workbook and use Decimal arithmetic and dictionary grouping; ACS expectations use the saved official Census source row. App code supplies comparison values only. No live-price or campaign-suitability claim. No Git history is needed.']
 text = '\n'.join(lines) + '\n'
-(OUT / 'original-number-output.txt').write_text(text)
+(OUT / 'original-number-output.txt').write_text(text, encoding='utf-8')
 print(text)
 failures = [r for r in ledger if r['result'] == 'FAIL']
 if failures:

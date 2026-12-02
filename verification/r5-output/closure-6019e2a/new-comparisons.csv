@@ -1,0 +1,215 @@
+selection,metric,independent,app,result
+E2 case definition,basic fields,"('firm', 'payment_instrument', 'access_point', 'pickup_method', 'cc1_lcu_code', 'cc1_lcu_amount', 'cc1_denomination_amount')","('firm', 'payment_instrument', 'access_point', 'pickup_method', 'cc1_lcu_code', 'cc1_lcu_amount', 'cc1_denomination_amount')",PASS
+E2 case definition,strict fields,"('firm', 'payment_instrument', 'access_point', 'pickup_method', 'cc1_lcu_code', 'cc1_lcu_amount', 'cc1_denomination_amount', 'firm_type', 'pickup_location', 'speed_actual', 'receiving_network_coverage')","('firm', 'payment_instrument', 'access_point', 'pickup_method', 'cc1_lcu_code', 'cc1_lcu_amount', 'cc1_denomination_amount', 'firm_type', 'pickup_location', 'speed_actual', 'receiving_network_coverage')",PASS
+E2 case-only basic profiles,common_count,43,43,PASS
+E2 case-only basic profiles,2024_4Q.distinct_profiles,46,46,PASS
+E2 case-only basic profiles,2024_4Q.common_IDs,"330250115,330250116,330250117,330250118,330250336,330250337,330250338,330252576,330252577,330252578,330252579,330252580,330252581,330252582,330252583,330252585,330252586,330252587,330252835,330252836,330252837,330252838,330252839,330252840,330252931,330253254,330253294,330253295,330253824,330253825,330253826,330253827,330254392,330254393,330254448,330254449,330254450,330254622,330254688,330254940,330254941,330254942,330254943","330250115,330250116,330250117,330250118,330250336,330250337,330250338,330252576,330252577,330252578,330252579,330252580,330252581,330252582,330252583,330252585,330252586,330252587,330252835,330252836,330252837,330252838,330252839,330252840,330252931,330253254,330253294,330253295,330253824,330253825,330253826,330253827,330254392,330254393,330254448,330254449,330254450,330254622,330254688,330254940,330254941,330254942,330254943",PASS
+E2 case-only basic profiles,2024_4Q.median_pct,4.61,4.6100000000000003,PASS
+E2 case-only basic profiles,2025_1Q.distinct_profiles,46,46,PASS
+E2 case-only basic profiles,2025_1Q.common_IDs,"521250123,521250124,521250125,521250126,521250358,521250359,521250360,521252606,521252607,521252608,521252609,521252610,521252611,521252612,521252613,521252615,521252616,521252617,521252862,521252863,521252864,521252865,521252866,521252867,521252954,521253272,521253312,521253313,521253852,521253853,521253854,521253855,521254423,521254424,521254478,521254479,521254480,521254650,521254714,521254964,521254965,521254966,521254967","521250123,521250124,521250125,521250126,521250358,521250359,521250360,521252606,521252607,521252608,521252609,521252610,521252611,521252612,521252613,521252615,521252616,521252617,521252862,521252863,521252864,521252865,521252866,521252867,521252954,521253272,521253312,521253313,521253852,521253853,521253854,521253855,521254423,521254424,521254478,521254479,521254480,521254650,521254714,521254964,521254965,521254966,521254967",PASS
+E2 case-only basic profiles,2025_1Q.median_pct,4.7,4.7000000000000002,PASS
+E2 case-only basic profiles,2025_3Q.distinct_profiles,46,46,PASS
+E2 case-only basic profiles,2025_3Q.common_IDs,"1212255188,1212255189,1212255224,1212255225,1212255226,1212255415,1212255416,1212255417,1212255418,1212255419,1212255473,1212255490,1212255534,1212255595,1212255596,1212255597,1212255598,1212255633,1212255634,1212255651,1212255652,1212255653,1212255690,1212255853,1212255897,1212255911,1212255963,1212255965,1212255995,1212256007,1212256012,1212256016,1212256023,1212256032,1212256043,1212256050,1212256056,1212256077,1212256086,1212256087,1212256111,1212256112,1212256148","1212255188,1212255189,1212255224,1212255225,1212255226,1212255415,1212255416,1212255417,1212255418,1212255419,1212255473,1212255490,1212255534,1212255595,1212255596,1212255597,1212255598,1212255633,1212255634,1212255651,1212255652,1212255653,1212255690,1212255853,1212255897,1212255911,1212255963,1212255965,1212255995,1212256007,1212256012,1212256016,1212256023,1212256032,1212256043,1212256050,1212256056,1212256077,1212256086,1212256087,1212256111,1212256112,1212256148",PASS
+E2 case-only basic profiles,2025_3Q.median_pct,4.6,4.5999999999999996,PASS
+E2 case-only basic profiles,2024_4Q/2025_1Q.pair_matches,46,46,PASS
+E2 case-only basic profiles,2025_1Q/2025_3Q.pair_matches,43,43,PASS
+E2 case-only basic profiles,endpoint_minus_start_pp,-0.01,-0.0100000000000007,PASS
+E2 case-only basic profiles,2025_1Q.unmatched_count,3,3,PASS
+E2 case-only basic profiles,2025_1Q.unmatched_IDs,"521252614,521252861,521254713","521252614,521252861,521254713",PASS
+E2 case-only basic profiles,2025_3Q.unmatched_count,3,3,PASS
+E2 case-only basic profiles,2025_3Q.unmatched_IDs,"1212255156,1212255489,1212255632","1212255156,1212255489,1212255632",PASS
+E2 case-only strict profiles,common_count,31,31,PASS
+E2 case-only strict profiles,2024_4Q.distinct_profiles,46,46,PASS
+E2 case-only strict profiles,2024_4Q.common_IDs,"330250116,330250117,330250118,330250337,330250338,330252580,330252581,330252582,330252583,330252586,330252587,330252835,330252836,330252838,330252839,330252840,330252931,330253254,330253294,330253295,330253824,330253825,330253826,330253827,330254392,330254393,330254448,330254449,330254450,330254622,330254688","330250116,330250117,330250118,330250337,330250338,330252580,330252581,330252582,330252583,330252586,330252587,330252835,330252836,330252838,330252839,330252840,330252931,330253254,330253294,330253295,330253824,330253825,330253826,330253827,330254392,330254393,330254448,330254449,330254450,330254622,330254688",PASS
+E2 case-only strict profiles,2024_4Q.median_pct,4.61,4.6100000000000003,PASS
+E2 case-only strict profiles,2025_1Q.distinct_profiles,46,46,PASS
+E2 case-only strict profiles,2025_1Q.common_IDs,"521250124,521250125,521250126,521250359,521250360,521252610,521252611,521252612,521252613,521252616,521252617,521252862,521252863,521252865,521252866,521252867,521252954,521253272,521253312,521253313,521253852,521253853,521253854,521253855,521254423,521254424,521254478,521254479,521254480,521254650,521254714","521250124,521250125,521250126,521250359,521250360,521252610,521252611,521252612,521252613,521252616,521252617,521252862,521252863,521252865,521252866,521252867,521252954,521253272,521253312,521253313,521253852,521253853,521253854,521253855,521254423,521254424,521254478,521254479,521254480,521254650,521254714",PASS
+E2 case-only strict profiles,2025_1Q.median_pct,4.590000000000001,4.5900000000000007,PASS
+E2 case-only strict profiles,2025_3Q.distinct_profiles,46,46,PASS
+E2 case-only strict profiles,2025_3Q.common_IDs,"1212255188,1212255189,1212255225,1212255226,1212255415,1212255416,1212255417,1212255418,1212255419,1212255473,1212255490,1212255534,1212255595,1212255596,1212255597,1212255598,1212255633,1212255634,1212255651,1212255652,1212255653,1212255690,1212255963,1212255965,1212255995,1212256007,1212256012,1212256016,1212256023,1212256086,1212256111","1212255188,1212255189,1212255225,1212255226,1212255415,1212255416,1212255417,1212255418,1212255419,1212255473,1212255490,1212255534,1212255595,1212255596,1212255597,1212255598,1212255633,1212255634,1212255651,1212255652,1212255653,1212255690,1212255963,1212255965,1212255995,1212256007,1212256012,1212256016,1212256023,1212256086,1212256111",PASS
+E2 case-only strict profiles,2025_3Q.median_pct,4.37,4.3700000000000001,PASS
+E2 case-only strict profiles,2024_4Q/2025_1Q.pair_matches,34,34,PASS
+E2 case-only strict profiles,2025_1Q/2025_3Q.pair_matches,39,39,PASS
+E2 case-only strict profiles,endpoint_minus_start_pp,-0.24,-0.2400000000000002,PASS
+E2 case-only strict profiles,2025_1Q.unmatched_count,7,7,PASS
+E2 case-only strict profiles,2025_1Q.unmatched_IDs,"521250358,521252608,521252614,521252615,521252861,521252864,521254713","521250358,521252608,521252614,521252615,521252861,521252864,521254713",PASS
+E2 case-only strict profiles,2025_3Q.unmatched_count,7,7,PASS
+E2 case-only strict profiles,2025_3Q.unmatched_IDs,"1212255156,1212255224,1212255489,1212255632,1212256056,1212256077,1212256112","1212255156,1212255224,1212255489,1212255632,1212256056,1212256077,1212256112",PASS
+E3 case-only full history,2016_2Q.total,22,22,PASS
+E3 case-only full history,2016_2Q.eligible,22,22,PASS
+E3 case-only full history,2016_2Q.median_pct,4.67,4.6699999999999999,PASS
+E3 case-only full history,2016_3Q.total,22,22,PASS
+E3 case-only full history,2016_3Q.eligible,22,22,PASS
+E3 case-only full history,2016_3Q.median_pct,5.655,5.6549999999999998,PASS
+E3 case-only full history,2016_4Q.total,24,24,PASS
+E3 case-only full history,2016_4Q.eligible,24,24,PASS
+E3 case-only full history,2016_4Q.median_pct,4.305,4.30500000000000015,PASS
+E3 case-only full history,2017_1Q.total,26,26,PASS
+E3 case-only full history,2017_1Q.eligible,25,25,PASS
+E3 case-only full history,2017_1Q.median_pct,4.76,4.7599999999999998,PASS
+E3 case-only full history,2017_2Q.total,26,26,PASS
+E3 case-only full history,2017_2Q.eligible,26,26,PASS
+E3 case-only full history,2017_2Q.median_pct,5.45,5.4500000000000002,PASS
+E3 case-only full history,2017_3Q.total,27,27,PASS
+E3 case-only full history,2017_3Q.eligible,27,27,PASS
+E3 case-only full history,2017_3Q.median_pct,4.86,4.8600000000000003,PASS
+E3 case-only full history,2017_4Q.total,28,28,PASS
+E3 case-only full history,2017_4Q.eligible,28,28,PASS
+E3 case-only full history,2017_4Q.median_pct,4.44,4.4400000000000004,PASS
+E3 case-only full history,2018_1Q.total,27,27,PASS
+E3 case-only full history,2018_1Q.eligible,27,27,PASS
+E3 case-only full history,2018_1Q.median_pct,4.42,4.4199999999999999,PASS
+E3 case-only full history,2018_2Q.total,27,27,PASS
+E3 case-only full history,2018_2Q.eligible,27,27,PASS
+E3 case-only full history,2018_2Q.median_pct,3.73,3.73,PASS
+E3 case-only full history,2018_3Q.total,27,27,PASS
+E3 case-only full history,2018_3Q.eligible,27,27,PASS
+E3 case-only full history,2018_3Q.median_pct,4.23,4.2300000000000004,PASS
+E3 case-only full history,2018_4Q.total,27,27,PASS
+E3 case-only full history,2018_4Q.eligible,27,27,PASS
+E3 case-only full history,2018_4Q.median_pct,5.36,5.3600000000000003,PASS
+E3 case-only full history,2019_1Q.total,28,28,PASS
+E3 case-only full history,2019_1Q.eligible,28,28,PASS
+E3 case-only full history,2019_1Q.median_pct,4.55,4.54999999999999985,PASS
+E3 case-only full history,2019_2Q.total,28,28,PASS
+E3 case-only full history,2019_2Q.eligible,28,28,PASS
+E3 case-only full history,2019_2Q.median_pct,4.465,4.46499999999999985,PASS
+E3 case-only full history,2019_3Q.total,28,28,PASS
+E3 case-only full history,2019_3Q.eligible,28,28,PASS
+E3 case-only full history,2019_3Q.median_pct,4.66,4.6599999999999997,PASS
+E3 case-only full history,2019_4Q.total,28,28,PASS
+E3 case-only full history,2019_4Q.eligible,28,28,PASS
+E3 case-only full history,2019_4Q.median_pct,4.675,4.67499999999999985,PASS
+E3 case-only full history,2020_1Q.total,28,28,PASS
+E3 case-only full history,2020_1Q.eligible,28,28,PASS
+E3 case-only full history,2020_1Q.median_pct,4.35,4.3499999999999996,PASS
+E3 case-only full history,2020_2Q.total,28,28,PASS
+E3 case-only full history,2020_2Q.eligible,28,28,PASS
+E3 case-only full history,2020_2Q.median_pct,4.095,4.0950000000000002,PASS
+E3 case-only full history,2020_3Q.total,27,27,PASS
+E3 case-only full history,2020_3Q.eligible,27,27,PASS
+E3 case-only full history,2020_3Q.median_pct,4.21,4.21,PASS
+E3 case-only full history,2020_4Q.total,26,26,PASS
+E3 case-only full history,2020_4Q.eligible,26,26,PASS
+E3 case-only full history,2020_4Q.median_pct,3.91,3.9100000000000001,PASS
+E3 case-only full history,2021_1Q.total,26,26,PASS
+E3 case-only full history,2021_1Q.eligible,26,26,PASS
+E3 case-only full history,2021_1Q.median_pct,3.905,3.90500000000000005,PASS
+E3 case-only full history,2021_2Q.total,35,35,PASS
+E3 case-only full history,2021_2Q.eligible,35,35,PASS
+E3 case-only full history,2021_2Q.median_pct,4.29,4.29,PASS
+E3 case-only full history,2021_3Q.total,42,42,PASS
+E3 case-only full history,2021_3Q.eligible,42,42,PASS
+E3 case-only full history,2021_3Q.median_pct,4.28,4.2800000000000002,PASS
+E3 case-only full history,2021_4Q.total,47,47,PASS
+E3 case-only full history,2021_4Q.eligible,47,47,PASS
+E3 case-only full history,2021_4Q.median_pct,4.13,4.1299999999999999,PASS
+E3 case-only full history,2022_1Q.total,44,44,PASS
+E3 case-only full history,2022_1Q.eligible,44,44,PASS
+E3 case-only full history,2022_1Q.median_pct,4.36,4.3599999999999999,PASS
+E3 case-only full history,2022_2Q.total,45,45,PASS
+E3 case-only full history,2022_2Q.eligible,45,45,PASS
+E3 case-only full history,2022_2Q.median_pct,3.7,3.7000000000000002,PASS
+E3 case-only full history,2022_3Q.total,43,43,PASS
+E3 case-only full history,2022_3Q.eligible,43,43,PASS
+E3 case-only full history,2022_3Q.median_pct,4.4,4.4000000000000004,PASS
+E3 case-only full history,2022_4Q.total,51,51,PASS
+E3 case-only full history,2022_4Q.eligible,51,51,PASS
+E3 case-only full history,2022_4Q.median_pct,4.54,4.54,PASS
+E3 case-only full history,2023_1Q.total,51,51,PASS
+E3 case-only full history,2023_1Q.eligible,51,51,PASS
+E3 case-only full history,2023_1Q.median_pct,4.4,4.4000000000000004,PASS
+E3 case-only full history,2023_2Q.total,51,51,PASS
+E3 case-only full history,2023_2Q.eligible,51,51,PASS
+E3 case-only full history,2023_2Q.median_pct,4.3,4.2999999999999998,PASS
+E3 case-only full history,2023_3Q.total,51,51,PASS
+E3 case-only full history,2023_3Q.eligible,51,51,PASS
+E3 case-only full history,2023_3Q.median_pct,4.28,4.2800000000000002,PASS
+E3 case-only full history,2023_4Q.total,51,51,PASS
+E3 case-only full history,2023_4Q.eligible,51,51,PASS
+E3 case-only full history,2023_4Q.median_pct,4.3,4.2999999999999998,PASS
+E3 case-only full history,2024_1Q.total,53,53,PASS
+E3 case-only full history,2024_1Q.eligible,53,53,PASS
+E3 case-only full history,2024_1Q.median_pct,4.7,4.7000000000000002,PASS
+E3 case-only full history,2024_2Q.total,51,51,PASS
+E3 case-only full history,2024_2Q.eligible,51,51,PASS
+E3 case-only full history,2024_2Q.median_pct,4.7,4.7000000000000002,PASS
+E3 case-only full history,2024_3Q.total,46,46,PASS
+E3 case-only full history,2024_3Q.eligible,46,46,PASS
+E3 case-only full history,2024_3Q.median_pct,4.485,4.48499999999999985,PASS
+E3 case-only full history,2024_4Q.total,46,46,PASS
+E3 case-only full history,2024_4Q.eligible,46,46,PASS
+E3 case-only full history,2024_4Q.median_pct,4.62,4.6200000000000001,PASS
+E3 case-only full history,2025_1Q.total,46,46,PASS
+E3 case-only full history,2025_1Q.eligible,46,46,PASS
+E3 case-only full history,2025_1Q.median_pct,4.715,4.7150000000000003,PASS
+E3 case-only full history,2025_3Q.total,46,46,PASS
+E3 case-only full history,2025_3Q.eligible,46,46,PASS
+E3 case-only full history,2025_3Q.median_pct,4.485,4.48499999999999985,PASS
+E3 dashboard start sensitivity,2023_4Q.median_pct,4.3,4.3,PASS
+E3 dashboard start sensitivity,2023_4Q.eligible,51,51,PASS
+E3 dashboard start sensitivity,2024_1Q.median_pct,4.7,4.7,PASS
+E3 dashboard start sensitivity,2024_1Q.eligible,53,53,PASS
+E3 dashboard start sensitivity,2024_3Q.median_pct,4.485,4.484999999999999,PASS
+E3 dashboard start sensitivity,2024_3Q.eligible,46,46,PASS
+E3 dashboard start sensitivity,2024_4Q.median_pct,4.62,4.62,PASS
+E3 dashboard start sensitivity,2024_4Q.eligible,46,46,PASS
+E3 dashboard start sensitivity,2025_3Q.median_pct,4.485,4.484999999999999,PASS
+E3 dashboard start sensitivity,2025_3Q.eligible,46,46,PASS
+E3 dashboard start sensitivity,2023_4Q.endpoint_minus_start_pp,0.185,0.1849999999999996,PASS
+E3 dashboard start sensitivity,2024_1Q.endpoint_minus_start_pp,-0.215,-0.21500000000000075,PASS
+E3 dashboard start sensitivity,2024_3Q.endpoint_minus_start_pp,0.000,0.0,PASS
+E3 dashboard start sensitivity,2024_4Q.endpoint_minus_start_pp,-0.135,-0.13500000000000068,PASS
+I2 case-only AFG,quote_count,6,6,PASS
+I2 case-only AFG,provider_count,3,3,PASS
+I2 case-only AFG,provider_names,"[""MoneyGram"", ""Walmart2World"", ""Western Union""]","[""MoneyGram"", ""Walmart2World"", ""Western Union""]",PASS
+I2 case-only AFG,provider_quote_counts,"{""MoneyGram"": 3, ""Walmart2World"": 1, ""Western Union"": 2}","{""MoneyGram"": 3, ""Walmart2World"": 1, ""Western Union"": 2}",PASS
+I2 case-only AFG,cash_payout_quotes,6,6,PASS
+I2 case-only AFG,missing_pickup_locations,5,5,PASS
+I2 case-only CUB,quote_count,4,4,PASS
+I2 case-only CUB,provider_count,3,3,PASS
+I2 case-only CUB,provider_names,"[""Duales"", ""TropiPay"", ""Western Union""]","[""Duales"", ""TropiPay"", ""Western Union""]",PASS
+I2 case-only CUB,provider_quote_counts,"{""Duales"": 1, ""TropiPay"": 2, ""Western Union"": 1}","{""Duales"": 1, ""TropiPay"": 2, ""Western Union"": 1}",PASS
+I2 case-only CUB,cash_payout_quotes,2,2,PASS
+I2 case-only CUB,missing_pickup_locations,4,4,PASS
+I2 case-only BGD,quote_count,24,24,PASS
+I2 case-only BGD,provider_count,9,9,PASS
+I2 case-only BGD,provider_names,"[""MoneyGram"", ""Pangea"", ""Placid Express"", ""Remitly"", ""Ria"", ""Sonali Exchange Company"", ""Walmart2World"", ""Western Union"", ""Wise""]","[""MoneyGram"", ""Pangea"", ""Placid Express"", ""Remitly"", ""Ria"", ""Sonali Exchange Company"", ""Walmart2World"", ""Western Union"", ""Wise""]",PASS
+I2 case-only BGD,provider_quote_counts,"{""MoneyGram"": 3, ""Pangea"": 1, ""Placid Express"": 1, ""Remitly"": 6, ""Ria"": 4, ""Sonali Exchange Company"": 2, ""Walmart2World"": 1, ""Western Union"": 3, ""Wise"": 3}","{""MoneyGram"": 3, ""Pangea"": 1, ""Placid Express"": 1, ""Remitly"": 6, ""Ria"": 4, ""Sonali Exchange Company"": 2, ""Walmart2World"": 1, ""Western Union"": 3, ""Wise"": 3}",PASS
+I2 case-only BGD,cash_payout_quotes,12,12,PASS
+I2 case-only BGD,missing_pickup_locations,22,22,PASS
+I2 case-only GUY,quote_count,21,21,PASS
+I2 case-only GUY,provider_count,5,5,PASS
+I2 case-only GUY,provider_names,"[""MoneyGram"", ""Ria"", ""Walmart2World"", ""Western Union"", ""Xoom""]","[""MoneyGram"", ""Ria"", ""Walmart2World"", ""Western Union"", ""Xoom""]",PASS
+I2 case-only GUY,provider_quote_counts,"{""MoneyGram"": 2, ""Ria"": 8, ""Walmart2World"": 4, ""Western Union"": 4, ""Xoom"": 3}","{""MoneyGram"": 2, ""Ria"": 8, ""Walmart2World"": 4, ""Western Union"": 4, ""Xoom"": 3}",PASS
+I2 case-only GUY,cash_payout_quotes,17,17,PASS
+I2 case-only GUY,missing_pickup_locations,19,19,PASS
+I2 case-only ARM,quote_count,16,16,PASS
+I2 case-only ARM,provider_count,5,5,PASS
+I2 case-only ARM,provider_names,"[""MoneyGram"", ""Remitly"", ""Ria"", ""Walmart2World"", ""Xoom""]","[""MoneyGram"", ""Remitly"", ""Ria"", ""Walmart2World"", ""Xoom""]",PASS
+I2 case-only ARM,provider_quote_counts,"{""MoneyGram"": 3, ""Remitly"": 6, ""Ria"": 3, ""Walmart2World"": 1, ""Xoom"": 3}","{""MoneyGram"": 3, ""Remitly"": 6, ""Ria"": 3, ""Walmart2World"": 1, ""Xoom"": 3}",PASS
+I2 case-only ARM,cash_payout_quotes,13,13,PASS
+I2 case-only ARM,missing_pickup_locations,15,15,PASS
+L1/L2 case-only schedule illustration,eligible_200,58,58,PASS
+L1/L2 case-only schedule illustration,eligible_500,57,57,PASS
+L1/L2 case-only schedule illustration,five_transfer_benchmark_usd,39.60,39.6000000000000020,PASS
+L1/L2 case-only schedule illustration,two_transfer_benchmark_usd,28.60,28.5999999999999990,PASS
+L1/L2 case-only schedule illustration,pooled_gap_usd,11.00,11.0000000000000030,PASS
+L1/L2 case-only schedule illustration,exception_five_usd,34.60,34.60,PASS
+L1/L2 case-only schedule illustration,exception_two_usd,53.60,53.6000000000000030,PASS
+L2 named exception,provider,Western Union,Western Union,PASS
+L2 named exception,200.schedule_usd,34.60,34.6,PASS
+L2 named exception,500.schedule_usd,53.60,53.6,PASS
+L2 named exception,five_minus_two_usd,-19.00,-19.0000000000000030,PASS
+N1 negative warning,message_count,1,1,PASS
+N1 negative warning,negative_count,2,2,PASS
+N1 negative warning,total_count,46,46,PASS
+N1 negative warning,lowest_pct,-2.44,-2.44,PASS
+N1 negative warning,service_id,1212256148,1212256148,PASS
+N1 negative warning,quarter,2025 Q3,2025 Q3,PASS
+N1 negative warning,negative_IDs,"1212255473,1212256148","1212255473,1212256148",PASS
+N1 negative warning,lowest_provider,Walmart2World,Walmart2World,PASS
+N1 search Mexico latest,count,3,3,PASS
+N1 search Mexico latest,ordered_IDs,"1212255417,1212255489,1212255632","1212255417,1212255489,1212255632",PASS
+N1 search All USA history,count,140,140,PASS
+N1 search All USA history,ordered_IDs,"1212256142,1212255737,1212255738,1212255739,1212255741,1212255742,1212255743,1212255744,1212255745,1212255746,1212255327,1212255328,1212255329,1212255530,1212255593,1212255594,1212255343,1212255344,1212255345,1212255346,1212255330,1212255331,1212255337,1212255339,1212255749,1212255750,1212255751,1212255353,1212255357,1212255359,1212255251,1212255832,1212255449,1212255539,1212255252,1212255365,1212255368,1212255369,1212255370,1212255757,1212255822,1212255823,1212255374,1212255375,1212255379,1212255380,1212256444,1212255384,1212255563,1212255388,1212255392,1212255393,1212255553,1212255554,1212255620,1212255396,1212255397,1212255398,1212255407,1212255408,1212255532,1212255533,1212255546,1212255648,1212255649,1212255650,1212255409,1212255411,1212255412,1212255413,1212255414,1212255255,1212255256,1212256445,1212255471,1212255494,1212255495,1212255496,1212255836,1212255837,1212255417,1212255489,1212255632,1212255760,1212255761,1212255421,1212255422,1212255423,1212255424,1212255257,1212255259,1212255260,1212255261,1212255262,1212255263,1212255431,1212255432,1212255433,1212255437,1212255438,1212255626,1212255475,1212255476,1212255491,1212255492,1212255493,1212255561,1212255562,1212255627,1212255628,1212255629,1212255816,1212255817,1212255825,1212255587,1212255772,1212255773,1212255774,1212255769,1212255770,1212255771,1212255453,1212255455,1212255456,1212255264,1212255265,1212256446,1212255266,1212255458,1212255459,1212255540,1212255541,1212255542,1212255631,1212255447,1212255253,1212255821,1212255254,1212255576,1212255258","1212256142,1212255737,1212255738,1212255739,1212255741,1212255742,1212255743,1212255744,1212255745,1212255746,1212255327,1212255328,1212255329,1212255530,1212255593,1212255594,1212255343,1212255344,1212255345,1212255346,1212255330,1212255331,1212255337,1212255339,1212255749,1212255750,1212255751,1212255353,1212255357,1212255359,1212255251,1212255832,1212255449,1212255539,1212255252,1212255365,1212255368,1212255369,1212255370,1212255757,1212255822,1212255823,1212255374,1212255375,1212255379,1212255380,1212256444,1212255384,1212255563,1212255388,1212255392,1212255393,1212255553,1212255554,1212255620,1212255396,1212255397,1212255398,1212255407,1212255408,1212255532,1212255533,1212255546,1212255648,1212255649,1212255650,1212255409,1212255411,1212255412,1212255413,1212255414,1212255255,1212255256,1212256445,1212255471,1212255494,1212255495,1212255496,1212255836,1212255837,1212255417,1212255489,1212255632,1212255760,1212255761,1212255421,1212255422,1212255423,1212255424,1212255257,1212255259,1212255260,1212255261,1212255262,1212255263,1212255431,1212255432,1212255433,1212255437,1212255438,1212255626,1212255475,1212255476,1212255491,1212255492,1212255493,1212255561,1212255562,1212255627,1212255628,1212255629,1212255816,1212255817,1212255825,1212255587,1212255772,1212255773,1212255774,1212255769,1212255770,1212255771,1212255453,1212255455,1212255456,1212255264,1212255265,1212256446,1212255266,1212255458,1212255459,1212255540,1212255541,1212255542,1212255631,1212255447,1212255253,1212255821,1212255254,1212255576,1212255258",PASS

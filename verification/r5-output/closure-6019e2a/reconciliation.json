@@ -1,0 +1,29 @@
+{
+  "previous_comparisons": 23935,
+  "final_comparisons": 24149,
+  "added_comparisons": 214,
+  "failures": 0,
+  "retained_all_previous_metrics": true,
+  "previous_independent_answers_identical": true,
+  "new_counts_by_selection": {
+    "E2 case definition": 2,
+    "E2 case-only basic profiles": 17,
+    "E2 case-only strict profiles": 17,
+    "E3 case-only full history": 111,
+    "E3 dashboard start sensitivity": 14,
+    "I2 case-only AFG": 6,
+    "I2 case-only CUB": 6,
+    "I2 case-only BGD": 6,
+    "I2 case-only GUY": 6,
+    "I2 case-only ARM": 6,
+    "L1/L2 case-only schedule illustration": 7,
+    "L2 named exception": 4,
+    "N1 negative warning": 8,
+    "N1 search Mexico latest": 2,
+    "N1 search All USA history": 2
+  },
+  "new_numeric_representation_differences": 51,
+  "new_maximum_absolute_difference": "3.0E-15",
+  "unchanged_absolute_tolerance": "1e-9",
+  "final_ledger_sha256": "960c147d189467cdfdac42f4228b72675bdcc41e3d1da9daef92e70bb8bd2bbb"
+}
