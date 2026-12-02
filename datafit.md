@@ -2,7 +2,7 @@
 
 ## What does one row represent?
 
-One row is one firm's remittance service in one country-to-country corridor during one quarterly survey round. A firm can have multiple rows when its services differ by channel, payment method, speed, or pickup method. The overview states: “One row is one firm's service, in one country pair, as priced in one quarterly round” ([Section 1](dataset_wb-remittance-prices/data_overview_wb-remittance-prices.md#1-description-and-industry-context)). A row is a price quote, not a customer or transaction.
+One row is one firm's remittance service in one country-to-country corridor during one quarterly survey round. A firm can have multiple rows when its services differ by channel, payment method, speed, or pickup method. The overview states: “One row is one firm's service, in one country pair, as priced in one quarterly round” ([Section 1](data_overview_wb-remittance-prices.md#1-description-and-industry-context)). A row is a price quote, not a customer or transaction.
 
 ## What was observed?
 
