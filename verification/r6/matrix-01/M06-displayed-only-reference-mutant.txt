@@ -1,0 +1,21 @@
+COMMAND: ["C:\\Users\\nr_pr\\Documents\\Codex\\2026-12-01\\integrate-our-five-teammates-module-13\\work\\project\\prof-build-M2\\.venv\\Scripts\\python.exe", "-B", "-m", "pytest", "-q", "-p", "no:cacheprovider", "--tb=short", "--basetemp", "C:\\Users\\nr_pr\\Documents\\Codex\\2026-12-01\\integrate-our-five-teammates-module-13\\work\\r6-matrix-fte12_jl\\tmp-M06-displayed-only-reference-mutant", "tests/test_mvp_requests.py::test_cr04_shared_reference_is_display_selection_invariant"]
+F                                                                        [100%]
+================================== FAILURES ===================================
+__________ test_cr04_shared_reference_is_display_selection_invariant __________
+tests\test_mvp_requests.py:45: in test_cr04_shared_reference_is_display_selection_invariant
+    assert one.metadata.cost_reference == both.metadata.cost_reference
+E   AssertionError: assert CostReference...ximum_pct=6.0) == CostReference...ximum_pct=6.0)
+E     
+E     Omitting 4 identical items, use -vv to show
+E     Differing attributes:
+E     ['valid_corridors', 'minimum_pct']
+E     
+E     Drill down into differing attribute valid_corridors:
+E       valid_corridors: 1 != 2...
+E     
+E     ...Full output truncated (3 lines hidden), use '-vv' to show
+=========================== short test summary info ===========================
+FAILED tests/test_mvp_requests.py::test_cr04_shared_reference_is_display_selection_invariant
+1 failed in 1.39s
+
+PYTEST_EXIT=1

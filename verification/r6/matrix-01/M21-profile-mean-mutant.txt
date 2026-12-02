@@ -1,0 +1,15 @@
+COMMAND: ["C:\\Users\\nr_pr\\Documents\\Codex\\2026-12-01\\integrate-our-five-teammates-module-13\\work\\project\\prof-build-M2\\.venv\\Scripts\\python.exe", "-B", "-m", "pytest", "-q", "-p", "no:cacheprovider", "--tb=short", "--basetemp", "C:\\Users\\nr_pr\\Documents\\Codex\\2026-12-01\\integrate-our-five-teammates-module-13\\work\\r6-matrix-fte12_jl\\tmp-M21-profile-mean-mutant", "tests/test_r6_main_results.py::test_elena_profile_and_start_sensitivity_output"]
+F                                                                        [100%]
+================================== FAILURES ===================================
+_______________ test_elena_profile_and_start_sensitivity_output _______________
+tests\test_r6_main_results.py:39: in test_elena_profile_and_start_sensitivity_output
+    assert [line.split() for line in basic.strip().splitlines()] == [
+E   AssertionError: assert [['2024_4Q', ...43', '4.701']] == [['2024_4Q', ...43', '4.600']]
+E     
+E     At index 0 diff: ['2024_4Q', '43', '4.811'] != ['2024_4Q', '43', '4.610']
+E     Use -v to get more diff
+=========================== short test summary info ===========================
+FAILED tests/test_r6_main_results.py::test_elena_profile_and_start_sensitivity_output
+1 failed in 1.31s
+
+PYTEST_EXIT=1

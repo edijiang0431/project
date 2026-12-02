@@ -1,0 +1,116 @@
+COMMAND: ["C:\\Users\\nr_pr\\Documents\\Codex\\2026-12-01\\integrate-our-five-teammates-module-13\\work\\project\\prof-build-M2\\.venv\\Scripts\\python.exe", "-B", "verification\\r6\\check_provider_composition.py"]
+{
+  "AFG": {
+    "quote_count": 6,
+    "provider_count": 3,
+    "provider_names": [
+      "MoneyGram",
+      "Walmart2World",
+      "Western Union"
+    ],
+    "provider_quote_counts": {
+      "Western Union": 2,
+      "MoneyGram": 3,
+      "Walmart2World": 1
+    },
+    "cash_payout_quotes": 6,
+    "missing_pickup_locations": 5
+  },
+  "CUB": {
+    "quote_count": 4,
+    "provider_count": 3,
+    "provider_names": [
+      "Duales",
+      "TropiPay",
+      "Western Union"
+    ],
+    "provider_quote_counts": {
+      "Duales": 1,
+      "Western Union": 1,
+      "TropiPay": 2
+    },
+    "cash_payout_quotes": 2,
+    "missing_pickup_locations": 4
+  },
+  "BGD": {
+    "quote_count": 24,
+    "provider_count": 9,
+    "provider_names": [
+      "MoneyGram",
+      "Pangea",
+      "Placid Express",
+      "Remitly",
+      "Ria",
+      "Sonali Exchange Company",
+      "Walmart2World",
+      "Western Union",
+      "Wise"
+    ],
+    "provider_quote_counts": {
+      "Ria": 4,
+      "Western Union": 3,
+      "Wise": 3,
+      "Remitly": 6,
+      "MoneyGram": 3,
+      "Placid Express": 1,
+      "Pangea": 1,
+      "Walmart2World": 1,
+      "Sonali Exchange Company": 2
+    },
+    "cash_payout_quotes": 12,
+    "missing_pickup_locations": 22
+  },
+  "GUY": {
+    "quote_count": 21,
+    "provider_count": 5,
+    "provider_names": [
+      "MoneyGram",
+      "Ria",
+      "Walmart2World",
+      "Western Union",
+      "Xoom"
+    ],
+    "provider_quote_counts": {
+      "Xoom": 3,
+      "Ria": 8,
+      "Western Union": 4,
+      "MoneyGram": 2,
+      "Walmart2World": 4
+    },
+    "cash_payout_quotes": 17,
+    "missing_pickup_locations": 19
+  },
+  "ARM": {
+    "quote_count": 16,
+    "provider_count": 5,
+    "provider_names": [
+      "MoneyGram",
+      "Remitly",
+      "Ria",
+      "Walmart2World",
+      "Xoom"
+    ],
+    "provider_quote_counts": {
+      "Remitly": 6,
+      "MoneyGram": 3,
+      "Xoom": 3,
+      "Walmart2World": 1,
+      "Ria": 3
+    },
+    "cash_payout_quotes": 13,
+    "missing_pickup_locations": 15
+  }
+}
+EXIT=0
+
+COMMAND: ["C:\\Users\\nr_pr\\Documents\\Codex\\2026-12-01\\integrate-our-five-teammates-module-13\\work\\project\\prof-build-M2\\.venv\\Scripts\\python.exe", "-B", "verification\\r6\\check_schedule_benchmarks.py"]
+{
+  "eligible_200": 58,
+  "eligible_500": 57,
+  "five_transfer_benchmark_usd": "39.6000000000000020",
+  "two_transfer_benchmark_usd": "28.5999999999999990",
+  "pooled_gap_usd": "11.0000000000000030",
+  "exception_five_usd": "34.60",
+  "exception_two_usd": "53.6000000000000030"
+}
+EXIT=0

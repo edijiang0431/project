@@ -1,0 +1,58 @@
+COMMAND: ["C:\\Users\\nr_pr\\Documents\\Codex\\2026-12-01\\integrate-our-five-teammates-module-13\\work\\project\\prof-build-M2\\.venv\\Scripts\\python.exe", "-B", "-m", "pytest", "-q", "-p", "no:cacheprovider", "--tb=short", "--basetemp", "C:\\Users\\nr_pr\\Documents\\Codex\\2026-12-01\\integrate-our-five-teammates-module-13\\work\\r6-matrix-fte12_jl\\tmp-M16-payout-misassignment-mutant", "tests/test_recipient_payout.py::test_results_preserve_each_source_payout_method"]
+FFF                                                                      [100%]
+================================== FAILURES ===================================
+__________ test_results_preserve_each_source_payout_method[MEX-200] ___________
+tests\test_recipient_payout.py:58: in test_results_preserve_each_source_payout_method
+    pd.testing.assert_series_equal(actual, expected, check_names=False)
+..\..\project\prof-build-M2\.venv\Lib\site-packages\pandas\_testing\asserters.py:846: in assert_extension_array_equal
+    _testing.assert_almost_equal(
+pandas/_libs/testing.pyx:53: in pandas._libs.testing.assert_almost_equal
+    ???
+pandas/_libs/testing.pyx:171: in pandas._libs.testing.assert_almost_equal
+    ???
+E   AssertionError: Series are different
+E   
+E   Series values are different (100.0 %)
+E   [index]: [1212255156, 1212255188, 1212255189, 1212255224, 1212255225, 1212255226, 1212255415, 1212255416, 1212255417, 1212255418, 1212255419, 1212255473, 1212255489, 1212255490, 1212255534, 1212255595, 1212255596, 1212255597, 1212255598, 1212255632, 1212255633, 1212255634, 1212255651, 1212255652, 1212255653, 1212255690, 1212255853, 1212255897, 1212255911, 1212255963, 1212255965, 1212255995, 1212256007, 1212256012, 1212256016, 1212256023, 1212256032, 1212256043, 1212256050, 1212256056, 1212256077, 1212256086, 1212256087, 1212256111, 1212256112, 1212256148]
+E   [left]:  [Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Counter-only, Counter-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Counter-only, Counter-only, Internet-only, Other/unknown, Other/unknown, Counter-only, Internet-only, Internet-only, Counter-only, Counter-only, Counter-only, Counter-only, Counter-only, Counter-only, Internet-only, Counter-only, Counter-only, Counter-only, Counter-only, Internet-only]
+E   [right]: [Bank account, Bank account, Bank account, Bank account, Bank account, Bank account, Cash, Cash, Cash, Cash, Cash, Cash, Cash, Cash, Cash, Bank account, Bank account, Cash, Cash, Bank account, Cash, Cash, Cash, Cash, Cash, Cash, Cash, Cash, Cash, Bank account, Cash, Cash, Cash, Cash, Cash, Cash, Bank account, Cash, Cash, Bank account, Own/partner Bank account, Cash, Bank account, Bank account, Cash, Cash]
+E   At positional index 0, first diff: Internet-only != Bank account
+__________ test_results_preserve_each_source_payout_method[MEX-500] ___________
+tests\test_recipient_payout.py:58: in test_results_preserve_each_source_payout_method
+    pd.testing.assert_series_equal(actual, expected, check_names=False)
+..\..\project\prof-build-M2\.venv\Lib\site-packages\pandas\_testing\asserters.py:846: in assert_extension_array_equal
+    _testing.assert_almost_equal(
+pandas/_libs/testing.pyx:53: in pandas._libs.testing.assert_almost_equal
+    ???
+pandas/_libs/testing.pyx:171: in pandas._libs.testing.assert_almost_equal
+    ???
+E   AssertionError: Series are different
+E   
+E   Series values are different (100.0 %)
+E   [index]: [1212255156, 1212255188, 1212255189, 1212255224, 1212255225, 1212255226, 1212255415, 1212255416, 1212255417, 1212255418, 1212255419, 1212255473, 1212255489, 1212255490, 1212255534, 1212255595, 1212255596, 1212255597, 1212255598, 1212255632, 1212255633, 1212255634, 1212255651, 1212255652, 1212255653, 1212255690, 1212255853, 1212255897, 1212255911, 1212255963, 1212255965, 1212255995, 1212256007, 1212256012, 1212256016, 1212256023, 1212256032, 1212256043, 1212256050, 1212256056, 1212256077, 1212256086, 1212256087, 1212256111, 1212256112, 1212256148]
+E   [left]:  [Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Counter-only, Counter-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Counter-only, Counter-only, Internet-only, Other/unknown, Other/unknown, Counter-only, Internet-only, Internet-only, Counter-only, Counter-only, Counter-only, Counter-only, Counter-only, Counter-only, Internet-only, Counter-only, Counter-only, Counter-only, Counter-only, Internet-only]
+E   [right]: [Bank account, Bank account, Bank account, Bank account, Bank account, Bank account, Cash, Cash, Cash, Cash, Cash, Cash, Cash, Cash, Cash, Bank account, Bank account, Cash, Cash, Bank account, Cash, Cash, Cash, Cash, Cash, Cash, Cash, Cash, Cash, Bank account, Cash, Cash, Cash, Cash, Cash, Cash, Bank account, Cash, Cash, Bank account, Own/partner Bank account, Cash, Bank account, Bank account, Cash, Cash]
+E   At positional index 0, first diff: Internet-only != Bank account
+__________ test_results_preserve_each_source_payout_method[LBR-200] ___________
+tests\test_recipient_payout.py:58: in test_results_preserve_each_source_payout_method
+    pd.testing.assert_series_equal(actual, expected, check_names=False)
+..\..\project\prof-build-M2\.venv\Lib\site-packages\pandas\_testing\asserters.py:846: in assert_extension_array_equal
+    _testing.assert_almost_equal(
+pandas/_libs/testing.pyx:53: in pandas._libs.testing.assert_almost_equal
+    ???
+pandas/_libs/testing.pyx:171: in pandas._libs.testing.assert_almost_equal
+    ???
+E   AssertionError: Series are different
+E   
+E   Series values are different (100.0 %)
+E   [index]: [1212255302, 1212255303, 1212255471, 1212255472, 1212255494, 1212255495, 1212255496, 1212255524, 1212255525, 1212255526, 1212255723, 1212255724, 1212255810, 1212255811, 1212255812, 1212255836, 1212255837, 1212255861, 1212255891, 1212255991]
+E   [left]:  [Internet-only, Internet-only, Counter-only, Counter-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Counter-only, Counter-only, Internet-only]
+E   [right]: [Bank account, Mobile wallet, Cash, Cash, Cash, Cash, Cash, Cash, Cash, Cash, Cash, Cash, Cash, Cash, Cash, Mobile wallet, Mobile wallet, Cash, Cash, Cash]
+E   At positional index 0, first diff: Internet-only != Bank account
+=========================== short test summary info ===========================
+FAILED tests/test_recipient_payout.py::test_results_preserve_each_source_payout_method[MEX-200]
+FAILED tests/test_recipient_payout.py::test_results_preserve_each_source_payout_method[MEX-500]
+FAILED tests/test_recipient_payout.py::test_results_preserve_each_source_payout_method[LBR-200]
+3 failed in 1.93s
+
+PYTEST_EXIT=1

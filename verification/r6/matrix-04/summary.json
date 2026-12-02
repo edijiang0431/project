@@ -1,0 +1,58 @@
+{
+  "base_commit": "2e40f10a5a1c3a58f336bc49fbfafeb05ba15574",
+  "python": "3.14.7 (main, Aug 14 2026, 15:39:58) [MSC v.1944 64 bit (AMD64)]",
+  "working_production_unchanged": true,
+  "prepared_sha256": "fe8d6f2921450494ca27ff9503e50e1d24f53934af1bc4bddb02566bac205910",
+  "results": [
+    {
+      "id": "M36-schedule-dollar-scale",
+      "groups": [
+        "L1",
+        "L2"
+      ],
+      "file": "verification/r6/check_schedule_benchmarks.py",
+      "old": "Decimal('1000') * percent / 100",
+      "new": "Decimal('1000') * percent / 10",
+      "test": "test_r6_main_results.py::test_schedule_benchmark_dollars_and_exception",
+      "status": "caught",
+      "mutant_exit": 1,
+      "restored_exit": 0,
+      "failure_excerpt": [
+        "E   AssertionError: five_transfer_benchmark_usd",
+        "E   assert Decimal('396....000000000200') == 39.60 \u00b1 ???",
+        "E     ",
+        "E     comparison failed",
+        "E     Obtained: 396.0000000000000200",
+        "E     Expected: 39.60 \u00b1 ???",
+        "FAILED tests/test_r6_main_results.py::test_schedule_benchmark_dollars_and_exception"
+      ]
+    },
+    {
+      "id": "M37-published-dollar-scale",
+      "groups": [
+        "I2"
+      ],
+      "file": "prof-build-M2/src/evidence_summaries.py",
+      "old": "out.total_cost_pct * out.transfer_amount_usd / 100",
+      "new": "out.total_cost_pct * out.transfer_amount_usd / 10",
+      "test": "test_mvp_requests.py::test_cr10_service_components_preserve_published_cost",
+      "status": "caught",
+      "mutant_exit": 1,
+      "restored_exit": 0,
+      "failure_excerpt": [
+        "E   assert np.float64(52.0) == 5.2 \u00b1 5.2e-06",
+        "E     ",
+        "E     comparison failed",
+        "E     Obtained: 52.0",
+        "E     Expected: 5.2 \u00b1 5.2e-06",
+        "FAILED tests/test_mvp_requests.py::test_cr10_service_components_preserve_published_cost"
+      ]
+    }
+  ],
+  "source_sha256": {
+    "verification/r6/check_schedule_benchmarks.py": "88f6eeb45817aa58e0f4faf3331a3756eeb68ee50ebec51b6519435099a609ee",
+    "prof-build-M2/src/evidence_summaries.py": "bc6f8715c4fe5579e8f831ff00147640fd99b1ca027dd68cb4a0f58cba351cf2"
+  },
+  "new_test_sha256": "9833ad6c4bd807a86a035d18ebe61fab2629cfc66fee6940b8420af8d9846606",
+  "temporary_copy_removed": true
+}

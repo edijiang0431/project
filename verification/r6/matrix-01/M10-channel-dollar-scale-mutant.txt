@@ -1,0 +1,25 @@
+COMMAND: ["C:\\Users\\nr_pr\\Documents\\Codex\\2026-12-01\\integrate-our-five-teammates-module-13\\work\\project\\prof-build-M2\\.venv\\Scripts\\python.exe", "-B", "-m", "pytest", "-q", "-p", "no:cacheprovider", "--tb=short", "--basetemp", "C:\\Users\\nr_pr\\Documents\\Codex\\2026-12-01\\integrate-our-five-teammates-module-13\\work\\r6-matrix-fte12_jl\\tmp-M10-channel-dollar-scale-mutant", "tests/test_mvp_requests.py::test_cr02_channel_dollar_difference"]
+FF..                                                                     [100%]
+================================== FAILURES ===================================
+______ test_cr02_channel_dollar_difference[4.6-1.18-Counter-only higher] ______
+tests\test_mvp_requests.py:34: in test_cr02_channel_dollar_difference
+    assert row.counter_minus_internet_usd == pytest.approx(expected)
+E   assert np.float64(11.799999999999997) == 1.18 ± 1.2e-06
+E     
+E     comparison failed
+E     Obtained: 11.799999999999997
+E     Expected: 1.18 ± 1.2e-06
+____ test_cr02_channel_dollar_difference[3.42--1.18-Internet-only higher] _____
+tests\test_mvp_requests.py:34: in test_cr02_channel_dollar_difference
+    assert row.counter_minus_internet_usd == pytest.approx(expected)
+E   assert np.float64(-1...9999999999997) == -1.18 ± 1.2e-06
+E     
+E     comparison failed
+E     Obtained: -11.799999999999997
+E     Expected: -1.18 ± 1.2e-06
+=========================== short test summary info ===========================
+FAILED tests/test_mvp_requests.py::test_cr02_channel_dollar_difference[4.6-1.18-Counter-only higher]
+FAILED tests/test_mvp_requests.py::test_cr02_channel_dollar_difference[3.42--1.18-Internet-only higher]
+2 failed, 2 passed in 1.36s
+
+PYTEST_EXIT=1

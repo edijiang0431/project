@@ -1,0 +1,5 @@
+COMMAND: ["C:\\Users\\nr_pr\\Documents\\Codex\\2026-12-01\\integrate-our-five-teammates-module-13\\work\\project\\prof-build-M2\\.venv\\Scripts\\python.exe", "-B", "-m", "pytest", "-q", "-p", "no:cacheprovider", "--tb=short", "--basetemp", "C:\\Users\\nr_pr\\Documents\\Codex\\2026-12-01\\integrate-our-five-teammates-module-13\\work\\r6-matrix-sjiqs24e\\tmp-M31-provider-rows-truncated-restored", "tests/test_part4_calculation_claims.py::test_real_mexico_latest_quarter_independent_crosscheck"]
+.                                                                        [100%]
+1 passed in 1.76s
+
+PYTEST_EXIT=0

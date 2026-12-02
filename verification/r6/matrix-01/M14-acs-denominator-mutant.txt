@@ -1,0 +1,16 @@
+COMMAND: ["C:\\Users\\nr_pr\\Documents\\Codex\\2026-12-01\\integrate-our-five-teammates-module-13\\work\\project\\prof-build-M2\\.venv\\Scripts\\python.exe", "-B", "-m", "pytest", "-q", "-p", "no:cacheprovider", "--tb=short", "--basetemp", "C:\\Users\\nr_pr\\Documents\\Codex\\2026-12-01\\integrate-our-five-teammates-module-13\\work\\r6-matrix-fte12_jl\\tmp-M14-acs-denominator-mutant", "tests/test_acs_evidence.py::test_population_share_uses_all_county_foreign_born_residents"]
+F                                                                        [100%]
+================================== FAILURES ===================================
+________ test_population_share_uses_all_county_foreign_born_residents _________
+tests\test_acs_evidence.py:29: in test_population_share_uses_all_county_foreign_born_residents
+    assert mexico.relevance_rating / 5 == pytest.approx(int(row['B05006_E160']) / int(row['B05006_E001']))
+E   assert np.float64(0.5338169379791305) == 0.34803171405999545 ± 3.5e-07
+E     
+E     comparison failed
+E     Obtained: 0.5338169379791305
+E     Expected: 0.34803171405999545 ± 3.5e-07
+=========================== short test summary info ===========================
+FAILED tests/test_acs_evidence.py::test_population_share_uses_all_county_foreign_born_residents
+1 failed in 1.03s
+
+PYTEST_EXIT=1

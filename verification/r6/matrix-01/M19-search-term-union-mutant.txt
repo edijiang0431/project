@@ -1,0 +1,16 @@
+COMMAND: ["C:\\Users\\nr_pr\\Documents\\Codex\\2026-12-01\\integrate-our-five-teammates-module-13\\work\\project\\prof-build-M2\\.venv\\Scripts\\python.exe", "-B", "-m", "pytest", "-q", "-p", "no:cacheprovider", "--tb=short", "--basetemp", "C:\\Users\\nr_pr\\Documents\\Codex\\2026-12-01\\integrate-our-five-teammates-module-13\\work\\r6-matrix-fte12_jl\\tmp-M19-search-term-union-mutant", "tests/test_part4_provider_search_sort.py::test_provider_search_matches_terms_across_fields"]
+F                                                                        [100%]
+================================== FAILURES ===================================
+______________ test_provider_search_matches_terms_across_fields _______________
+tests\test_part4_provider_search_sort.py:59: in test_provider_search_matches_terms_across_fields
+    assert actual.service_id.tolist() == ["1212255489"], query
+E   AssertionError: MoneyGram 2025 Q3
+E   assert ['1212255489'...arlier-quote'] == ['1212255489']
+E     
+E     Left contains 2 more items, first extra item: 'other-provider'
+E     Use -v to get more diff
+=========================== short test summary info ===========================
+FAILED tests/test_part4_provider_search_sort.py::test_provider_search_matches_terms_across_fields
+1 failed in 0.11s
+
+PYTEST_EXIT=1

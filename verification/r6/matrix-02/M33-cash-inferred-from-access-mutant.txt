@@ -1,0 +1,12 @@
+COMMAND: ["C:\\Users\\nr_pr\\Documents\\Codex\\2026-12-01\\integrate-our-five-teammates-module-13\\work\\project\\prof-build-M2\\.venv\\Scripts\\python.exe", "-B", "-m", "pytest", "-q", "-p", "no:cacheprovider", "--tb=short", "--basetemp", "C:\\Users\\nr_pr\\Documents\\Codex\\2026-12-01\\integrate-our-five-teammates-module-13\\work\\r6-matrix-sjiqs24e\\tmp-M33-cash-inferred-from-access-mutant", "tests/test_r6_main_results.py::test_ifad_case_recorded_name_and_location_counts"]
+F                                                                        [100%]
+================================== FAILURES ===================================
+______________ test_ifad_case_recorded_name_and_location_counts _______________
+tests\test_r6_main_results.py:138: in test_ifad_case_recorded_name_and_location_counts
+    assert afg['quote_count'] == afg['cash_payout_quotes'] == 6
+E   assert 6 == 4
+=========================== short test summary info ===========================
+FAILED tests/test_r6_main_results.py::test_ifad_case_recorded_name_and_location_counts
+1 failed in 1.34s
+
+PYTEST_EXIT=1

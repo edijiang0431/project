@@ -1,0 +1,5 @@
+COMMAND: ["C:\\Users\\nr_pr\\Documents\\Codex\\2026-12-01\\integrate-our-five-teammates-module-13\\work\\project\\prof-build-M2\\.venv\\Scripts\\python.exe", "-B", "-m", "pytest", "-q", "-p", "no:cacheprovider", "--tb=short", "--basetemp", "C:\\Users\\nr_pr\\Documents\\Codex\\2026-12-01\\integrate-our-five-teammates-module-13\\work\\r6-matrix-2dux13mm\\tmp-M38-channel-mean-restored", "tests/test_kanishk_channel_costs.py::test_real_mexico_channel_medians_and_counts_match_independent_csv"]
+.                                                                        [100%]
+1 passed in 1.14s
+
+PYTEST_EXIT=0

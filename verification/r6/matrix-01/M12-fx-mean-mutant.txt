@@ -1,0 +1,13 @@
+COMMAND: ["C:\\Users\\nr_pr\\Documents\\Codex\\2026-12-01\\integrate-our-five-teammates-module-13\\work\\project\\prof-build-M2\\.venv\\Scripts\\python.exe", "-B", "-m", "pytest", "-q", "-p", "no:cacheprovider", "--tb=short", "--basetemp", "C:\\Users\\nr_pr\\Documents\\Codex\\2026-12-01\\integrate-our-five-teammates-module-13\\work\\r6-matrix-fte12_jl\\tmp-M12-fx-mean-mutant", "tests/test_r6_main_results.py::test_fee_and_fx_medians_exclude_opaque_values"]
+F                                                                        [100%]
+================================== FAILURES ===================================
+________________ test_fee_and_fx_medians_exclude_opaque_values ________________
+tests\test_r6_main_results.py:128: in test_fee_and_fx_medians_exclude_opaque_values
+    assert fx.median_exchange_margin == 0.
+E   assert np.float64(3.0) == 0.0
+E    +  where np.float64(3.0) = source_code                         USA\nsending_country           United States\nreceiving_country                Mexic...           USD\nmedian_exchange_margin              3.0\nfx_margin_observations                3\nName: MEX, dtype: object.median_exchange_margin
+=========================== short test summary info ===========================
+FAILED tests/test_r6_main_results.py::test_fee_and_fx_medians_exclude_opaque_values
+1 failed in 1.26s
+
+PYTEST_EXIT=1

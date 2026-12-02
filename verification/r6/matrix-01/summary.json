@@ -1,0 +1,655 @@
+{
+  "base_commit": "2e40f10a5a1c3a58f336bc49fbfafeb05ba15574",
+  "python": "3.14.7 (main, Aug 14 2026, 15:39:58) [MSC v.1944 64 bit (AMD64)]",
+  "working_production_unchanged": true,
+  "results": [
+    {
+      "id": "M01-pooled-mean",
+      "groups": [
+        "D1",
+        "L1",
+        "I1"
+      ],
+      "file": "prof-build-M2/src/calculate_summaries.py",
+      "old": "median_total_cost=('_eligible_cost','median')",
+      "new": "median_total_cost=('_eligible_cost','mean')",
+      "test": "test_calculation.py::test_pooled_and_order",
+      "status": "caught",
+      "mutant_exit": 1,
+      "restored_exit": 0,
+      "failure_excerpt": [
+        "E   assert np.float64(3.6666666666666665) == 1",
+        "FAILED tests/test_calculation.py::test_pooled_and_order - assert np.float64(3..."
+      ],
+      "initial_status": "caught"
+    },
+    {
+      "id": "M02-cost-eligibility",
+      "groups": [
+        "D1",
+        "E1",
+        "L1",
+        "I1"
+      ],
+      "file": "prof-build-M2/src/calculate_summaries.py",
+      "old": "df[prefix+'_total_cost_pct'].where(df.transparent.eq('yes'))",
+      "new": "df[prefix+'_total_cost_pct']",
+      "test": "test_calculation.py::test_three_corridor_normalization_and_transparency",
+      "status": "caught",
+      "mutant_exit": 1,
+      "restored_exit": 0,
+      "failure_excerpt": [
+        "E   assert (np.float64(0.5) == 1)",
+        "FAILED tests/test_calculation.py::test_three_corridor_normalization_and_transparency"
+      ],
+      "initial_status": "caught"
+    },
+    {
+      "id": "M03-disclosure-denominator",
+      "groups": [
+        "D1",
+        "D2",
+        "E1",
+        "L1",
+        "I1"
+      ],
+      "file": "prof-build-M2/src/calculate_summaries.py",
+      "old": "out.non_transparent_quotes/out.total_quotes",
+      "new": "out.non_transparent_quotes/out.observations",
+      "test": "test_calculation.py::test_three_corridor_normalization_and_transparency",
+      "status": "caught",
+      "mutant_exit": 1,
+      "restored_exit": 0,
+      "failure_excerpt": [
+        "E   assert np.float64(2.0) == (2 / 3)",
+        "FAILED tests/test_calculation.py::test_three_corridor_normalization_and_transparency"
+      ],
+      "initial_status": "caught"
+    },
+    {
+      "id": "M04-wrong-basket",
+      "groups": [
+        "D1",
+        "L1",
+        "I1",
+        "I2"
+      ],
+      "file": "prof-build-M2/src/calculate_summaries.py",
+      "old": "prefix='cc1' if transfer_amount_usd==200 else 'cc2'",
+      "new": "prefix='cc1'",
+      "test": "test_amount_consistency.py::test_amount_selection_is_consistent_across_result_tables",
+      "status": "caught",
+      "mutant_exit": 1,
+      "restored_exit": 0,
+      "failure_excerpt": [
+        "E   assert np.float64(3.5) == 7.0 \u00b1 7.0e-06",
+        "E     ",
+        "E     comparison failed",
+        "E     Obtained: 3.5",
+        "E     Expected: 7.0 \u00b1 7.0e-06",
+        "FAILED tests/test_amount_consistency.py::test_amount_selection_is_consistent_across_result_tables"
+      ],
+      "initial_status": "caught"
+    },
+    {
+      "id": "M05-ignored-period-filter",
+      "groups": [
+        "D1",
+        "E1",
+        "L1",
+        "I1"
+      ],
+      "file": "prof-build-M2/src/filter_data.py",
+      "old": "mask &= quotes.period.isin(ps)",
+      "new": "mask |= quotes.period.isin(ps)",
+      "test": "test_part4_dashboard_claims.py::test_display_filters_and_shared_reference_use_their_respective_scopes",
+      "status": "rejected-by-production-guard",
+      "mutant_exit": 1,
+      "restored_exit": 0,
+      "failure_excerpt": [
+        "E   ValueError: Filtered rows disagree with resolved selections / destination labels",
+        "FAILED tests/test_part4_dashboard_claims.py::test_display_filters_and_shared_reference_use_their_respective_scopes"
+      ],
+      "initial_status": "needs-inspection"
+    },
+    {
+      "id": "M06-displayed-only-reference",
+      "groups": [
+        "D2",
+        "A1"
+      ],
+      "file": "prof-build-M2/src/dashboard_workflow.py",
+      "old": "build_cost_reference(self.quotes, rp, amount)",
+      "new": "build_cost_reference(filtered, rp, amount)",
+      "test": "test_mvp_requests.py::test_cr04_shared_reference_is_display_selection_invariant",
+      "status": "caught",
+      "mutant_exit": 1,
+      "restored_exit": 0,
+      "failure_excerpt": [
+        "E   AssertionError: assert CostReference...ximum_pct=6.0) == CostReference...ximum_pct=6.0)",
+        "E     ",
+        "E     Omitting 4 identical items, use -vv to show",
+        "E     Differing attributes:",
+        "E     ['valid_corridors', 'minimum_pct']",
+        "E     ",
+        "E     Drill down into differing attribute valid_corridors:",
+        "E       valid_corridors: 1 != 2...",
+        "E     ",
+        "E     ...Full output truncated (3 lines hidden), use '-vv' to show",
+        "FAILED tests/test_mvp_requests.py::test_cr04_shared_reference_is_display_selection_invariant"
+      ],
+      "initial_status": "caught"
+    },
+    {
+      "id": "M07-wrong-normalization",
+      "groups": [
+        "D2",
+        "A1"
+      ],
+      "file": "prof-build-M2/src/calculate_summaries.py",
+      "old": "(cor.median_total_cost-low)/(high-low)",
+      "new": "cor.median_total_cost/(high-low)",
+      "test": "test_mvp_requests.py::test_cr04_shared_reference_is_display_selection_invariant",
+      "status": "caught",
+      "mutant_exit": 1,
+      "restored_exit": 0,
+      "failure_excerpt": [
+        "E   assert np.float64(3.0) == 1",
+        "E    +  where np.float64(3.0) = source_code                              USA\\nsending_country                United States\\nreceiving_country           ... 0.0\\ncampaign_priority_score                  2.0\\nunscored_reasons                          ()\\nName: MEX, dtype: object.cost_normalized",
+        "FAILED tests/test_mvp_requests.py::test_cr04_shared_reference_is_display_selection_invariant"
+      ],
+      "initial_status": "caught"
+    },
+    {
+      "id": "M08-ignored-score-weights",
+      "groups": [
+        "D2",
+        "A1",
+        "I1"
+      ],
+      "file": "prof-build-M2/src/calculate_summaries.py",
+      "old": "else: score+=w*v",
+      "new": "else: score+=v",
+      "test": "test_dashboard_improvements.py::test_two_component_weights_and_hand_calculated_scores",
+      "status": "caught",
+      "mutant_exit": 1,
+      "restored_exit": 0,
+      "failure_excerpt": [
+        "E   assert np.float64(1.0) == 0.6666666666666666 \u00b1 6.7e-07",
+        "E     ",
+        "E     comparison failed",
+        "E     Obtained: 1.0",
+        "E     Expected: 0.6666666666666666 \u00b1 6.7e-07",
+        "FAILED tests/test_dashboard_improvements.py::test_two_component_weights_and_hand_calculated_scores"
+      ],
+      "initial_status": "caught"
+    },
+    {
+      "id": "M09-reversed-ranking",
+      "groups": [
+        "I1"
+      ],
+      "file": "prof-build-M2/src/calculate_summaries.py",
+      "old": "ascending=[False,True,True]",
+      "new": "ascending=[True,True,True]",
+      "test": "test_r6_main_results.py::test_ranked_corridor_shortlist",
+      "status": "caught",
+      "mutant_exit": 1,
+      "restored_exit": 0,
+      "failure_excerpt": [
+        "E   AssertionError: assert ['NGA', 'PAK'... 'ETH', 'PAN'] == ['AFG', 'CUB'... 'GUY', 'ARM']",
+        "E     ",
+        "E     At index 0 diff: 'NGA' != 'AFG'",
+        "E     Use -v to get more diff",
+        "FAILED tests/test_r6_main_results.py::test_ranked_corridor_shortlist - Assert..."
+      ],
+      "initial_status": "caught"
+    },
+    {
+      "id": "M10-channel-dollar-scale",
+      "groups": [
+        "W1"
+      ],
+      "file": "prof-build-M2/src/evidence_summaries.py",
+      "old": "counter_minus_internet_usd=delta * results.metadata.transfer_amount_usd / 100",
+      "new": "counter_minus_internet_usd=delta * results.metadata.transfer_amount_usd / 10",
+      "test": "test_mvp_requests.py::test_cr02_channel_dollar_difference",
+      "status": "caught",
+      "mutant_exit": 1,
+      "restored_exit": 0,
+      "failure_excerpt": [
+        "E   assert np.float64(11.799999999999997) == 1.18 \u00b1 1.2e-06",
+        "E     ",
+        "E     comparison failed",
+        "E     Obtained: 11.799999999999997",
+        "E     Expected: 1.18 \u00b1 1.2e-06",
+        "E   assert np.float64(-1...9999999999997) == -1.18 \u00b1 1.2e-06",
+        "E     ",
+        "E     comparison failed",
+        "E     Obtained: -11.799999999999997",
+        "E     Expected: -1.18 \u00b1 1.2e-06",
+        "FAILED tests/test_mvp_requests.py::test_cr02_channel_dollar_difference[4.6-1.18-Counter-only higher]",
+        "FAILED tests/test_mvp_requests.py::test_cr02_channel_dollar_difference[3.42--1.18-Internet-only higher]"
+      ],
+      "initial_status": "caught"
+    },
+    {
+      "id": "M11-fee-mean",
+      "groups": [
+        "I2"
+      ],
+      "file": "prof-build-M2/src/calculate_summaries.py",
+      "old": "median_transfer_fee=('_fee','median')",
+      "new": "median_transfer_fee=('_fee','mean')",
+      "test": "test_r6_main_results.py::test_fee_and_fx_medians_exclude_opaque_values",
+      "status": "caught",
+      "mutant_exit": 1,
+      "restored_exit": 0,
+      "failure_excerpt": [
+        "E   assert np.float64(4.0) == 1.0",
+        "E    +  where np.float64(4.0) = source_code                      USA\\nsending_country        United States\\nreceiving_country             Mexico\\nfee_cur...                 USD\\nmedian_transfer_fee              4.0\\nfee_observations                   3\\nName: MEX, dtype: object.median_transfer_fee",
+        "FAILED tests/test_r6_main_results.py::test_fee_and_fx_medians_exclude_opaque_values"
+      ],
+      "initial_status": "caught"
+    },
+    {
+      "id": "M12-fx-mean",
+      "groups": [
+        "I2"
+      ],
+      "file": "prof-build-M2/src/calculate_summaries.py",
+      "old": "median_exchange_margin=('_margin','median')",
+      "new": "median_exchange_margin=('_margin','mean')",
+      "test": "test_r6_main_results.py::test_fee_and_fx_medians_exclude_opaque_values",
+      "status": "caught",
+      "mutant_exit": 1,
+      "restored_exit": 0,
+      "failure_excerpt": [
+        "E   assert np.float64(3.0) == 0.0",
+        "E    +  where np.float64(3.0) = source_code                         USA\\nsending_country           United States\\nreceiving_country                Mexic...           USD\\nmedian_exchange_margin              3.0\\nfx_margin_observations                3\\nName: MEX, dtype: object.median_exchange_margin",
+        "FAILED tests/test_r6_main_results.py::test_fee_and_fx_medians_exclude_opaque_values"
+      ],
+      "initial_status": "caught"
+    },
+    {
+      "id": "M13-service-dollar-scale",
+      "groups": [
+        "I2"
+      ],
+      "file": "prof-build-M2/src/evidence_summaries.py",
+      "old": "out.exchange_rate_margin * out.transfer_amount_usd / 100",
+      "new": "out.exchange_rate_margin * out.transfer_amount_usd / 10",
+      "test": "test_mvp_requests.py::test_cr10_service_components_preserve_published_cost",
+      "status": "caught",
+      "mutant_exit": 1,
+      "restored_exit": 0,
+      "failure_excerpt": [
+        "E   assert np.float64(22.000000000000004) == 2.2 \u00b1 2.2e-06",
+        "E     ",
+        "E     comparison failed",
+        "E     Obtained: 22.000000000000004",
+        "E     Expected: 2.2 \u00b1 2.2e-06",
+        "FAILED tests/test_mvp_requests.py::test_cr10_service_components_preserve_published_cost"
+      ],
+      "initial_status": "caught"
+    },
+    {
+      "id": "M14-acs-denominator",
+      "groups": [
+        "A1"
+      ],
+      "file": "prof-build-M2/src/acs_evidence.py",
+      "old": "return 5 * estimate / total",
+      "new": "return 5 * estimate / (total - estimate)",
+      "test": "test_acs_evidence.py::test_population_share_uses_all_county_foreign_born_residents",
+      "status": "caught",
+      "mutant_exit": 1,
+      "restored_exit": 0,
+      "failure_excerpt": [
+        "E   assert np.float64(0.5338169379791305) == 0.34803171405999545 \u00b1 3.5e-07",
+        "E     ",
+        "E     comparison failed",
+        "E     Obtained: 0.5338169379791305",
+        "E     Expected: 0.34803171405999545 \u00b1 3.5e-07",
+        "FAILED tests/test_acs_evidence.py::test_population_share_uses_all_county_foreign_born_residents"
+      ],
+      "initial_status": "caught"
+    },
+    {
+      "id": "M15-relevance-scale",
+      "groups": [
+        "A1",
+        "D2"
+      ],
+      "file": "prof-build-M2/src/calculate_summaries.py",
+      "old": "(cor.relevance_rating/5).where(complete)",
+      "new": "(cor.relevance_rating/10).where(complete)",
+      "test": "test_calculation.py::test_fixture",
+      "status": "caught",
+      "mutant_exit": 1,
+      "restored_exit": 0,
+      "failure_excerpt": [
+        "E   assert [0.575, 0.075] == [0.65, 0.15]",
+        "E     ",
+        "E     At index 0 diff: 0.575 != 0.65",
+        "E     Use -v to get more diff",
+        "FAILED tests/test_calculation.py::test_fixture - assert [0.575, 0.075] == [0...."
+      ],
+      "initial_status": "caught"
+    },
+    {
+      "id": "M16-payout-misassignment",
+      "groups": [
+        "C1"
+      ],
+      "file": "prof-build-M2/src/calculate_summaries.py",
+      "old": "details['provider']=details.firm",
+      "new": "details['provider']=details.firm\n    details['pickup_method']=details.channel_category",
+      "test": "test_recipient_payout.py::test_results_preserve_each_source_payout_method",
+      "status": "caught",
+      "mutant_exit": 1,
+      "restored_exit": 0,
+      "failure_excerpt": [
+        "E   AssertionError: Series are different",
+        "E   ",
+        "E   Series values are different (100.0 %)",
+        "E   [index]: [1212255156, 1212255188, 1212255189, 1212255224, 1212255225, 1212255226, 1212255415, 1212255416, 1212255417, 1212255418, 1212255419, 1212255473, 1212255489, 1212255490, 1212255534, 1212255595, 1212255596, 1212255597, 1212255598, 1212255632, 1212255633, 1212255634, 1212255651, 1212255652, 1212255653, 1212255690, 1212255853, 1212255897, 1212255911, 1212255963, 1212255965, 1212255995, 1212256007, 1212256012, 1212256016, 1212256023, 1212256032, 1212256043, 1212256050, 1212256056, 1212256077, 1212256086, 1212256087, 1212256111, 1212256112, 1212256148]",
+        "E   [left]:  [Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Counter-only, Counter-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Counter-only, Counter-only, Internet-only, Other/unknown, Other/unknown, Counter-only, Internet-only, Internet-only, Counter-only, Counter-only, Counter-only, Counter-only, Counter-only, Counter-only, Internet-only, Counter-only, Counter-only, Counter-only, Counter-only, Internet-only]",
+        "E   [right]: [Bank account, Bank account, Bank account, Bank account, Bank account, Bank account, Cash, Cash, Cash, Cash, Cash, Cash, Cash, Cash, Cash, Bank account, Bank account, Cash, Cash, Bank account, Cash, Cash, Cash, Cash, Cash, Cash, Cash, Cash, Cash, Bank account, Cash, Cash, Cash, Cash, Cash, Cash, Bank account, Cash, Cash, Bank account, Own/partner Bank account, Cash, Bank account, Bank account, Cash, Cash]",
+        "E   At positional index 0, first diff: Internet-only != Bank account",
+        "E   AssertionError: Series are different",
+        "E   ",
+        "E   Series values are different (100.0 %)",
+        "E   [index]: [1212255156, 1212255188, 1212255189, 1212255224, 1212255225, 1212255226, 1212255415, 1212255416, 1212255417, 1212255418, 1212255419, 1212255473, 1212255489, 1212255490, 1212255534, 1212255595, 1212255596, 1212255597, 1212255598, 1212255632, 1212255633, 1212255634, 1212255651, 1212255652, 1212255653, 1212255690, 1212255853, 1212255897, 1212255911, 1212255963, 1212255965, 1212255995, 1212256007, 1212256012, 1212256016, 1212256023, 1212256032, 1212256043, 1212256050, 1212256056, 1212256077, 1212256086, 1212256087, 1212256111, 1212256112, 1212256148]",
+        "E   [left]:  [Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Counter-only, Counter-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Counter-only, Counter-only, Internet-only, Other/unknown, Other/unknown, Counter-only, Internet-only, Internet-only, Counter-only, Counter-only, Counter-only, Counter-only, Counter-only, Counter-only, Internet-only, Counter-only, Counter-only, Counter-only, Counter-only, Internet-only]",
+        "E   [right]: [Bank account, Bank account, Bank account, Bank account, Bank account, Bank account, Cash, Cash, Cash, Cash, Cash, Cash, Cash, Cash, Cash, Bank account, Bank account, Cash, Cash, Bank account, Cash, Cash, Cash, Cash, Cash, Cash, Cash, Cash, Cash, Bank account, Cash, Cash, Cash, Cash, Cash, Cash, Bank account, Cash, Cash, Bank account, Own/partner Bank account, Cash, Bank account, Bank account, Cash, Cash]",
+        "E   At positional index 0, first diff: Internet-only != Bank account",
+        "E   AssertionError: Series are different",
+        "E   ",
+        "E   Series values are different (100.0 %)",
+        "E   [index]: [1212255302, 1212255303, 1212255471, 1212255472, 1212255494, 1212255495, 1212255496, 1212255524, 1212255525, 1212255526, 1212255723, 1212255724, 1212255810, 1212255811, 1212255812, 1212255836, 1212255837, 1212255861, 1212255891, 1212255991]",
+        "E   [left]:  [Internet-only, Internet-only, Counter-only, Counter-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Internet-only, Counter-only, Counter-only, Internet-only]",
+        "E   [right]: [Bank account, Mobile wallet, Cash, Cash, Cash, Cash, Cash, Cash, Cash, Cash, Cash, Cash, Cash, Cash, Cash, Mobile wallet, Mobile wallet, Cash, Cash, Cash]",
+        "E   At positional index 0, first diff: Internet-only != Bank account",
+        "FAILED tests/test_recipient_payout.py::test_results_preserve_each_source_payout_method[MEX-200]",
+        "FAILED tests/test_recipient_payout.py::test_results_preserve_each_source_payout_method[MEX-500]",
+        "FAILED tests/test_recipient_payout.py::test_results_preserve_each_source_payout_method[LBR-200]"
+      ],
+      "initial_status": "caught"
+    },
+    {
+      "id": "M17-wrong-negative-minimum",
+      "groups": [
+        "N1"
+      ],
+      "file": "prof-build-M2/src/dashboard_presentation.py",
+      "old": "negative.total_cost_pct.idxmin()",
+      "new": "negative.total_cost_pct.idxmax()",
+      "test": "test_pricing_caveats.py::test_real_mexico_negative_quote_without_reference_rate_warning",
+      "status": "caught",
+      "mutant_exit": 1,
+      "restored_exit": 0,
+      "failure_excerpt": [
+        "E   assert False",
+        "E    +  where False = any(<generator object test_real_mexico_negative_quote_without_reference_rate_warning.<locals>.<genexpr> at 0x0000028E9C8893C0>)",
+        "FAILED tests/test_pricing_caveats.py::test_real_mexico_negative_quote_without_reference_rate_warning"
+      ],
+      "initial_status": "caught"
+    },
+    {
+      "id": "M18-negative-count",
+      "groups": [
+        "N1"
+      ],
+      "file": "prof-build-M2/src/dashboard_presentation.py",
+      "old": "{len(negative)} of {len(rows)}",
+      "new": "{len(rows)} of {len(rows)}",
+      "test": "test_r6_main_results.py::test_negative_cost_caveat_counts_and_lowest_quote",
+      "status": "caught",
+      "mutant_exit": 1,
+      "restored_exit": 0,
+      "failure_excerpt": [
+        "E   AssertionError: assert '2 of 4 selected historical quotes' in 'Mexico: 4 of 4 selected historical quotes have a negative total cost. Lowest: -3.00% (service lowest, 2024 Q1). Check the original quote and current terms before treating a negative value as an available saving.'",
+        "FAILED tests/test_r6_main_results.py::test_negative_cost_caveat_counts_and_lowest_quote"
+      ],
+      "initial_status": "caught"
+    },
+    {
+      "id": "M19-search-term-union",
+      "groups": [
+        "N1",
+        "C1"
+      ],
+      "file": "prof-build-M2/src/dashboard_presentation.py",
+      "old": "matches &= term_matches.any(axis=1)",
+      "new": "matches |= term_matches.any(axis=1)",
+      "test": "test_part4_provider_search_sort.py::test_provider_search_matches_terms_across_fields",
+      "status": "caught",
+      "mutant_exit": 1,
+      "restored_exit": 0,
+      "failure_excerpt": [
+        "E   AssertionError: MoneyGram 2025 Q3",
+        "E   assert ['1212255489'...arlier-quote'] == ['1212255489']",
+        "E     ",
+        "E     Left contains 2 more items, first extra item: 'other-provider'",
+        "E     Use -v to get more diff",
+        "FAILED tests/test_part4_provider_search_sort.py::test_provider_search_matches_terms_across_fields"
+      ],
+      "initial_status": "caught"
+    },
+    {
+      "id": "M20-profile-uses-quote-id",
+      "groups": [
+        "E2"
+      ],
+      "file": "cases/elena/verification/verify_elena_trends.py",
+      "old": "'firm', 'payment_instrument', 'access_point', 'pickup_method',",
+      "new": "'id', 'firm', 'payment_instrument', 'access_point', 'pickup_method',",
+      "test": "test_r6_main_results.py::test_elena_profile_and_start_sensitivity_output",
+      "status": "caught",
+      "mutant_exit": 1,
+      "restored_exit": 0,
+      "failure_excerpt": [
+        "E   assert 0 == 43",
+        "FAILED tests/test_r6_main_results.py::test_elena_profile_and_start_sensitivity_output"
+      ],
+      "initial_status": "caught"
+    },
+    {
+      "id": "M21-profile-mean",
+      "groups": [
+        "E2",
+        "E3"
+      ],
+      "file": "cases/elena/verification/verify_elena_trends.py",
+      "old": "(values[(n - 1) // 2] + values[n // 2]) / 2 if n else None",
+      "new": "sum(values) / n if n else None",
+      "test": "test_r6_main_results.py::test_elena_profile_and_start_sensitivity_output",
+      "status": "caught",
+      "mutant_exit": 1,
+      "restored_exit": 0,
+      "failure_excerpt": [
+        "E   AssertionError: assert [['2024_4Q', ...43', '4.701']] == [['2024_4Q', ...43', '4.600']]",
+        "E     ",
+        "E     At index 0 diff: ['2024_4Q', '43', '4.811'] != ['2024_4Q', '43', '4.610']",
+        "E     Use -v to get more diff",
+        "FAILED tests/test_r6_main_results.py::test_elena_profile_and_start_sensitivity_output"
+      ],
+      "initial_status": "caught"
+    },
+    {
+      "id": "M22-strict-profile-rule",
+      "groups": [
+        "E2"
+      ],
+      "file": "cases/elena/verification/verify_elena_trends.py",
+      "old": "profiles(selected[period], STRICT_FIELDS)",
+      "new": "profiles(selected[period], FIELDS)",
+      "test": "test_r6_main_results.py::test_elena_profile_and_start_sensitivity_output",
+      "status": "caught",
+      "mutant_exit": 1,
+      "restored_exit": 0,
+      "failure_excerpt": [
+        "E   assert 43 == 31",
+        "FAILED tests/test_r6_main_results.py::test_elena_profile_and_start_sensitivity_output"
+      ],
+      "initial_status": "caught"
+    },
+    {
+      "id": "M23-start-difference-sign",
+      "groups": [
+        "E3"
+      ],
+      "file": "cases/elena/verification/verify_elena_trends.py",
+      "old": "shown(end - history[period])",
+      "new": "shown(history[period] - end)",
+      "test": "test_r6_main_results.py::test_elena_profile_and_start_sensitivity_output",
+      "status": "caught",
+      "mutant_exit": 1,
+      "restored_exit": 0,
+      "failure_excerpt": [
+        "E   AssertionError: assert [['2023_4Q', ...20', '0.135']] == [['2023_4Q', ...0', '-0.135']]",
+        "E     ",
+        "E     At index 0 diff: ['2023_4Q', '4.300', '-0.185'] != ['2023_4Q', '4.300', '0.185']",
+        "E     Use -v to get more diff",
+        "FAILED tests/test_r6_main_results.py::test_elena_profile_and_start_sensitivity_output"
+      ],
+      "initial_status": "caught"
+    },
+    {
+      "id": "M24-paired-dollar-scale",
+      "groups": [
+        "L2"
+      ],
+      "file": "verification/check_mvp_numbers.py",
+      "old": "(number(r['cc1_total_cost_pct']) - number(r['cc2_total_cost_pct'])) * 10",
+      "new": "(number(r['cc1_total_cost_pct']) - number(r['cc2_total_cost_pct'])) * 1",
+      "test": "test_r6_main_results.py::test_paired_schedule_case_calculation",
+      "status": "caught",
+      "mutant_exit": 1,
+      "restored_exit": 0,
+      "failure_excerpt": [
+        "E   AssertionError: assert Decimal('1') == 10 \u00b1 ???",
+        "E     ",
+        "E     comparison failed",
+        "E     Obtained: 1",
+        "E     Expected: 10 \u00b1 ???",
+        "E   AssertionError: assert Decimal('1.3100000000000000') == 13.10 \u00b1 ???",
+        "E     ",
+        "E     comparison failed",
+        "E     Obtained: 1.3100000000000000",
+        "E     Expected: 13.10 \u00b1 ???",
+        "FAILED tests/test_r6_main_results.py::test_paired_schedule_case_calculation[skewed]",
+        "FAILED tests/test_r6_main_results.py::test_paired_schedule_case_calculation[philippines]"
+      ],
+      "initial_status": "caught"
+    },
+    {
+      "id": "M25-paired-drops-ties",
+      "groups": [
+        "L2"
+      ],
+      "file": "verification/check_mvp_numbers.py",
+      "old": "and number(r['cc2_total_cost_pct']) is not None]",
+      "new": "and number(r['cc2_total_cost_pct']) is not None and number(r['cc1_total_cost_pct']) != number(r['cc2_total_cost_pct'])]",
+      "test": "test_r6_main_results.py::test_paired_schedule_case_calculation",
+      "status": "caught",
+      "mutant_exit": 1,
+      "restored_exit": 0,
+      "failure_excerpt": [
+        "E   AssertionError: pairs",
+        "E   assert 4 == 5",
+        "E   AssertionError: pairs",
+        "E   assert 51 == 57",
+        "FAILED tests/test_r6_main_results.py::test_paired_schedule_case_calculation[skewed]",
+        "FAILED tests/test_r6_main_results.py::test_paired_schedule_case_calculation[philippines]"
+      ],
+      "initial_status": "caught"
+    },
+    {
+      "id": "M26-paired-mean",
+      "groups": [
+        "L2"
+      ],
+      "file": "verification/check_mvp_numbers.py",
+      "old": "median_difference_usd=str(median(deltas))",
+      "new": "median_difference_usd=str(sum(deltas) / len(deltas))",
+      "test": "test_r6_main_results.py::test_paired_schedule_case_calculation",
+      "status": "caught",
+      "mutant_exit": 1,
+      "restored_exit": 0,
+      "failure_excerpt": [
+        "E   AssertionError: assert Decimal('22') == 10 \u00b1 ???",
+        "E     ",
+        "E     comparison failed",
+        "E     Obtained: 22",
+        "E     Expected: 10 \u00b1 ???",
+        "E   AssertionError: assert Decimal('15.7...873508771930') == 13.10 \u00b1 ???",
+        "E     ",
+        "E     comparison failed",
+        "E     Obtained: 15.76842105263157873508771930",
+        "E     Expected: 13.10 \u00b1 ???",
+        "FAILED tests/test_r6_main_results.py::test_paired_schedule_case_calculation[skewed]",
+        "FAILED tests/test_r6_main_results.py::test_paired_schedule_case_calculation[philippines]"
+      ],
+      "initial_status": "caught"
+    },
+    {
+      "id": "M27-firms-counted-as-quotes",
+      "groups": [
+        "I2"
+      ],
+      "file": "verification/r6/check_provider_composition.py",
+      "old": "provider_count=len(names)",
+      "new": "provider_count=len(eligible)",
+      "test": "test_r6_main_results.py::test_ifad_case_recorded_name_and_location_counts",
+      "status": "caught",
+      "mutant_exit": 1,
+      "restored_exit": 0,
+      "failure_excerpt": [
+        "E   AssertionError: AFG",
+        "E   assert 6 == 3",
+        "FAILED tests/test_r6_main_results.py::test_ifad_case_recorded_name_and_location_counts"
+      ],
+      "initial_status": "caught"
+    },
+    {
+      "id": "M28-coverage-denominator",
+      "groups": [
+        "E1",
+        "L1"
+      ],
+      "file": "prof-build-M2/src/evidence_summaries.py",
+      "old": "eligible / total * 100",
+      "new": "eligible / eligible * 100",
+      "test": "test_mvp_requests.py::test_cr06_cost_coverage_and_missing_surveys",
+      "status": "caught",
+      "mutant_exit": 1,
+      "restored_exit": 0,
+      "failure_excerpt": [
+        "E   assert np.float64(100.0) == 97.82608695652173 \u00b1 9.8e-05",
+        "E     ",
+        "E     comparison failed",
+        "E     Obtained: 100.0",
+        "E     Expected: 97.82608695652173 \u00b1 9.8e-05",
+        "FAILED tests/test_mvp_requests.py::test_cr06_cost_coverage_and_missing_surveys"
+      ],
+      "initial_status": "caught"
+    }
+  ],
+  "source_sha256": {
+    "prof-build-M2/src/calculate_summaries.py": "317aab581163d6df65c6318cc7f0e4e1a2bf11d375fc9b6906cf4dddbd6aa33f",
+    "prof-build-M2/src/filter_data.py": "0788f10ff4c26942b9e56341cf6ef6bde14f6fcb737ac9c514fb99aafa780589",
+    "prof-build-M2/src/dashboard_workflow.py": "0a23ad8f79ac013a9fa34879dcc5f3acf89d75c10587b16ed97f0d59be259555",
+    "prof-build-M2/src/evidence_summaries.py": "bc6f8715c4fe5579e8f831ff00147640fd99b1ca027dd68cb4a0f58cba351cf2",
+    "prof-build-M2/src/acs_evidence.py": "6079c3bd3a09349640e7defba7e04557acd08efd10e010785d35afde99cf6c87",
+    "prof-build-M2/src/dashboard_presentation.py": "14d252f5137be12c51adfef4b5ca9b1b4aa9c97a3967da8a455f5f4071a465a4",
+    "cases/elena/verification/verify_elena_trends.py": "8f8059628569b98c819e51c78d49c27d898d3347359bacd9353a97df15779f9e",
+    "verification/check_mvp_numbers.py": "93af1d9596265c1f244586e4a8d8fe69f2f1c75ee26925019179f790dd7b216b",
+    "verification/r6/check_provider_composition.py": "61c1d85911c31d5073d65112fb5f075ae03d39a221bfd679f6b88a5b2e808db9"
+  },
+  "new_test_sha256": "8b1764df789975066a9d842960d3c4ef83d033c85d16245d0ff22617319ea286",
+  "temporary_copy_removed": true,
+  "classification_review": "Short pytest traces may use E assert without the literal AssertionError. Reclassified saved output only; preserved summary-initial.json and all logs. Corrected M13 result mapping to service components I2 only.",
+  "prepared_sha256": "fe8d6f2921450494ca27ff9503e50e1d24f53934af1bc4bddb02566bac205910"
+}

@@ -1,0 +1,16 @@
+COMMAND: ["C:\\Users\\nr_pr\\Documents\\Codex\\2026-12-01\\integrate-our-five-teammates-module-13\\work\\project\\prof-build-M2\\.venv\\Scripts\\python.exe", "-B", "-m", "pytest", "-q", "-p", "no:cacheprovider", "--tb=short", "--basetemp", "C:\\Users\\nr_pr\\Documents\\Codex\\2026-12-01\\integrate-our-five-teammates-module-13\\work\\r6-matrix-wyrxhae7\\tmp-M37-published-dollar-scale-mutant", "tests/test_mvp_requests.py::test_cr10_service_components_preserve_published_cost"]
+F                                                                        [100%]
+================================== FAILURES ===================================
+____________ test_cr10_service_components_preserve_published_cost _____________
+tests\test_mvp_requests.py:113: in test_cr10_service_components_preserve_published_cost
+    assert row.published_total_usd == pytest.approx(5.20)
+E   assert np.float64(52.0) == 5.2 ± 5.2e-06
+E     
+E     comparison failed
+E     Obtained: 52.0
+E     Expected: 5.2 ± 5.2e-06
+=========================== short test summary info ===========================
+FAILED tests/test_mvp_requests.py::test_cr10_service_components_preserve_published_cost
+1 failed in 1.95s
+
+PYTEST_EXIT=1

@@ -1,0 +1,5 @@
+COMMAND: ["C:\\Users\\nr_pr\\Documents\\Codex\\2026-12-01\\integrate-our-five-teammates-module-13\\work\\project\\prof-build-M2\\.venv\\Scripts\\python.exe", "-B", "-m", "pytest", "-q", "-p", "no:cacheprovider", "--tb=short", "--basetemp", "C:\\Users\\nr_pr\\Documents\\Codex\\2026-12-01\\integrate-our-five-teammates-module-13\\work\\r6-matrix-sjiqs24e\\tmp-correct-before", "tests/test_part4_provider_search_sort.py::test_provider_numeric_sorting_both_directions_missing_last", "tests/test_part4_calculation_claims.py::test_negative_costs_remain_in_medians_and_normalization", "tests/test_part4_calculation_claims.py::test_real_mexico_latest_quarter_independent_crosscheck", "tests/test_r6_main_results.py::test_ifad_case_recorded_name_and_location_counts", "tests/test_acs_evidence.py::test_country_mapping_and_unavailable_are_not_fabricated"]
+.....                                                                    [100%]
+5 passed in 3.21s
+
+PYTEST_EXIT=0

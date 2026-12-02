@@ -1,0 +1,33 @@
+{
+  "base_commit": "2e40f10a5a1c3a58f336bc49fbfafeb05ba15574",
+  "python": "3.14.7 (main, Aug 14 2026, 15:39:58) [MSC v.1944 64 bit (AMD64)]",
+  "working_production_unchanged": true,
+  "results": [
+    {
+      "id": "M35-filter-drops-first-quote",
+      "groups": [
+        "D1",
+        "E1",
+        "L1",
+        "I1"
+      ],
+      "file": "prof-build-M2/src/filter_data.py",
+      "old": "return quotes.loc[mask].copy()",
+      "new": "return quotes.loc[mask].iloc[1:].copy()",
+      "test": "test_part4_dashboard_claims.py::test_display_filters_and_shared_reference_use_their_respective_scopes",
+      "status": "caught",
+      "mutant_exit": 1,
+      "restored_exit": 0,
+      "failure_excerpt": [
+        "E   assert np.float64(6.0) == 4.0",
+        "FAILED tests/test_part4_dashboard_claims.py::test_display_filters_and_shared_reference_use_their_respective_scopes"
+      ]
+    }
+  ],
+  "source_sha256": {
+    "prof-build-M2/src/filter_data.py": "0788f10ff4c26942b9e56341cf6ef6bde14f6fcb737ac9c514fb99aafa780589"
+  },
+  "new_test_sha256": "8b1764df789975066a9d842960d3c4ef83d033c85d16245d0ff22617319ea286",
+  "temporary_copy_removed": true,
+  "prepared_sha256": "fe8d6f2921450494ca27ff9503e50e1d24f53934af1bc4bddb02566bac205910"
+}

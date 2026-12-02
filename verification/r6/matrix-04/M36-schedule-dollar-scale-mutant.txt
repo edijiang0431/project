@@ -1,0 +1,17 @@
+COMMAND: ["C:\\Users\\nr_pr\\Documents\\Codex\\2026-12-01\\integrate-our-five-teammates-module-13\\work\\project\\prof-build-M2\\.venv\\Scripts\\python.exe", "-B", "-m", "pytest", "-q", "-p", "no:cacheprovider", "--tb=short", "--basetemp", "C:\\Users\\nr_pr\\Documents\\Codex\\2026-12-01\\integrate-our-five-teammates-module-13\\work\\r6-matrix-wyrxhae7\\tmp-M36-schedule-dollar-scale-mutant", "tests/test_r6_main_results.py::test_schedule_benchmark_dollars_and_exception"]
+F                                                                        [100%]
+================================== FAILURES ===================================
+________________ test_schedule_benchmark_dollars_and_exception ________________
+tests\test_r6_main_results.py:164: in test_schedule_benchmark_dollars_and_exception
+    assert result[field] == pytest.approx(Decimal(expected)), field
+E   AssertionError: five_transfer_benchmark_usd
+E   assert Decimal('396....000000000200') == 39.60 ± ???
+E     
+E     comparison failed
+E     Obtained: 396.0000000000000200
+E     Expected: 39.60 ± ???
+=========================== short test summary info ===========================
+FAILED tests/test_r6_main_results.py::test_schedule_benchmark_dollars_and_exception
+1 failed in 1.39s
+
+PYTEST_EXIT=1

@@ -1,0 +1,134 @@
+{
+  "base_commit": "2e40f10a5a1c3a58f336bc49fbfafeb05ba15574",
+  "python": "3.14.7 (main, Aug 14 2026, 15:39:58) [MSC v.1944 64 bit (AMD64)]",
+  "working_production_unchanged": true,
+  "results": [
+    {
+      "id": "M29-provider-lexical-sort",
+      "groups": [
+        "N1",
+        "C1"
+      ],
+      "file": "prof-build-M2/src/dashboard_presentation.py",
+      "old": "        return df.sort_values([fields[sort], 'reporting_period'",
+      "new": "        df[fields[sort]] = df[fields[sort]].astype(str)\n        return df.sort_values([fields[sort], 'reporting_period'",
+      "test": "test_part4_provider_search_sort.py::test_provider_numeric_sorting_both_directions_missing_last",
+      "status": "caught",
+      "mutant_exit": 1,
+      "restored_exit": 0,
+      "failure_excerpt": [
+        "E   AssertionError: assert ['B', 'A', 'C', 'D'] == ['A', 'C', 'B', 'D']",
+        "E     ",
+        "E     At index 0 diff: 'B' != 'A'",
+        "E     Use -v to get more diff",
+        "FAILED tests/test_part4_provider_search_sort.py::test_provider_numeric_sorting_both_directions_missing_last"
+      ]
+    },
+    {
+      "id": "M30-negative-costs-clipped",
+      "groups": [
+        "D1",
+        "N1"
+      ],
+      "file": "prof-build-M2/src/calculate_summaries.py",
+      "old": "df[prefix+'_total_cost_pct'].where(df.transparent.eq('yes'))",
+      "new": "df[prefix+'_total_cost_pct'].where(df.transparent.eq('yes')).clip(lower=0)",
+      "test": "test_part4_calculation_claims.py::test_negative_costs_remain_in_medians_and_normalization",
+      "status": "caught",
+      "mutant_exit": 1,
+      "restored_exit": 0,
+      "failure_excerpt": [
+        "E   assert np.float64(0.0) == -4.0",
+        "FAILED tests/test_part4_calculation_claims.py::test_negative_costs_remain_in_medians_and_normalization"
+      ]
+    },
+    {
+      "id": "M31-provider-rows-truncated",
+      "groups": [
+        "C1"
+      ],
+      "file": "prof-build-M2/src/calculate_summaries.py",
+      "old": "    details['service_id']=details.id",
+      "new": "    details=details.iloc[:1].copy()\n    details['service_id']=details.id",
+      "test": "test_part4_calculation_claims.py::test_real_mexico_latest_quarter_independent_crosscheck",
+      "status": "caught",
+      "mutant_exit": 1,
+      "restored_exit": 0,
+      "failure_excerpt": [
+        "E   AssertionError: assert {'1212256077'} == {'1212255156'...2255226', ...}",
+        "E     ",
+        "E     Extra items in the right set:",
+        "E     '1212255188'",
+        "E     '1212255225'",
+        "E     '1212255632'",
+        "E     '1212255490'",
+        "E     '1212256086'...",
+        "E     ",
+        "E     ...Full output truncated (41 lines hidden), use '-vv' to show",
+        "FAILED tests/test_part4_calculation_claims.py::test_real_mexico_latest_quarter_independent_crosscheck"
+      ]
+    },
+    {
+      "id": "M32-location-completeness-inverted",
+      "groups": [
+        "I2"
+      ],
+      "file": "verification/r6/check_provider_composition.py",
+      "old": "sum(not r['pickup_location'].strip() for r in eligible)",
+      "new": "sum(bool(r['pickup_location'].strip()) for r in eligible)",
+      "test": "test_r6_main_results.py::test_ifad_case_recorded_name_and_location_counts",
+      "status": "caught",
+      "mutant_exit": 1,
+      "restored_exit": 0,
+      "failure_excerpt": [
+        "E   assert 1 == 5",
+        "FAILED tests/test_r6_main_results.py::test_ifad_case_recorded_name_and_location_counts"
+      ]
+    },
+    {
+      "id": "M33-cash-inferred-from-access",
+      "groups": [
+        "I2",
+        "C1"
+      ],
+      "file": "verification/r6/check_provider_composition.py",
+      "old": "sum(r['pickup_method'] == 'Cash' for r in eligible)",
+      "new": "sum(r['access_point'] == 'Internet' for r in eligible)",
+      "test": "test_r6_main_results.py::test_ifad_case_recorded_name_and_location_counts",
+      "status": "caught",
+      "mutant_exit": 1,
+      "restored_exit": 0,
+      "failure_excerpt": [
+        "E   assert 6 == 4",
+        "FAILED tests/test_r6_main_results.py::test_ifad_case_recorded_name_and_location_counts"
+      ]
+    },
+    {
+      "id": "M34-acs-mapping-row-dropped",
+      "groups": [
+        "A1"
+      ],
+      "file": "prof-build-M2/src/acs_evidence.py",
+      "old": "pd.DataFrame(records, columns=",
+      "new": "pd.DataFrame(records[1:], columns=",
+      "test": "test_acs_evidence.py::test_country_mapping_and_unavailable_are_not_fabricated",
+      "status": "caught",
+      "mutant_exit": 1,
+      "restored_exit": 0,
+      "failure_excerpt": [
+        "E   assert 40 == 41",
+        "E    +  where 40 = len(   destination_code  ...  evidence_date\\n0               ARM  ...     2026-11-07\\n1               BGD  ...     2026-11-0....     2026-11-07\\n38              YEM  ...     2026-11-07\\n39              ZAF  ...     2026-11-07\\n\\n[40 rows x 5 columns])",
+        "FAILED tests/test_acs_evidence.py::test_country_mapping_and_unavailable_are_not_fabricated"
+      ]
+    }
+  ],
+  "source_sha256": {
+    "prof-build-M2/src/dashboard_presentation.py": "14d252f5137be12c51adfef4b5ca9b1b4aa9c97a3967da8a455f5f4071a465a4",
+    "prof-build-M2/src/calculate_summaries.py": "317aab581163d6df65c6318cc7f0e4e1a2bf11d375fc9b6906cf4dddbd6aa33f",
+    "verification/r6/check_provider_composition.py": "61c1d85911c31d5073d65112fb5f075ae03d39a221bfd679f6b88a5b2e808db9",
+    "prof-build-M2/src/acs_evidence.py": "6079c3bd3a09349640e7defba7e04557acd08efd10e010785d35afde99cf6c87"
+  },
+  "new_test_sha256": "8b1764df789975066a9d842960d3c4ef83d033c85d16245d0ff22617319ea286",
+  "temporary_copy_removed": true,
+  "prepared_sha256": "fe8d6f2921450494ca27ff9503e50e1d24f53934af1bc4bddb02566bac205910"
+}

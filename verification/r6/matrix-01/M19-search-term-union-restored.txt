@@ -1,0 +1,5 @@
+COMMAND: ["C:\\Users\\nr_pr\\Documents\\Codex\\2026-12-01\\integrate-our-five-teammates-module-13\\work\\project\\prof-build-M2\\.venv\\Scripts\\python.exe", "-B", "-m", "pytest", "-q", "-p", "no:cacheprovider", "--tb=short", "--basetemp", "C:\\Users\\nr_pr\\Documents\\Codex\\2026-12-01\\integrate-our-five-teammates-module-13\\work\\r6-matrix-fte12_jl\\tmp-M19-search-term-union-restored", "tests/test_part4_provider_search_sort.py::test_provider_search_matches_terms_across_fields"]
+.                                                                        [100%]
+1 passed in 0.05s
+
+PYTEST_EXIT=0

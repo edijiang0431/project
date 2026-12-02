@@ -1,0 +1,15 @@
+COMMAND: ["C:\\Users\\nr_pr\\Documents\\Codex\\2026-12-01\\integrate-our-five-teammates-module-13\\work\\project\\prof-build-M2\\.venv\\Scripts\\python.exe", "-B", "-m", "pytest", "-q", "-p", "no:cacheprovider", "--tb=short", "--basetemp", "C:\\Users\\nr_pr\\Documents\\Codex\\2026-12-01\\integrate-our-five-teammates-module-13\\work\\r6-matrix-sjiqs24e\\tmp-M29-provider-lexical-sort-mutant", "tests/test_part4_provider_search_sort.py::test_provider_numeric_sorting_both_directions_missing_last"]
+F                                                                        [100%]
+================================== FAILURES ===================================
+_________ test_provider_numeric_sorting_both_directions_missing_last __________
+tests\test_part4_provider_search_sort.py:43: in test_provider_numeric_sorting_both_directions_missing_last
+    assert actual.provider.tolist() == expected
+E   AssertionError: assert ['B', 'A', 'C', 'D'] == ['A', 'C', 'B', 'D']
+E     
+E     At index 0 diff: 'B' != 'A'
+E     Use -v to get more diff
+=========================== short test summary info ===========================
+FAILED tests/test_part4_provider_search_sort.py::test_provider_numeric_sorting_both_directions_missing_last
+1 failed in 0.11s
+
+PYTEST_EXIT=1

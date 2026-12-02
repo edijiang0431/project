@@ -1,0 +1,35 @@
+{
+  "base_commit": "2e40f10a5a1c3a58f336bc49fbfafeb05ba15574",
+  "python": "3.14.7 (main, Aug 14 2026, 15:39:58) [MSC v.1944 64 bit (AMD64)]",
+  "working_production_unchanged": true,
+  "prepared_sha256": "fe8d6f2921450494ca27ff9503e50e1d24f53934af1bc4bddb02566bac205910",
+  "results": [
+    {
+      "id": "M38-channel-mean",
+      "groups": [
+        "W1"
+      ],
+      "file": "prof-build-M2/src/calculate_summaries.py",
+      "old": "median_total_cost=('_eligible_cost','median')",
+      "new": "median_total_cost=('_eligible_cost','mean' if 'channel_category' in extra else 'median')",
+      "test": "test_kanishk_channel_costs.py::test_real_mexico_channel_medians_and_counts_match_independent_csv",
+      "status": "caught",
+      "mutant_exit": 1,
+      "restored_exit": 0,
+      "failure_excerpt": [
+        "E   AssertionError: Internet-only",
+        "E   assert np.float64(4.381724137931035) == 4.01 \u00b1 4.0e-06",
+        "E     ",
+        "E     comparison failed",
+        "E     Obtained: 4.381724137931035",
+        "E     Expected: 4.01 \u00b1 4.0e-06",
+        "FAILED tests/test_kanishk_channel_costs.py::test_real_mexico_channel_medians_and_counts_match_independent_csv"
+      ]
+    }
+  ],
+  "source_sha256": {
+    "prof-build-M2/src/calculate_summaries.py": "317aab581163d6df65c6318cc7f0e4e1a2bf11d375fc9b6906cf4dddbd6aa33f"
+  },
+  "new_test_sha256": "9833ad6c4bd807a86a035d18ebe61fab2629cfc66fee6940b8420af8d9846606",
+  "temporary_copy_removed": true
+}
