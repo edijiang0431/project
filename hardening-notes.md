@@ -666,3 +666,72 @@ Final full suite pytest exit: 0
 - **R6 technical evidence is complete for the current13 audited groups' calculation mechanisms**, with actual fault output, baseline/restoration checks and executable case-only support. No current numerical survivor or newly exposed production bug needs a silent behavior change. This is bounded evidence, not a claim every possible wrong calculation is caught, nor proof of decision validity, current prices or publisher-data correctness.
 - Pending: include this evidence and interpretation in validation.pdf Part4/response letter in a separately authorized document task; revalidate after any later calculation/test refactor; extend the matrix for new video/default/case results. R5 original-workbook verification is still externally in progress with branch/evidence pending. R9/R10, export-warning scope and the reference-rate concern remain untouched/open as previously recorded. No shared-branch merge, deployment or final-live certification.
 - Replay boundary: the isolated mutation harness uses Git archive and therefore requires a checkout. The new tests and executable prepared-data case calculators do not require history; this does not repair or certify the separate R10 commands. Final source/test/data comparisons and the last fetch still showed no production changes or concurrent integration commit. Only the new tests/evidence and appended notes are staged for this task.
+
+## R9.1(a–c) — startup results and readable dashboard presentation (2026-12-01)
+
+### Scope and repository state
+
+Read AGENTS.md and the latest hardening notes, including the audit and preserved R6 records through9797b0f, before editing. Fetched origin and inspected local status/history: integration/module13-team was clean at9797b0fcf51e2346ba92eaa87c88a06c9c7897b3, with HEAD/origin ahead/behind0/0. No concurrent local edits were present. Changes are limited to streamlit_app.py, a new dashboard-only src/dashboard_display.py, necessary dashboard tests, and this appended record. No application dependencies, prepared data, score weights/formulas, analytical functions, HTML briefing generator, R5/R10 implementation, final validation report/PDFs or historical screenshots were changed.
+
+### R9.1(a) — one automatic initial analysis, then explicit updates
+
+After data and default community-evidence initialization succeeds, the app marks initial_analysis_attempted before calling the existing DashboardSession.analyze with the actual default controls and existing weights. Fresh sessions show Mexico, latest survey quarter2025 Q3, USD200, Cost & disclosure without an Update click. The marker prevents repeated automatic analysis on ordinary reruns, view-only changes, or after a failed initial attempt. An already executed session is preserved even when the new marker is absent (for example, a code reload); it is not silently replaced by defaults.
+
+Subsequent control/evidence edits retain the saved result and the existing stale warning/export guard; Update analysis remains the explicit action to apply them. Initial analytical failure displays a retry instruction and blocks export; another rerun does not retry automatically. Prepared-data/metadata loading failure gives a useful bundled-file/reload message. Existing intentional actions such as the latest-four-quarter preset retain their existing workflow.
+
+### R9.1(b) — display formatting, stored precision preserved
+
+Pandas Styler display text is separate from the numeric table payload. All dashboard tables, including technical values, evidence previews, ACS details, coverage, channel comparisons, fee summaries and provider evidence, use the helper. Counts use whole numbers with grouping; USD and stated-currency fee values normally use two decimals; percentages and percentage-point differences use up to three decimals; coverage/disclosure percentages omit unnecessary zeroes. Scores start at nine decimal places with trailing zeroes removed and expand to distinguish nearby values. Small nonzero values that would round to zero retain their sign with a short significant-digit representation (e.g. -0.0004 or -1e-05), rather than displaying unexplained negative zero. Missing numeric/text cells are Unavailable; ineligible provider cost/margin display Unknown: non-transparent. Rounded weight summaries are labeled rounded; exact weights remain in advanced inputs and Complete executed settings.
+
+The saved result frames, score values, sorting inputs, complete HTML export data and calculations are unchanged. Numeric display-table payloads retain precision; ineligible provider display cells retain missingness rather than a false zero. For Mexico2025 Q3 USD200 the stored median is4.484999999999999, the visible table shows4.485, and the stored score remains0.20973198022378342. Existing briefing rendering is deliberately unchanged; this does not extend export cautions or reformat HTML briefings.
+
+A bounded large-table serialization check exercised276,000 cells (12,000 rows ×23 columns), above the default Styler limit, with no dropped display rows. The app scopes Styler render options around serialization, and the check confirmed original numeric values and pandas options were preserved.
+
+### R9.1(c) — plain headers and accurate units
+
+Added explicit labels for result schema fields and supporting tables. Examples: fx_margin_usd → Exchange-rate margin (USD); transfer_fee_usd → Transfer fee (USD); coverage_pct → Quotes with eligible total cost (%); non_transparent_exclusions → Costs excluded: exchange rate undisclosed (quotes). Missing-cost exclusions have their own label. Fees in an unconverted source currency are labeled stated currency, never relabeled USD; normalized components/weights specify0 to1, ratings0 to5, population counts people, and channel cost differences percentage points or USD as applicable. Service IDs, country codes, dates and technical values remain inspectable; numeric display values remain sortable.
+
+### Automated checks — commands and actual results
+
+Documented project environment: from prof-build-M2, use uv and the existing .venv. Set PYTHONUTF8=1, PYTHONDONTWRITEBYTECODE=1, UV_CACHE_DIR to the task work/uv-cache and TEMP/TMP to task work. No dependency or lockfile changes.
+
+```text
+uv run pytest -q -p no:cacheprovider tests/test_r9_display.py --basetemp ../../pytest-r9-final-focused
+...............                                                          [100%]
+15 passed in 5.01s
+
+uv run pytest -q -p no:cacheprovider tests/test_dashboard.py tests/test_dashboard_improvements.py tests/test_recipient_payout.py tests/test_small_sample_cautions.py tests/test_pricing_caveats.py tests/test_part4_provider_search_sort.py --basetemp ../../pytest-r9-existing-final
+....................................................                     [100%]
+52 passed in 30.56s
+
+uv run pytest -q --basetemp ../../pytest-r9-final-suite
+........................................................................ [ 41%]
+........................................................................ [ 83%]
+.............................                                            [100%]
+173 passed in 49.40s
+```
+
+All final commands exited0. The full tracked suite ran once after the last source/test edits. New cases count actual analyze calls across initialization/reruns/control edits/Update; test failed-initial retry and data-loading messages; preserve an existing saved analysis; inspect formatted text and the serialized Streamlit Arrow display payload; distinguish close scores; preserve tiny negatives/missingness; and compare every SCHEMAS result frame exactly against a direct DashboardSession execution with the same real-data defaults. Existing payout, small-sample0/1/5/6 and pooled-versus-quarterly, negative-cost, search/order/no-match, stale/failed-update/export and calculation tests passed in the full suite.
+
+The existing dashboard workflow test's old initial-export-disabled assertion was superseded by the explicitly requested automatic-startup behavior. Its replacement asserts initial export is enabled with saved USD200 results; all later stale-result, explicit-update, failed-update and export assertions remain. No calculation or caution assertion was weakened. During new-test authoring, the first command used a nonexistent Streamlit conversion-helper import (collection error); the next exposed an incorrect strict binary-float literal assertion and a display-precision expectation. The median check now uses the independently known4.485 within1e-12 AND exact equality with the stored/direct numerical result; production display precision was increased to nine places for scores. A later serialization check initially addressed proto.styler instead of this Streamlit version's proto.arrow_data.styler (AttributeError); corrected the test's API access. One focused command misspelled existing test filenames and collected no tests; corrected using the tracked test inventory. A subsequent run had64 passing tests and only that proto-access failure. These were test-construction/command errors, not hidden app failures; the final runs above pass with all intended assertions.
+
+Additional scratch verification command: `.venv/Scripts/python.exe -B -` with an inline pandas/Arrow marshall_styler check creating23 numeric columns ×12,000 rows, the same scoped render options as table(), and assertions for full rendered shape, final formatted cell4.485, original stored float4.484999999999999 and restored pandas options. Actual output: `Large-table serialization: 276,000 cells; all 12,000 rows formatted; original numeric value and pandas options preserved.` Exit0. This is serialization coverage, not a 12,000-row manual browser observation.
+
+### Interactive browser observations — local integration checkout only
+
+Started `.venv/Scripts/python.exe -B -m streamlit run streamlit_app.py --server.address 127.0.0.1 --server.port 8501 --server.headless true --browser.gatherUsageStats false`; tested http://127.0.0.1:8501 with the actual in-app browser, including screenshots viewed in memory. No historical screenshot file was replaced.
+
+- Fresh load, without clicking Update: Mexico2025 Q3 USD200 results appeared,46 matching/eligible quotes, visible median4.485 and score0.20973198, with the negative-cost warning2 of46, lowest-2.44%, service1212256148. The small-sample rule caption remained nearby.
+- Selected USD500 without Update: saved USD200 median4.485 and46 eligible quotes remained; stale warning appeared and the browser button reported Create HTML briefing enabled=false. Clicked Update: saved USD500 result appeared, median3.040 in findings /3.04 numeric table,45 eligible out of46; export enabled=true. This was an observed control interaction, separate from automated state/call-count checks.
+- Provider evidence, USD500: searched MoneyGram2025 Q3 and observed Showing3 of46 with service IDs1212255417,1212255489,1212255632; recipient payout Cash,Cash,Bank account. Fee/FX tables retained currency/percentage labels.
+- Reloaded after final presentation changes: automatic USD200 result returned, rounded weight summaries0.667/0.333 were explicitly marked rounded, and Survey quarters coverage table showed the plain coverage/exclusion headings and100 coverage without floating tails.
+- Browser CSV-download interaction did not complete: waiting for its download event timed out and reset the browser automation context. No downloaded file was read, so end-to-end browser CSV download is **unverified**, not claimed passing. The automated serialized numeric/display payload checks pass; existing HTML export tests pass. This tool limitation is not evidence of an app download defect.
+- Streamlit's visual canvas displays rounded values, but its accessibility tree exposes the underlying full-precision numeric values (observed median4.484999999999999/score0.20973198022378342). Screen-reader announcement formatting is a remaining platform limitation, not certified by the visual checks. Wide evidence tables still require horizontal scrolling for long headers/units.
+
+### R6 validity and remaining final-live work
+
+Compared against9797b0f: no existing src calculation/presentation/export module, case-analysis script, data, R6 test or verification/r6 evidence file changed. The new display module is app-only; the shared comparison_table/HTML formatter and analytical orchestration are untouched. R6's13-group calculation evidence and quarterly mean-for-median failures remain applicable to the same calculation paths, with current full-suite and exact saved-frame parity checks passing. Did not rerun38 mutations without a calculation change. The new startup/default view uses the already audited Mexico2025 Q3 USD200 calculation; it adds no new analytical metric. This preserves R6 technical evidence, while its inclusion in validation.pdf is still pending a separate document task.
+
+R9.1(a), (b) visible dashboard rounding, and (c) are implemented and verified locally as described, not certified on a deployed final app. After an authorized final deployment, repeat fresh-session startup, stale/update/export/download behavior, representative headings/numbers/payout/cautions, and refresh historical screenshots/video against that exact live commit. Recheck native CSV download there and assess assistive-technology precision if required. Historical images do not show this final local change. R5 remains in progress externally; branch and evidence pending. R10, export-warning extensions/pending scope decision and the reference-rate concern remain open. No shared-branch merge or deployment was performed.
+
+Final repository check: fetched origin again before staging; integration HEAD/origin remained0/0 at9797b0f with no concurrent remote integration commit. Reviewed the final app/test/helper diff and staged only the five scoped files above. `git diff --cached --check` passed. The local Streamlit test server was stopped after browser checks; interrupting its Windows connection emitted a pipe ConnectionResetError during shutdown, separate from the passing application tests. No deployment or shared-branch update occurred.

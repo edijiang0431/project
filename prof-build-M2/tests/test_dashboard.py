@@ -91,12 +91,13 @@ def assert_clean(app):
     assert not app.exception, [x.message for x in app.exception]
 
 
-def test_ui_requires_update_and_blocks_stale_export(quotes, prep, tmp_path, monkeypatch):
+def test_ui_initial_results_and_blocks_stale_export(quotes, prep, tmp_path, monkeypatch):
     from src.export_briefing import export_briefing
     monkeypatch.setattr('src.dashboard_workflow.export_briefing', lambda result, output_dir: export_briefing(result, tmp_path))
     app = app_for(quotes, prep)
     assert_clean(app)
-    assert app.button(key='export').disabled
+    assert not app.button(key='export').disabled
+    assert app.session_state['analysis_session'].last_successful_results.metadata.transfer_amount_usd == 200
     app.button(key='update').click().run()
     assert_clean(app)
     assert not app.button(key='export').disabled

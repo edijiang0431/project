@@ -8,9 +8,10 @@ import streamlit as st
 
 from src.contracts import CHANNELS, RELEVANCE, ScoringWeights, period_key
 from src.dashboard_workflow import DashboardSession
+from src.dashboard_display import display_table, comparison_display, number
 from src.dashboard_presentation import (
     COMMUNITY_MODE, COST_MODE, MODES, POOLING, DIRECTION, default_weights,
-    comparison_table, current_warnings, score_contributions, small_sample_messages,
+    current_warnings, score_contributions, small_sample_messages,
     period_grid, trend_figure, recent_provider_rows, channel_period_details, quarter_label,
     pricing_caveats,
     COST_SAMPLE_CAUTION, cost_sample_messages,
@@ -30,38 +31,13 @@ EVIDENCE = ROOT / 'inputs' / 'community_relevance.csv'
 ACS_EVIDENCE = ROOT / 'inputs' / 'acs_b05006_la.csv'
 
 
-def table(data, provider=False):
-    """Display copies only; preserve numerical results and exported data."""
-    out = data.copy(deep=True).astype(object)
-    if provider:
-        for col in ('exchange_rate_margin', 'total_cost_pct'):
-            out.loc[out.transparent.eq('no'), col] = 'Unknown: non-transparent'
-        out['fee_currency'] = out.fee_currency.where(out.fee_currency.notna(), 'Unknown currency')
-        out['access_point'] = out.access_point.where(out.access_point.notna(), 'Unknown: missing value')
-    if 'unscored_reasons' in out:
-        out['unscored_reasons'] = out.unscored_reasons.map(lambda x: '; '.join(x) or 'None')
-    out = out.where(out.notna(), 'Unavailable')
-    # Arrow columns need one type. Preserve numeric columns when complete;
-    # format only columns containing explanatory text on this display copy.
-    for col in out:
-        if out[col].map(lambda value: isinstance(value, str)).any():
-            out[col] = out[col].map(lambda value: f'{value:.6g}' if isinstance(value, float) else str(value))
-    labels = {
-        'median_total_cost': 'Median total cost (%)',
-        'cost_normalized': 'Relative cost (0 to 1)',
-        'non_transparent_quote_share': 'Non-transparent quote share (0 to 1)',
-        'observations': 'Eligible cost quotes',
-        'total_quotes': 'Total quotes',
-        'campaign_priority_score': 'Campaign priority score',
-        'median_transfer_fee': 'Median transfer fee (currency units)',
-        'median_exchange_margin': 'Median FX margin (%)',
-        'total_cost_pct': 'Total cost (%)',
-        'exchange_rate_margin': 'FX margin (%)',
-        'transfer_fee': 'Transfer fee (currency units)',
-        'pickup_method': 'Recipient payout method',
-    }
-    out = out.rename(columns={c: labels.get(c, c.replace('_', ' ').capitalize()) for c in out})
-    st.dataframe(out, hide_index=True, width='stretch')
+def table(data, undisclosed=None):
+    """Only displayed text is rounded; numeric sorting and CSV retain precision."""
+    styled = display_table(data, undisclosed)
+    # All selected provider rows remain accessible, including large pooled views.
+    with pd.option_context('styler.render.max_elements', max(262144, data.size),
+                           'styler.render.max_rows', None, 'styler.render.max_columns', None):
+        st.dataframe(styled, hide_index=True, width='stretch')
 
 
 def evidence_controls(session):
@@ -81,7 +57,7 @@ def evidence_controls(session):
                 st.caption('Scoring rule: rating = 5 × country estimate / ALL county foreign-born residents. The composite divides by 5, so its community input is that population share. This is a design choice, not a Census rating. Evidence date is retrieval date; the survey covers 2020–2024. Uncertainty is shown but is not propagated into the score.')
                 if details.margin_of_error.ge(details.population_estimate).any():
                     st.warning('Some population estimates have a margin of error as large as or larger than the estimate. Their small differences do not provide firm evidence for ranking communities; review the uncertainty before using the score.')
-                st.dataframe(details[['destination_name', 'acs_category', 'population_estimate', 'margin_of_error', 'county_foreign_born_total', 'county_total_margin_of_error', 'match_status']], hide_index=True)
+                table(details[['destination_name', 'acs_category', 'population_estimate', 'margin_of_error', 'county_foreign_born_total', 'county_total_margin_of_error', 'match_status']])
                 st.download_button('Download ACS evidence details', raw, file_name=ACS_EVIDENCE.name, mime='text/csv', key='acs_details', on_click='ignore')
             elif source == 'Project CSV':
                 exists = EVIDENCE.exists()
@@ -105,7 +81,7 @@ def evidence_controls(session):
                 if preview.empty:
                     st.info('This CSV has a header but no evidence rows. No ratings will be inferred; community relevance remains unavailable.')
                 else:
-                    st.dataframe(preview.head(10), hide_index=True)
+                    table(preview.head(10))
             except (ValueError, UnicodeError) as exc:
                 st.error(f'CSV preview could not be read: {exc}')
         if 'relevance' not in st.session_state:
@@ -154,14 +130,8 @@ def raw_table(data):
     if data.empty:
         st.info('No rows for this view. No values have been substituted for missing evidence.')
         return
-    out = data.copy()
-    for col in out:
-        if pd.api.types.is_datetime64_any_dtype(out[col]):
-            out[col] = out[col].dt.strftime('%Y-%m-%d').where(out[col].notna(), 'Unavailable')
-        if col == 'unscored_reasons':
-            out[col] = out[col].map(lambda values: '; '.join(values) or 'None')
-    st.caption('Underlying precision is retained. Missing cells are unavailable, not zero. Tables can be sorted by clicking a column heading.')
-    st.dataframe(out, hide_index=True, width='stretch')
+    st.caption('Display values are rounded; numeric sorting and table CSV downloads retain stored precision. Missing values are unavailable, not zero. Technical identifiers remain available.')
+    table(data)
 
 
 def period_summary_text(results):
@@ -184,12 +154,9 @@ def provider_table(rows):
     visible = ['service_id', 'provider', 'receiving_country', 'reporting_period', 'collection_date', 'channel_category', 'pickup_method', 'total_cost_pct', 'disclosure_status', 'transfer_fee', 'fee_currency', 'exchange_rate_margin', 'transfer_fee_usd', 'fx_margin_usd', 'component_total_usd', 'published_total_usd', 'component_minus_published_usd', 'breakdown_status']
     # Formatting helper preserves original eligibility and labels undisclosed cost/margin.
     display = out[visible + ['transparent', 'access_point']].copy()
-    for col in ['total_cost_pct', 'exchange_rate_margin']:
-        display[col] = display[col].astype(object)
-        display.loc[display.transparent.eq('no'), col] = 'Unknown: non-transparent'
     st.caption(PAYOUT_NOTE)
-    table(display.drop(columns=['transparent', 'access_point']))
-    with st.expander('Technical identifiers and exact provider values'):
+    table(display.drop(columns=['transparent', 'access_point']), undisclosed=display.transparent.eq('no'))
+    with st.expander('Technical identifiers and stored provider values'):
         raw_table(rows)
 
 
@@ -199,10 +166,10 @@ def show_results(results):
     names = [d.destination_name for d in m.resolved_destinations]
     country_summary = ', '.join(names) if len(names) <= 3 else f'{len(names)} receiving countries'
     st.write(f'USA to {country_summary} | USD {m.transfer_amount_usd} | {period_summary_text(results)}')
-    weight_text = f'cost {m.weights.cost:.12g}, disclosure {m.weights.transparency:.12g}'
+    weight_text = f'cost {number(m.weights.cost)}, disclosure {number(m.weights.transparency)}'
     if m.scoring_mode == COMMUNITY_MODE:
-        weight_text += f', community {m.weights.relevance:.12g}'
-    st.write(f'Executed mode: **{m.scoring_mode}**. Applicable weights: {weight_text}.')
+        weight_text += f', community {number(m.weights.relevance)}'
+    st.write(f'Executed mode: **{m.scoring_mode}**. Applicable weights (rounded): {weight_text}. Exact weights are in Complete executed settings.')
     st.subheader('Key findings and evidence readiness')
     findings = key_findings(results)
     for finding in findings.to_dict('records'):
@@ -211,9 +178,9 @@ def show_results(results):
             st.write('Community evidence: ' + finding['Community evidence'])
             st.write('Next step: ' + finding['Next step'])
     counts = st.columns(3)
-    counts[0].metric('Matching quotes', m.matching_row_count)
-    counts[1].metric('Eligible cost quotes', int(results.corridor_summary.observations.sum()))
-    counts[2].metric('Non-transparent quotes', int(results.corridor_summary.non_transparent_quotes.sum()))
+    counts[0].metric('Matching quotes', f'{m.matching_row_count:,}')
+    counts[1].metric('Eligible cost quotes', f'{int(results.corridor_summary.observations.sum()):,}')
+    counts[2].metric('Non-transparent quotes', f'{int(results.corridor_summary.non_transparent_quotes.sum()):,}')
     st.caption('Historical sampled services, not customers, transaction volumes, or market shares. Non-transparent and missing costs are excluded from cost medians, not from disclosure denominators.')
     for message in pricing_caveats(results):
         st.warning(message)
@@ -223,7 +190,7 @@ def show_results(results):
         summary, trends, channels, fees, providers = st.tabs(['Corridor comparison', 'Survey quarters', 'Channels', 'Fees and FX margins', 'Provider evidence'])
         with summary:
             st.caption('Pooled actual costs and counts come first. Missing scores do not erase descriptive price evidence.')
-            st.dataframe(comparison_table(results), hide_index=True, width='stretch')
+            table(comparison_display(results))
             st.caption(COST_SAMPLE_CAUTION)
             ranking_cautions = cost_sample_messages(results, 'ranking')
             if ranking_cautions:
@@ -313,7 +280,7 @@ def show_results(results):
                 st.pyplot(figure)
                 plt.close(figure)
         with providers:
-            st.caption(f'Historical sampled quotes: all {m.matching_row_count} matching service rows are accessible. Initial order: most recent selected quarter, collection date, then provider/country/service ID. Search and sort affect only this table; complete exports retain all matching rows.')
+            st.caption(f'Historical sampled quotes: all {m.matching_row_count:,} matching service rows are accessible. Initial order: most recent selected quarter, collection date, then provider/country/service ID. Search and sort affect only this table; complete exports retain all matching rows.')
             query = st.text_input('Search provider evidence', placeholder='e.g. MoneyGram 2025 Q3',
                                   help='Every term must match the provider, destination, quarter, or service ID.',
                                   key='provider_search')
@@ -333,7 +300,7 @@ def show_results(results):
                 st.error(str(exc))
                 rows = results.provider_details.iloc[:0].copy()
             st.caption('Dollar breakdown: FX margin (%) × selected USD-equivalent basket / 100; component total adds the USD fee. Full precision is retained. Published totals remain visible and may differ slightly due to source rounding. No non-USD fee conversion is assumed; unknown components stay unavailable.')
-            st.caption(f'Showing {len(rows)} of {m.matching_row_count} matching quotes. Missing costs are unavailable, not free. Row order is not a recommendation.')
+            st.caption(f'Showing {len(rows):,} of {m.matching_row_count:,} matching quotes. Missing costs are unavailable, not free. Row order is not a recommendation.')
             provider_table(rows)
     with st.expander('Complete executed settings'):
         st.write({'Origin': 'USA', 'Scoring mode': m.scoring_mode,
@@ -400,7 +367,7 @@ def main():
                 prep = load_preparation_metadata(str(DATA) + '.validation.json', DATA)
                 st.session_state.analysis_session = DashboardSession(load_data(DATA, prep), prep)
         except (ValueError, OSError) as exc:
-            st.error(str(exc))
+            st.error(f'Historical data could not be loaded: {exc}. Check the bundled prepared data and validation metadata, then reload the app to retry.')
             st.stop()
     session = st.session_state.analysis_session
     names = session.quotes[['destination_code', 'destination_name']].drop_duplicates().set_index('destination_code').destination_name.to_dict()
@@ -427,9 +394,9 @@ def main():
             cost = st.number_input('Cost weight', min_value=0.0, max_value=1.0, value=defaults.cost, step=0.01, format='%.12f', key='cost_weight')
             disclosure = st.number_input('Disclosure weight', min_value=0.0, max_value=1.0, value=defaults.transparency, step=0.01, format='%.12f', key='transparency_weight')
             relevance = st.number_input('Community relevance weight', min_value=0.0, max_value=1.0, value=defaults.relevance, step=0.01, format='%.12f', key='relevance_weight') if mode == COMMUNITY_MODE else 0.0
-            st.caption(f'Applicable weight sum: {cost + disclosure + relevance:.12g}. No redistribution.')
+            st.caption(f'Applicable weight sum: {number(cost + disclosure + relevance, 9)}. No redistribution.')
         st.write(f'Selected mode: **{mode}**')
-        st.caption(f'Applicable weights: cost {cost:.12g}; disclosure {disclosure:.12g}' + (f'; community {relevance:.12g}' if mode == COMMUNITY_MODE else '; community excluded'))
+        st.caption(f'Applicable weights (rounded): cost {number(cost)}; disclosure {number(disclosure)}' + (f'; community {number(relevance)}' if mode == COMMUNITY_MODE else '; community excluded'))
         if mode == COST_MODE:
             st.caption('No community evidence is required for this score. Optional valid evidence remains available separately.')
         st.caption('Optional community evidence: choose ACS community-size proxy below, Load community evidence, then Update analysis; or upload documented researcher ratings using the CSV template.')
@@ -438,13 +405,18 @@ def main():
     with action:
         submitted = st.button('Update analysis', type='primary', key='update', disabled=not evidence_ready)
         submitted = (st.session_state.pop('apply_period_preset', False) and evidence_ready) or submitted
-    if submitted:
+    initial = False
+    if not st.session_state.get('initial_analysis_attempted', False):
+        # Mark before execution: failures require an explicit retry, not every rerun.
+        st.session_state.initial_analysis_attempted = True
+        initial = evidence_ready and session.last_successful_results is None
+    if submitted or initial:
         st.session_state.pop('export_artifact', None)
         try:
             with st.spinner('Updating analysis...'):
                 session.analyze(*args, scoring_mode=mode, calendar_window=window)
         except (ValueError, TypeError) as exc:
-            st.error(f'Analysis could not be updated: {exc}. Correct the settings and Update analysis. Export is blocked.')
+            st.error(f"{'Initial analysis could not be created' if initial else 'Analysis could not be updated'}: {exc}. Correct the settings and click Update analysis to retry. Export is blocked.")
     current = evidence_ready and session.matches(*args, scoring_mode=mode, calendar_window=window)
     if session.last_successful_results is not None and session.current_run_valid:
         if not current:
