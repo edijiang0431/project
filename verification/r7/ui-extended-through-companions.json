@@ -1,0 +1,793 @@
+[
+  {
+    "step": 1,
+    "label": "Fresh default automatic analysis",
+    "seconds": 3.568,
+    "expected": "No exception; saved values/settings remain traceable",
+    "exceptions": [],
+    "errors": [],
+    "warnings": [
+      "Mexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Small sample: Mexico - Other/unknown: 2 eligible cost quotes out of 2 matching quotes. Treat this median cautiously."
+    ],
+    "export_disabled": false,
+    "saved": {
+      "amount": 200,
+      "periods": [
+        "2025_3Q"
+      ],
+      "countries": [
+        "MEX"
+      ],
+      "mode": "Cost & disclosure",
+      "rows": 46
+    }
+  },
+  {
+    "step": 2,
+    "label": "Latest-four preset auto-update",
+    "seconds": 1.417,
+    "expected": "No exception; saved values/settings remain traceable",
+    "exceptions": [],
+    "errors": [],
+    "warnings": [
+      "Mexico: 4 of 138 selected historical quotes have a negative total cost. Lowest: -2.86% (service 330254943, 2024 Q4). Check the original quote and current terms before treating a negative value as an available saving."
+    ],
+    "export_disabled": false,
+    "saved": {
+      "amount": 200,
+      "periods": [
+        "2024_4Q",
+        "2025_1Q",
+        "2025_3Q"
+      ],
+      "countries": [
+        "MEX"
+      ],
+      "mode": "Cost & disclosure",
+      "rows": 138
+    }
+  },
+  {
+    "step": 3,
+    "label": "Manual quarter clears preset",
+    "seconds": 1.357,
+    "expected": "No exception; saved values/settings remain traceable",
+    "exceptions": [],
+    "errors": [],
+    "warnings": [
+      "Mexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Small sample: Mexico - Other/unknown: 2 eligible cost quotes out of 2 matching quotes. Treat this median cautiously."
+    ],
+    "export_disabled": false,
+    "saved": {
+      "amount": 200,
+      "periods": [
+        "2025_3Q"
+      ],
+      "countries": [
+        "MEX"
+      ],
+      "mode": "Cost & disclosure",
+      "rows": 46
+    }
+  },
+  {
+    "step": 4,
+    "label": "Provider search 'MoneyGram 2025 Q3'",
+    "seconds": 1.031,
+    "expected": "No exception; saved values/settings remain traceable",
+    "exceptions": [],
+    "errors": [],
+    "warnings": [
+      "Mexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Small sample: Mexico - Other/unknown: 2 eligible cost quotes out of 2 matching quotes. Treat this median cautiously."
+    ],
+    "export_disabled": false,
+    "saved": {
+      "amount": 200,
+      "periods": [
+        "2025_3Q"
+      ],
+      "countries": [
+        "MEX"
+      ],
+      "mode": "Cost & disclosure",
+      "rows": 46
+    }
+  },
+  {
+    "step": 5,
+    "label": "Provider search 'zzzz'",
+    "seconds": 1.076,
+    "expected": "No exception; saved values/settings remain traceable",
+    "exceptions": [],
+    "errors": [],
+    "warnings": [
+      "Mexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Small sample: Mexico - Other/unknown: 2 eligible cost quotes out of 2 matching quotes. Treat this median cautiously."
+    ],
+    "export_disabled": false,
+    "saved": {
+      "amount": 200,
+      "periods": [
+        "2025_3Q"
+      ],
+      "countries": [
+        "MEX"
+      ],
+      "mode": "Cost & disclosure",
+      "rows": 46
+    }
+  },
+  {
+    "step": 6,
+    "label": "Provider search '['",
+    "seconds": 0.802,
+    "expected": "No exception; saved values/settings remain traceable",
+    "exceptions": [],
+    "errors": [],
+    "warnings": [
+      "Mexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Small sample: Mexico - Other/unknown: 2 eligible cost quotes out of 2 matching quotes. Treat this median cautiously."
+    ],
+    "export_disabled": false,
+    "saved": {
+      "amount": 200,
+      "periods": [
+        "2025_3Q"
+      ],
+      "countries": [
+        "MEX"
+      ],
+      "mode": "Cost & disclosure",
+      "rows": 46
+    }
+  },
+  {
+    "step": 7,
+    "label": "Provider search ''",
+    "seconds": 1.225,
+    "expected": "No exception; saved values/settings remain traceable",
+    "exceptions": [],
+    "errors": [],
+    "warnings": [
+      "Mexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Small sample: Mexico - Other/unknown: 2 eligible cost quotes out of 2 matching quotes. Treat this median cautiously."
+    ],
+    "export_disabled": false,
+    "saved": {
+      "amount": 200,
+      "periods": [
+        "2025_3Q"
+      ],
+      "countries": [
+        "MEX"
+      ],
+      "mode": "Cost & disclosure",
+      "rows": 46
+    }
+  },
+  {
+    "step": 8,
+    "label": "Provider search '1212256148'",
+    "seconds": 1.039,
+    "expected": "No exception; saved values/settings remain traceable",
+    "exceptions": [],
+    "errors": [],
+    "warnings": [
+      "Mexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Small sample: Mexico - Other/unknown: 2 eligible cost quotes out of 2 matching quotes. Treat this median cautiously."
+    ],
+    "export_disabled": false,
+    "saved": {
+      "amount": 200,
+      "periods": [
+        "2025_3Q"
+      ],
+      "countries": [
+        "MEX"
+      ],
+      "mode": "Cost & disclosure",
+      "rows": 46
+    }
+  },
+  {
+    "step": 9,
+    "label": "Provider search '  moneygram   2025 q3  '",
+    "seconds": 1.527,
+    "expected": "No exception; saved values/settings remain traceable",
+    "exceptions": [],
+    "errors": [],
+    "warnings": [
+      "Mexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Small sample: Mexico - Other/unknown: 2 eligible cost quotes out of 2 matching quotes. Treat this median cautiously."
+    ],
+    "export_disabled": false,
+    "saved": {
+      "amount": 200,
+      "periods": [
+        "2025_3Q"
+      ],
+      "countries": [
+        "MEX"
+      ],
+      "mode": "Cost & disclosure",
+      "rows": 46
+    }
+  },
+  {
+    "step": 10,
+    "label": "Provider sort Most recent selected records ascending=False",
+    "seconds": 1.296,
+    "expected": "No exception; saved values/settings remain traceable",
+    "exceptions": [],
+    "errors": [],
+    "warnings": [
+      "Mexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Small sample: Mexico - Other/unknown: 2 eligible cost quotes out of 2 matching quotes. Treat this median cautiously."
+    ],
+    "export_disabled": false,
+    "saved": {
+      "amount": 200,
+      "periods": [
+        "2025_3Q"
+      ],
+      "countries": [
+        "MEX"
+      ],
+      "mode": "Cost & disclosure",
+      "rows": 46
+    }
+  },
+  {
+    "step": 11,
+    "label": "Provider sort Most recent selected records ascending=True",
+    "seconds": 1.548,
+    "expected": "No exception; saved values/settings remain traceable",
+    "exceptions": [],
+    "errors": [],
+    "warnings": [
+      "Mexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Small sample: Mexico - Other/unknown: 2 eligible cost quotes out of 2 matching quotes. Treat this median cautiously."
+    ],
+    "export_disabled": false,
+    "saved": {
+      "amount": 200,
+      "periods": [
+        "2025_3Q"
+      ],
+      "countries": [
+        "MEX"
+      ],
+      "mode": "Cost & disclosure",
+      "rows": 46
+    }
+  },
+  {
+    "step": 12,
+    "label": "Provider sort Total cost (%) ascending=False",
+    "seconds": 1.239,
+    "expected": "No exception; saved values/settings remain traceable",
+    "exceptions": [],
+    "errors": [],
+    "warnings": [
+      "Mexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Small sample: Mexico - Other/unknown: 2 eligible cost quotes out of 2 matching quotes. Treat this median cautiously."
+    ],
+    "export_disabled": false,
+    "saved": {
+      "amount": 200,
+      "periods": [
+        "2025_3Q"
+      ],
+      "countries": [
+        "MEX"
+      ],
+      "mode": "Cost & disclosure",
+      "rows": 46
+    }
+  },
+  {
+    "step": 13,
+    "label": "Provider sort Total cost (%) ascending=True",
+    "seconds": 1.178,
+    "expected": "No exception; saved values/settings remain traceable",
+    "exceptions": [],
+    "errors": [],
+    "warnings": [
+      "Mexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Small sample: Mexico - Other/unknown: 2 eligible cost quotes out of 2 matching quotes. Treat this median cautiously."
+    ],
+    "export_disabled": false,
+    "saved": {
+      "amount": 200,
+      "periods": [
+        "2025_3Q"
+      ],
+      "countries": [
+        "MEX"
+      ],
+      "mode": "Cost & disclosure",
+      "rows": 46
+    }
+  },
+  {
+    "step": 14,
+    "label": "Provider sort Transfer fee ascending=False",
+    "seconds": 1.633,
+    "expected": "No exception; saved values/settings remain traceable",
+    "exceptions": [],
+    "errors": [],
+    "warnings": [
+      "Mexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Small sample: Mexico - Other/unknown: 2 eligible cost quotes out of 2 matching quotes. Treat this median cautiously."
+    ],
+    "export_disabled": false,
+    "saved": {
+      "amount": 200,
+      "periods": [
+        "2025_3Q"
+      ],
+      "countries": [
+        "MEX"
+      ],
+      "mode": "Cost & disclosure",
+      "rows": 46
+    }
+  },
+  {
+    "step": 15,
+    "label": "Provider sort Transfer fee ascending=True",
+    "seconds": 1.53,
+    "expected": "No exception; saved values/settings remain traceable",
+    "exceptions": [],
+    "errors": [],
+    "warnings": [
+      "Mexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Small sample: Mexico - Other/unknown: 2 eligible cost quotes out of 2 matching quotes. Treat this median cautiously."
+    ],
+    "export_disabled": false,
+    "saved": {
+      "amount": 200,
+      "periods": [
+        "2025_3Q"
+      ],
+      "countries": [
+        "MEX"
+      ],
+      "mode": "Cost & disclosure",
+      "rows": 46
+    }
+  },
+  {
+    "step": 16,
+    "label": "Provider sort FX margin (%) ascending=False",
+    "seconds": 0.91,
+    "expected": "No exception; saved values/settings remain traceable",
+    "exceptions": [],
+    "errors": [],
+    "warnings": [
+      "Mexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Small sample: Mexico - Other/unknown: 2 eligible cost quotes out of 2 matching quotes. Treat this median cautiously."
+    ],
+    "export_disabled": false,
+    "saved": {
+      "amount": 200,
+      "periods": [
+        "2025_3Q"
+      ],
+      "countries": [
+        "MEX"
+      ],
+      "mode": "Cost & disclosure",
+      "rows": 46
+    }
+  },
+  {
+    "step": 17,
+    "label": "Provider sort FX margin (%) ascending=True",
+    "seconds": 0.865,
+    "expected": "No exception; saved values/settings remain traceable",
+    "exceptions": [],
+    "errors": [],
+    "warnings": [
+      "Mexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Small sample: Mexico - Other/unknown: 2 eligible cost quotes out of 2 matching quotes. Treat this median cautiously."
+    ],
+    "export_disabled": false,
+    "saved": {
+      "amount": 200,
+      "periods": [
+        "2025_3Q"
+      ],
+      "countries": [
+        "MEX"
+      ],
+      "mode": "Cost & disclosure",
+      "rows": 46
+    }
+  },
+  {
+    "step": 18,
+    "label": "Provider sort Provider ascending=False",
+    "seconds": 0.881,
+    "expected": "No exception; saved values/settings remain traceable",
+    "exceptions": [],
+    "errors": [],
+    "warnings": [
+      "Mexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Small sample: Mexico - Other/unknown: 2 eligible cost quotes out of 2 matching quotes. Treat this median cautiously."
+    ],
+    "export_disabled": false,
+    "saved": {
+      "amount": 200,
+      "periods": [
+        "2025_3Q"
+      ],
+      "countries": [
+        "MEX"
+      ],
+      "mode": "Cost & disclosure",
+      "rows": 46
+    }
+  },
+  {
+    "step": 19,
+    "label": "Provider sort Provider ascending=True",
+    "seconds": 0.835,
+    "expected": "No exception; saved values/settings remain traceable",
+    "exceptions": [],
+    "errors": [],
+    "warnings": [
+      "Mexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Small sample: Mexico - Other/unknown: 2 eligible cost quotes out of 2 matching quotes. Treat this median cautiously."
+    ],
+    "export_disabled": false,
+    "saved": {
+      "amount": 200,
+      "periods": [
+        "2025_3Q"
+      ],
+      "countries": [
+        "MEX"
+      ],
+      "mode": "Cost & disclosure",
+      "rows": 46
+    }
+  },
+  {
+    "step": 20,
+    "label": "Contradictory bounds total_cost_pct",
+    "seconds": 0.788,
+    "expected": "No exception; saved values/settings remain traceable",
+    "exceptions": [],
+    "errors": [
+      "Provider minimum cannot exceed maximum"
+    ],
+    "warnings": [
+      "Mexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Small sample: Mexico - Other/unknown: 2 eligible cost quotes out of 2 matching quotes. Treat this median cautiously."
+    ],
+    "export_disabled": false,
+    "saved": {
+      "amount": 200,
+      "periods": [
+        "2025_3Q"
+      ],
+      "countries": [
+        "MEX"
+      ],
+      "mode": "Cost & disclosure",
+      "rows": 46
+    }
+  },
+  {
+    "step": 21,
+    "label": "Clear bounds total_cost_pct",
+    "seconds": 1.126,
+    "expected": "No exception; saved values/settings remain traceable",
+    "exceptions": [],
+    "errors": [],
+    "warnings": [
+      "Mexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Small sample: Mexico - Other/unknown: 2 eligible cost quotes out of 2 matching quotes. Treat this median cautiously."
+    ],
+    "export_disabled": false,
+    "saved": {
+      "amount": 200,
+      "periods": [
+        "2025_3Q"
+      ],
+      "countries": [
+        "MEX"
+      ],
+      "mode": "Cost & disclosure",
+      "rows": 46
+    }
+  },
+  {
+    "step": 22,
+    "label": "Contradictory bounds transfer_fee",
+    "seconds": 0.722,
+    "expected": "No exception; saved values/settings remain traceable",
+    "exceptions": [],
+    "errors": [
+      "Provider minimum cannot exceed maximum"
+    ],
+    "warnings": [
+      "Mexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Small sample: Mexico - Other/unknown: 2 eligible cost quotes out of 2 matching quotes. Treat this median cautiously."
+    ],
+    "export_disabled": false,
+    "saved": {
+      "amount": 200,
+      "periods": [
+        "2025_3Q"
+      ],
+      "countries": [
+        "MEX"
+      ],
+      "mode": "Cost & disclosure",
+      "rows": 46
+    }
+  },
+  {
+    "step": 23,
+    "label": "Clear bounds transfer_fee",
+    "seconds": 0.905,
+    "expected": "No exception; saved values/settings remain traceable",
+    "exceptions": [],
+    "errors": [],
+    "warnings": [
+      "Mexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Small sample: Mexico - Other/unknown: 2 eligible cost quotes out of 2 matching quotes. Treat this median cautiously."
+    ],
+    "export_disabled": false,
+    "saved": {
+      "amount": 200,
+      "periods": [
+        "2025_3Q"
+      ],
+      "countries": [
+        "MEX"
+      ],
+      "mode": "Cost & disclosure",
+      "rows": 46
+    }
+  },
+  {
+    "step": 24,
+    "label": "Contradictory bounds exchange_rate_margin",
+    "seconds": 1.082,
+    "expected": "No exception; saved values/settings remain traceable",
+    "exceptions": [],
+    "errors": [
+      "Provider minimum cannot exceed maximum"
+    ],
+    "warnings": [
+      "Mexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Small sample: Mexico - Other/unknown: 2 eligible cost quotes out of 2 matching quotes. Treat this median cautiously."
+    ],
+    "export_disabled": false,
+    "saved": {
+      "amount": 200,
+      "periods": [
+        "2025_3Q"
+      ],
+      "countries": [
+        "MEX"
+      ],
+      "mode": "Cost & disclosure",
+      "rows": 46
+    }
+  },
+  {
+    "step": 25,
+    "label": "Clear bounds exchange_rate_margin",
+    "seconds": 1.483,
+    "expected": "No exception; saved values/settings remain traceable",
+    "exceptions": [],
+    "errors": [],
+    "warnings": [
+      "Mexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Small sample: Mexico - Other/unknown: 2 eligible cost quotes out of 2 matching quotes. Treat this median cautiously."
+    ],
+    "export_disabled": false,
+    "saved": {
+      "amount": 200,
+      "periods": [
+        "2025_3Q"
+      ],
+      "countries": [
+        "MEX"
+      ],
+      "mode": "Cost & disclosure",
+      "rows": 46
+    }
+  },
+  {
+    "step": 26,
+    "label": "Channel drilldown Internet-only",
+    "seconds": 1.228,
+    "expected": "No exception; saved values/settings remain traceable",
+    "exceptions": [],
+    "errors": [],
+    "warnings": [
+      "Mexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Small sample: Mexico - Other/unknown: 2 eligible cost quotes out of 2 matching quotes. Treat this median cautiously."
+    ],
+    "export_disabled": false,
+    "saved": {
+      "amount": 200,
+      "periods": [
+        "2025_3Q"
+      ],
+      "countries": [
+        "MEX"
+      ],
+      "mode": "Cost & disclosure",
+      "rows": 46
+    }
+  },
+  {
+    "step": 27,
+    "label": "Channel drilldown Counter-only",
+    "seconds": 1.317,
+    "expected": "No exception; saved values/settings remain traceable",
+    "exceptions": [],
+    "errors": [],
+    "warnings": [
+      "Mexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Small sample: Mexico - Other/unknown: 2 eligible cost quotes out of 2 matching quotes. Treat this median cautiously."
+    ],
+    "export_disabled": false,
+    "saved": {
+      "amount": 200,
+      "periods": [
+        "2025_3Q"
+      ],
+      "countries": [
+        "MEX"
+      ],
+      "mode": "Cost & disclosure",
+      "rows": 46
+    }
+  },
+  {
+    "step": 28,
+    "label": "Channel drilldown Mixed",
+    "seconds": 1.448,
+    "expected": "No exception; saved values/settings remain traceable",
+    "exceptions": [],
+    "errors": [],
+    "warnings": [
+      "Mexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Small sample: Mexico - Other/unknown: 2 eligible cost quotes out of 2 matching quotes. Treat this median cautiously."
+    ],
+    "export_disabled": false,
+    "saved": {
+      "amount": 200,
+      "periods": [
+        "2025_3Q"
+      ],
+      "countries": [
+        "MEX"
+      ],
+      "mode": "Cost & disclosure",
+      "rows": 46
+    }
+  },
+  {
+    "step": 29,
+    "label": "Channel drilldown Other/unknown",
+    "seconds": 0.974,
+    "expected": "No exception; saved values/settings remain traceable",
+    "exceptions": [],
+    "errors": [],
+    "warnings": [
+      "Mexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Small sample: Mexico - Other/unknown: 2 eligible cost quotes out of 2 matching quotes. Treat this median cautiously."
+    ],
+    "export_disabled": false,
+    "saved": {
+      "amount": 200,
+      "periods": [
+        "2025_3Q"
+      ],
+      "countries": [
+        "MEX"
+      ],
+      "mode": "Cost & disclosure",
+      "rows": 46
+    }
+  },
+  {
+    "step": 30,
+    "label": "Chart scale Focus on variation",
+    "seconds": 1.013,
+    "expected": "No exception; saved values/settings remain traceable",
+    "exceptions": [],
+    "errors": [],
+    "warnings": [
+      "Mexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Small sample: Mexico - Other/unknown: 2 eligible cost quotes out of 2 matching quotes. Treat this median cautiously."
+    ],
+    "export_disabled": false,
+    "saved": {
+      "amount": 200,
+      "periods": [
+        "2025_3Q"
+      ],
+      "countries": [
+        "MEX"
+      ],
+      "mode": "Cost & disclosure",
+      "rows": 46
+    }
+  },
+  {
+    "step": 31,
+    "label": "Chart scale Start at zero",
+    "seconds": 0.932,
+    "expected": "No exception; saved values/settings remain traceable",
+    "exceptions": [],
+    "errors": [],
+    "warnings": [
+      "Mexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Small sample: Mexico - Other/unknown: 2 eligible cost quotes out of 2 matching quotes. Treat this median cautiously."
+    ],
+    "export_disabled": false,
+    "saved": {
+      "amount": 200,
+      "periods": [
+        "2025_3Q"
+      ],
+      "countries": [
+        "MEX"
+      ],
+      "mode": "Cost & disclosure",
+      "rows": 46
+    }
+  },
+  {
+    "step": 32,
+    "label": "Open every available companion",
+    "seconds": 0.994,
+    "expected": "['readable:Corridor comparison:show', 'readable:Score contributions:show', 'readable:Corridor calculated fields:show', 'readable:Usable-cost coverage:show', 'readable:Quarterly values and gaps:show', 'readable:Quarterly calculated fields:show', 'readable:Channel comparison:show', 'readable:Channel median differences:show', 'readable:Channel quarterly details:show', 'readable:Channel provider evidence:show', 'readable:Channel provider evidence technical values:show', 'readable:Transfer fee medians:show', 'readable:Exchange-rate margin medians:show', 'readable:Visible-fee distribution:show', 'readable:Provider evidence:show', 'readable:Provider evidence technical values:show']",
+    "exceptions": [],
+    "errors": [],
+    "warnings": [
+      "Mexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Small-sample caution applies to results based on 1–5 eligible cost quotes. This is a caution rule, not a test of statistical reliability. With zero eligible cost quotes, no median is available.\n\nMexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Small-sample caution applies to results based on 1–5 eligible cost quotes. This is a caution rule, not a test of statistical reliability. With zero eligible cost quotes, no median is available.\n\nMexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Small-sample caution applies to results based on 1–5 eligible cost quotes. This is a caution rule, not a test of statistical reliability. With zero eligible cost quotes, no median is available.\n\nMexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Small-sample caution applies to results based on 1–5 eligible cost quotes. This is a caution rule, not a test of statistical reliability. With zero eligible cost quotes, no median is available.\n\nMexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Small-sample caution applies to results based on 1–5 eligible cost quotes. This is a caution rule, not a test of statistical reliability. With zero eligible cost quotes, no median is available.\n\nMexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Small-sample caution applies to results based on 1–5 eligible cost quotes. This is a caution rule, not a test of statistical reliability. With zero eligible cost quotes, no median is available.\n\nMexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Small-sample caution applies to results based on 1–5 eligible cost quotes. This is a caution rule, not a test of statistical reliability. With zero eligible cost quotes, no median is available.\n\nSmall sample: Mexico - Other/unknown: 2 eligible cost quotes out of 2 matching quotes. Treat this median cautiously.\n\nMexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Small-sample caution applies to results based on 1–5 eligible cost quotes. This is a caution rule, not a test of statistical reliability. With zero eligible cost quotes, no median is available.\n\nSmall sample: Mexico - Other/unknown: 2 eligible cost quotes out of 2 matching quotes. Treat this median cautiously.\n\nMexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Small sample: Mexico - Other/unknown: 2 eligible cost quotes out of 2 matching quotes. Treat this median cautiously.",
+      "Small-sample caution applies to results based on 1–5 eligible cost quotes. This is a caution rule, not a test of statistical reliability. With zero eligible cost quotes, no median is available.\n\nSmall sample: Mexico - Other/unknown: 2 eligible cost quotes out of 2 matching quotes. Treat this median cautiously.\n\nMexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Mexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Mexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Mexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Mexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Mexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Mexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.",
+      "Mexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving."
+    ],
+    "export_disabled": false,
+    "saved": {
+      "amount": 200,
+      "periods": [
+        "2025_3Q"
+      ],
+      "countries": [
+        "MEX"
+      ],
+      "mode": "Cost & disclosure",
+      "rows": 46
+    }
+  }
+]

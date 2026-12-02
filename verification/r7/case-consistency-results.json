@@ -1,0 +1,216 @@
+{
+  "commit": "25bad50be40326d8bc96e16acc900379a7e20c0e",
+  "checks": [
+    {
+      "label": "Mexico 2025Q3 USD200 median",
+      "expected": 4.485,
+      "observed": 4.484999999999999,
+      "document": "validation.md cases 2.2/2.3, Part3; cases/ana/ana-mexico-workshop-final.md",
+      "status": "match at documented precision"
+    },
+    {
+      "label": "Mexico eligible/total",
+      "expected": 46,
+      "observed": 46.0,
+      "document": "same",
+      "status": "match at documented precision"
+    },
+    {
+      "label": "Mexico total",
+      "expected": 46,
+      "observed": 46.0,
+      "document": "same",
+      "status": "match at documented precision"
+    },
+    {
+      "label": "Counter minus Internet pp",
+      "expected": 0.59,
+      "observed": 0.5899999999999999,
+      "document": "validation.md case2.2/Part3",
+      "status": "match at documented precision"
+    },
+    {
+      "label": "Counter minus Internet USD",
+      "expected": 1.18,
+      "observed": 1.1799999999999997,
+      "document": "same",
+      "status": "match at documented precision"
+    },
+    {
+      "label": "Internet-only count",
+      "expected": 29,
+      "observed": 29.0,
+      "document": "cases/ana/ana-mexico-workshop-final.md",
+      "status": "match at documented precision"
+    },
+    {
+      "label": "Internet-only median",
+      "expected": 4.01,
+      "observed": 4.01,
+      "document": "same",
+      "status": "match at documented precision"
+    },
+    {
+      "label": "Counter-only count",
+      "expected": 15,
+      "observed": 15.0,
+      "document": "cases/ana/ana-mexico-workshop-final.md",
+      "status": "match at documented precision"
+    },
+    {
+      "label": "Counter-only median",
+      "expected": 4.6,
+      "observed": 4.6,
+      "document": "same",
+      "status": "match at documented precision"
+    },
+    {
+      "label": "Other/unknown count",
+      "expected": 2,
+      "observed": 2.0,
+      "document": "cases/ana/ana-mexico-workshop-final.md",
+      "status": "match at documented precision"
+    },
+    {
+      "label": "Other/unknown median",
+      "expected": 4.73,
+      "observed": 4.73,
+      "document": "same",
+      "status": "match at documented precision"
+    },
+    {
+      "label": "Elena three-quarter pooled median",
+      "expected": 4.61,
+      "observed": 4.61,
+      "document": "validation.md case2.1",
+      "status": "match at documented precision"
+    },
+    {
+      "label": "Elena 2024_4Q",
+      "expected": 4.62,
+      "observed": 4.62,
+      "document": "validation.md case2.1",
+      "status": "match at documented precision"
+    },
+    {
+      "label": "Elena 2024_4Q count",
+      "expected": 46,
+      "observed": 46.0,
+      "document": "same",
+      "status": "match at documented precision"
+    },
+    {
+      "label": "Elena 2025_1Q",
+      "expected": 4.715,
+      "observed": 4.715,
+      "document": "validation.md case2.1",
+      "status": "match at documented precision"
+    },
+    {
+      "label": "Elena 2025_1Q count",
+      "expected": 46,
+      "observed": 46.0,
+      "document": "same",
+      "status": "match at documented precision"
+    },
+    {
+      "label": "Elena 2025_3Q",
+      "expected": 4.485,
+      "observed": 4.484999999999999,
+      "document": "validation.md case2.1",
+      "status": "match at documented precision"
+    },
+    {
+      "label": "Elena 2025_3Q count",
+      "expected": 46,
+      "observed": 46.0,
+      "document": "same",
+      "status": "match at documented precision"
+    },
+    {
+      "label": "Jiayi AFG median",
+      "expected": 8.875,
+      "observed": 8.875,
+      "document": "validation.md case2.5/Part3",
+      "status": "match at documented precision"
+    },
+    {
+      "label": "Jiayi AFG count",
+      "expected": 6,
+      "observed": 6.0,
+      "document": "same",
+      "status": "match at documented precision"
+    },
+    {
+      "label": "Jiayi CUB median",
+      "expected": 7.75,
+      "observed": 7.75,
+      "document": "validation.md case2.5/Part3",
+      "status": "match at documented precision"
+    },
+    {
+      "label": "Jiayi CUB count",
+      "expected": 4,
+      "observed": 4.0,
+      "document": "same",
+      "status": "match at documented precision"
+    },
+    {
+      "label": "Jiayi BGD median",
+      "expected": 7.525,
+      "observed": 7.5249999999999995,
+      "document": "validation.md case2.5/Part3",
+      "status": "match at documented precision"
+    },
+    {
+      "label": "Jiayi BGD count",
+      "expected": 24,
+      "observed": 24.0,
+      "document": "same",
+      "status": "match at documented precision"
+    },
+    {
+      "label": "Jiayi GUY median",
+      "expected": 7.35,
+      "observed": 7.349999999999999,
+      "document": "validation.md case2.5/Part3",
+      "status": "match at documented precision"
+    },
+    {
+      "label": "Jiayi GUY count",
+      "expected": 21,
+      "observed": 21.0,
+      "document": "same",
+      "status": "match at documented precision"
+    },
+    {
+      "label": "Jiayi ARM median",
+      "expected": 6.95,
+      "observed": 6.95,
+      "document": "validation.md case2.5/Part3",
+      "status": "match at documented precision"
+    },
+    {
+      "label": "Jiayi ARM count",
+      "expected": 16,
+      "observed": 16.0,
+      "document": "same",
+      "status": "match at documented precision"
+    }
+  ],
+  "historical_csv_recomparison": [
+    {
+      "filename": "r9-provider-evidence-MEX-2025-Q3-USD200.csv",
+      "status": "existing historical downloaded file matches current saved payout/cost records",
+      "rows": 46
+    },
+    {
+      "filename": "r9-provider-evidence-MEX-2025-Q3-USD200-MoneyGram.csv",
+      "status": "existing historical downloaded file matches current saved payout/cost records",
+      "rows": 3
+    }
+  ],
+  "companion_html_median_match": true,
+  "channel_counts_add_up": true,
+  "limits": "Prepared-data numerical comparison only. Historical screenshots/video not recaptured. Case-only calculations retain separate R6 evidence; final report updates pending."
+}

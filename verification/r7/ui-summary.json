@@ -1,0 +1,25 @@
+{
+  "commit": "25bad50be40326d8bc96e16acc900379a7e20c0e",
+  "steps": 54,
+  "total_rerun_seconds": 124.666,
+  "max_seconds": 31.332,
+  "app_exceptions": 0,
+  "companions_opened": [
+    "readable:Corridor comparison:show",
+    "readable:Score contributions:show",
+    "readable:Corridor calculated fields:show",
+    "readable:Usable-cost coverage:show",
+    "readable:Quarterly values and gaps:show",
+    "readable:Quarterly calculated fields:show",
+    "readable:Channel comparison:show",
+    "readable:Channel median differences:show",
+    "readable:Channel quarterly details:show",
+    "readable:Channel provider evidence:show",
+    "readable:Channel provider evidence technical values:show",
+    "readable:Transfer fee medians:show",
+    "readable:Exchange-rate margin medians:show",
+    "readable:Visible-fee distribution:show",
+    "readable:Provider evidence:show",
+    "readable:Provider evidence technical values:show"
+  ]
+}

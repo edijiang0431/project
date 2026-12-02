@@ -1,0 +1,212 @@
+{
+  "commit": "25bad50be40326d8bc96e16acc900379a7e20c0e",
+  "real": [
+    {
+      "codes": [
+        "CUB"
+      ],
+      "periods": [
+        "2017_1Q"
+      ],
+      "summary": [
+        {
+          "destination_code": "CUB",
+          "median_total_cost": 10.92,
+          "observations": 1,
+          "total_quotes": 1
+        }
+      ],
+      "pooled_cautions": [
+        "Small sample: Cuba: 1 eligible cost quotes. Treat this median cautiously."
+      ],
+      "quarterly_small": [
+        "Cuba: 2017 Q1 (1)"
+      ],
+      "quarterly_zero": [],
+      "channel_cautions": [
+        "Small sample: Cuba - Internet-only: 1 eligible cost quotes out of 1 matching quotes. Treat this median cautiously."
+      ],
+      "channel_counts": [
+        {
+          "receiving_country": "Cuba",
+          "channel_category": "Internet-only",
+          "observations": 1
+        }
+      ],
+      "html_sha256": "f8886cd79909ef0783ecc64322c73d7e576596c1469d4430ec9d3e27670b008e"
+    },
+    {
+      "codes": [
+        "SOM",
+        "AFG",
+        "ARM",
+        "EGY"
+      ],
+      "periods": [
+        "2025_3Q"
+      ],
+      "summary": [
+        {
+          "destination_code": "AFG",
+          "median_total_cost": 8.875,
+          "observations": 6,
+          "total_quotes": 6
+        },
+        {
+          "destination_code": "ARM",
+          "median_total_cost": 6.95,
+          "observations": 16,
+          "total_quotes": 16
+        },
+        {
+          "destination_code": "SOM",
+          "median_total_cost": 6.0,
+          "observations": 5,
+          "total_quotes": 5
+        },
+        {
+          "destination_code": "EGY",
+          "median_total_cost": 5.26,
+          "observations": 16,
+          "total_quotes": 16
+        }
+      ],
+      "pooled_cautions": [
+        "Small sample: Somalia: 5 eligible cost quotes. Treat this median cautiously."
+      ],
+      "quarterly_small": [
+        "Somalia: 2025 Q3 (5)"
+      ],
+      "quarterly_zero": [],
+      "channel_cautions": [
+        "Small sample: Afghanistan - Internet-only: 4 eligible cost quotes out of 4 matching quotes. Treat this median cautiously.",
+        "Small sample: Afghanistan - Counter-only: 2 eligible cost quotes out of 2 matching quotes. Treat this median cautiously.",
+        "Small sample: Armenia - Counter-only: 1 eligible cost quotes out of 1 matching quotes. Treat this median cautiously.",
+        "Small sample: Egypt, Arab Rep. - Counter-only: 1 eligible cost quotes out of 1 matching quotes. Treat this median cautiously.",
+        "Small sample: Somalia - Counter-only: 5 eligible cost quotes out of 5 matching quotes. Treat this median cautiously."
+      ],
+      "channel_counts": [
+        {
+          "receiving_country": "Afghanistan",
+          "channel_category": "Internet-only",
+          "observations": 4
+        },
+        {
+          "receiving_country": "Afghanistan",
+          "channel_category": "Counter-only",
+          "observations": 2
+        },
+        {
+          "receiving_country": "Armenia",
+          "channel_category": "Internet-only",
+          "observations": 15
+        },
+        {
+          "receiving_country": "Armenia",
+          "channel_category": "Counter-only",
+          "observations": 1
+        },
+        {
+          "receiving_country": "Egypt, Arab Rep.",
+          "channel_category": "Internet-only",
+          "observations": 15
+        },
+        {
+          "receiving_country": "Egypt, Arab Rep.",
+          "channel_category": "Counter-only",
+          "observations": 1
+        },
+        {
+          "receiving_country": "Somalia",
+          "channel_category": "Counter-only",
+          "observations": 5
+        }
+      ],
+      "html_sha256": "4046bd3a9a7986b36b726fdb818ac81f7ffd9c18ee5babc909306f7525c4ca63"
+    },
+    {
+      "codes": [
+        "CUB"
+      ],
+      "periods": [],
+      "summary": [
+        {
+          "destination_code": "CUB",
+          "median_total_cost": 10.92,
+          "observations": 147,
+          "total_quotes": 149
+        }
+      ],
+      "pooled_cautions": [],
+      "quarterly_small": [
+        "Cuba: 2016 Q2 (3), 2016 Q3 (3), 2016 Q4 (2), 2017 Q1 (1), 2017 Q2 (1), 2017 Q3 (1), 2017 Q4 (3), 2018 Q2 (5), 2018 Q3 (5), 2019 Q2 (5), 2019 Q3 (5), 2019 Q4 (5), 2020 Q1 (4), 2020 Q2 (5), 2020 Q3 (3), 2020 Q4 (3), 2021 Q1 (1), 2021 Q2 (2), 2021 Q3 (2), 2021 Q4 (2), 2022 Q1 (1), 2022 Q2 (1), 2022 Q3 (1), 2022 Q4 (3), 2023 Q1 (3), 2023 Q2 (3), 2023 Q3 (4), 2023 Q4 (4), 2025 Q3 (4)"
+      ],
+      "quarterly_zero": [],
+      "channel_cautions": [],
+      "channel_counts": [
+        {
+          "receiving_country": "Cuba",
+          "channel_category": "Internet-only",
+          "observations": 129
+        },
+        {
+          "receiving_country": "Cuba",
+          "channel_category": "Counter-only",
+          "observations": 18
+        }
+      ],
+      "html_sha256": "f98ec8cedd3c4ad9127e97088b6e670081311b82bd867304b21355c8407a9be3"
+    }
+  ],
+  "synthetic": {
+    "summary": [
+      {
+        "destination_code": "CUB",
+        "median_total_cost": 12.5,
+        "observations": 6,
+        "total_quotes": 6
+      },
+      {
+        "destination_code": "AFG",
+        "median_total_cost": 3.5,
+        "observations": 6,
+        "total_quotes": 6
+      },
+      {
+        "destination_code": "SOM",
+        "median_total_cost": 3.0,
+        "observations": 5,
+        "total_quotes": 5
+      },
+      {
+        "destination_code": "IND",
+        "median_total_cost": NaN,
+        "observations": 0,
+        "total_quotes": 1
+      }
+    ],
+    "pooled_cautions": [
+      "Small sample: Somalia: 5 eligible cost quotes. Treat this median cautiously.",
+      "India: No eligible cost quotes; no median is available."
+    ],
+    "quarterly_small": [
+      "Cuba: 2025 Q1 (1), 2025 Q3 (5)",
+      "Somalia: 2025 Q1 (5)"
+    ],
+    "quarterly_zero": [
+      "India: 2025 Q1 (0)"
+    ],
+    "zero_cost_median_unavailable": true,
+    "zero_usable_coverage_pct": 0,
+    "absent_coverage_unavailable": true,
+    "unmatched_empty_then_recovered": true,
+    "missing_survey_is_gap": true,
+    "html_sha256": "bbf0cfdd1a4888cef654b5cedef4374478e423de2308336082e5103a0b880e07"
+  },
+  "pagination": {
+    "real_rows": 46,
+    "pages": 2,
+    "no_overlap_or_omission": true,
+    "ascending_first_id": "1212256148"
+  }
+}

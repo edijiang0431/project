@@ -1,0 +1,25 @@
+table,key,old_count,new_count,old_median,new_median
+corridor_summary,LBN,499,493,7.5,7.5
+corridor_summary,JOR,603,602,6.0,6.0
+corridor_summary,MEX,1328,1327,4.45,4.45
+corridor_summary,PHL,1911,1909,4.32,4.32
+corridor_summary,NIC,638,637,4.0,4.0
+corridor_summary,ECU,992,987,3.8,3.85
+corridor_summary,IND,1350,1349,3.215,3.21
+period_summary,"('ECU', '2019_3Q')",22,21,3.5,3.5
+period_summary,"('ECU', '2019_4Q')",22,21,3.5,3.5
+period_summary,"('ECU', '2020_1Q')",22,21,3.5,3.5
+period_summary,"('ECU', '2020_4Q')",21,20,4.0,3.75
+period_summary,"('ECU', '2021_1Q')",21,20,3.0,3.0
+period_summary,"('IND', '2016_3Q')",20,19,3.1500000000000004,3.06
+period_summary,"('JOR', '2016_4Q')",7,6,8.81,8.86
+period_summary,"('LBN', '2018_4Q')",15,14,7.5,7.785
+period_summary,"('LBN', '2019_1Q')",13,12,8.26,8.754999999999999
+period_summary,"('LBN', '2019_3Q')",15,14,9.25,8.265
+period_summary,"('LBN', '2019_4Q')",15,14,9.25,8.265
+period_summary,"('LBN', '2020_1Q')",15,14,8.349999999999998,7.8149999999999995
+period_summary,"('LBN', '2020_2Q')",12,11,8.64,7.28
+period_summary,"('MEX', '2021_1Q')",26,25,3.9050000000000002,3.95
+period_summary,"('NIC', '2019_2Q')",16,15,4.0,4.0
+period_summary,"('PHL', '2016_3Q')",40,39,5.36,5.36
+period_summary,"('PHL', '2016_4Q')",39,38,4.8,4.49

@@ -1,0 +1,483 @@
+{
+  "commit": "25bad50be40326d8bc96e16acc900379a7e20c0e",
+  "prepared_sha256": "fe8d6f2921450494ca27ff9503e50e1d24f53934af1bc4bddb02566bac205910",
+  "rows": 29542,
+  "countries": 42,
+  "periods": 37,
+  "min_date": "2016-05-09 00:00:00",
+  "max_date": "2025-09-10 00:00:00",
+  "missing_dates": 0,
+  "duplicates": {
+    "duplicate_ids": 0,
+    "involved": 36,
+    "excess": 18,
+    "groups": 18
+  },
+  "duplicate_sensitivity": {
+    "affected_groups": 24,
+    "changed_medians": 13,
+    "meaning": "Exploratory removal of exact non-ID duplicates, not a correction or firm deduplication."
+  },
+  "category_variants": {
+    "firm": [
+      [
+        "Casa de cambio Delgado",
+        "Casa de Cambio Delgado"
+      ]
+    ],
+    "firm_type": [],
+    "access_point": [],
+    "payment_instrument": [
+      [
+        "Credit Card",
+        "Credit card"
+      ]
+    ],
+    "pickup_method": [
+      [
+        "Own/partner bank account",
+        "Own/partner Bank account"
+      ]
+    ],
+    "transparent": [],
+    "receiving_network_coverage": [],
+    "speed_actual": [
+      [
+        "Less than one hour",
+        "less than one hour"
+      ]
+    ],
+    "destination_region": [],
+    "destination_income": [],
+    "destination_lending": []
+  },
+  "country_name_conflicts": {
+    "source_code": 0,
+    "destination_code": 0
+  },
+  "sentinels": {
+    "source_region": {
+      "..": 29542
+    },
+    "source_lending": {
+      "..": 29542
+    },
+    "destination_lending": {
+      "..": 149
+    },
+    "destination_g8g20": {
+      "..": 24017
+    },
+    "cc1_lcu_fee": {
+      "0": 1471
+    },
+    "cc1_lcu_fx_rate": {
+      "": 1
+    },
+    "cc1_fx_margin": {
+      "0": 9677
+    },
+    "cc1_total_cost_pct": {
+      "0": 293
+    },
+    "cc2_lcu_fee": {
+      "": 544,
+      "0": 1689
+    },
+    "cc2_lcu_fx_rate": {
+      "": 544
+    },
+    "cc2_fx_margin": {
+      "": 544,
+      "0": 9540
+    },
+    "cc2_total_cost_pct": {
+      "": 544,
+      "0": 311
+    },
+    "standard_note": {
+      "": 21373
+    },
+    "note2": {
+      "": 29488
+    },
+    "pickup_location": {
+      "": 14339
+    }
+  },
+  "missing_numeric": {
+    "cc1_lcu_amount": 0,
+    "cc1_denomination_amount": 0,
+    "cc1_lcu_fee": 0,
+    "cc1_lcu_fx_rate": 1,
+    "cc1_fx_margin": 0,
+    "cc1_total_cost_pct": 0,
+    "cc2_lcu_amount": 0,
+    "cc2_denomination_amount": 0,
+    "cc2_lcu_fee": 544,
+    "cc2_lcu_fx_rate": 544,
+    "cc2_fx_margin": 544,
+    "cc2_total_cost_pct": 544,
+    "inter_lcu_bank_fx": 0
+  },
+  "numeric_ranges": {
+    "cc1_lcu_amount": {
+      "min": 200.0,
+      "max": 200.0
+    },
+    "cc1_denomination_amount": {
+      "min": 200.0,
+      "max": 200.0
+    },
+    "cc1_lcu_fee": {
+      "min": 0.0,
+      "max": 193.22
+    },
+    "cc1_lcu_fx_rate": {
+      "min": 0.6064,
+      "max": 26360.5
+    },
+    "cc1_fx_margin": {
+      "min": -14.22,
+      "max": 32.03
+    },
+    "cc1_total_cost_pct": {
+      "min": -9.85,
+      "max": 100.33
+    },
+    "cc2_lcu_amount": {
+      "min": 500.0,
+      "max": 500.0
+    },
+    "cc2_denomination_amount": {
+      "min": 500.0,
+      "max": 500.0
+    },
+    "cc2_lcu_fee": {
+      "min": 0.0,
+      "max": 115.0
+    },
+    "cc2_lcu_fx_rate": {
+      "min": 0.6073,
+      "max": 26360.5
+    },
+    "cc2_fx_margin": {
+      "min": -14.22,
+      "max": 32.03
+    },
+    "cc2_total_cost_pct": {
+      "min": -10.47,
+      "max": 34.0
+    },
+    "inter_lcu_bank_fx": {
+      "min": 0.6875999999999999,
+      "max": 26390.0
+    }
+  },
+  "transparent_counts": {
+    "yes": 29520,
+    "no": 22
+  },
+  "channels": {
+    "Internet-only": 18207,
+    "Counter-only": 10300,
+    "Mixed": 696,
+    "Other/unknown": 339
+  },
+  "missing_pickup": {
+    "method": 0,
+    "location": 14339,
+    "cash_without_location": 6584
+  },
+  "cc1_rate": {
+    "eligible": 29519,
+    "over_002pp": 142,
+    "over_1pp": 28
+  },
+  "cc1_components_over_005pp": 4,
+  "cc1_costs": {
+    "negative": 126,
+    "zero": 292,
+    "above100": 1
+  },
+  "cc2_rate": {
+    "eligible": 28976,
+    "over_002pp": 1,
+    "over_1pp": 0
+  },
+  "cc2_components_over_005pp": 2,
+  "cc2_costs": {
+    "negative": 191,
+    "zero": 310,
+    "above100": 0
+  },
+  "extreme_nepal": [
+    {
+      "id": "928234770",
+      "period": "2023_2Q",
+      "source_code": "USA",
+      "source_name": "United States",
+      "source_region": "..",
+      "source_income": "High income",
+      "source_lending": "..",
+      "source_g8g20": "G8/G20",
+      "destination_code": "NPL",
+      "destination_name": "Nepal",
+      "destination_region": "South Asia",
+      "destination_income": "Lower middle income",
+      "destination_lending": "IDA",
+      "destination_g8g20": "..",
+      "firm": "Western Union",
+      "firm_type": "Money Transfer Operator",
+      "payment_instrument": "Cash",
+      "access_point": "Agent",
+      "speed_actual": "Less than one hour",
+      "cc1_lcu_amount": 200.0,
+      "cc1_denomination_amount": 200.0,
+      "cc1_lcu_code": "USD",
+      "cc1_lcu_fee": 193.22,
+      "cc1_lcu_fx_rate": 126.3109,
+      "cc1_fx_margin": 3.72,
+      "cc1_total_cost_pct": 100.33,
+      "cc2_lcu_amount": 500.0,
+      "cc2_denomination_amount": 500.0,
+      "cc2_lcu_code": "USD",
+      "cc2_lcu_fee": 8.0,
+      "cc2_lcu_fx_rate": 126.3109,
+      "cc2_fx_margin": 3.72,
+      "cc2_total_cost_pct": 5.32,
+      "inter_lcu_bank_fx": 131.185,
+      "transparent": "yes",
+      "standard_note": null,
+      "note2": null,
+      "receiving_network_coverage": "High",
+      "pickup_location": null,
+      "pickup_method": "Cash",
+      "date": "2023-05-11 00:00:00",
+      "corridor": "USANPL",
+      "period_start": "2023-04-01 00:00:00",
+      "corridor_label": "United States to Nepal"
+    }
+  ],
+  "nepal_sensitivity": {
+    "published": [
+      {
+        "observations": 31,
+        "median_total_cost": 4.23
+      }
+    ],
+    "without_extreme_sensitivity_only": [
+      {
+        "observations": 30,
+        "median_total_cost": 4.125
+      }
+    ]
+  },
+  "nepal_current_pricing_cautions": [],
+  "period_counts": {
+    "2016_2Q": 484,
+    "2016_3Q": 478,
+    "2016_4Q": 474,
+    "2017_1Q": 496,
+    "2017_2Q": 513,
+    "2017_3Q": 521,
+    "2017_4Q": 527,
+    "2018_1Q": 539,
+    "2018_2Q": 584,
+    "2018_3Q": 636,
+    "2018_4Q": 696,
+    "2019_1Q": 695,
+    "2019_2Q": 718,
+    "2019_3Q": 726,
+    "2019_4Q": 721,
+    "2020_1Q": 704,
+    "2020_2Q": 657,
+    "2020_3Q": 642,
+    "2020_4Q": 642,
+    "2021_1Q": 620,
+    "2021_2Q": 808,
+    "2021_3Q": 919,
+    "2021_4Q": 954,
+    "2022_1Q": 1022,
+    "2022_2Q": 1043,
+    "2022_3Q": 995,
+    "2022_4Q": 1114,
+    "2023_1Q": 1112,
+    "2023_2Q": 1105,
+    "2023_3Q": 1117,
+    "2023_4Q": 1112,
+    "2024_1Q": 1113,
+    "2024_2Q": 1094,
+    "2024_3Q": 985,
+    "2024_4Q": 983,
+    "2025_1Q": 983,
+    "2025_3Q": 1010
+  },
+  "country_period_grid": {
+    "possible": 1554,
+    "observed": 1554
+  },
+  "latest": {
+    "rows": 1010,
+    "countries": 42,
+    "dates": [
+      "2025-07-22 00:00:00",
+      "2025-09-10 00:00:00"
+    ]
+  },
+  "related_professor_examples": {
+    "latest_rate_one_rows": 301,
+    "latest_negative_margin_rows": 42,
+    "latest_negative_total_rows": 14,
+    "mixed_rate_one_corridors": 24,
+    "nigeria_rate_one_share_by_period": {
+      "2016_2Q": 0.5714285714285714,
+      "2016_3Q": 0.0,
+      "2016_4Q": 0.0,
+      "2017_1Q": 0.0,
+      "2017_2Q": 0.0,
+      "2017_3Q": 0.125,
+      "2017_4Q": 0.0,
+      "2018_1Q": 0.1111111111111111,
+      "2018_2Q": 0.07142857142857142,
+      "2018_3Q": 0.14285714285714285,
+      "2018_4Q": 0.058823529411764705,
+      "2019_1Q": 0.058823529411764705,
+      "2019_2Q": 0.0,
+      "2019_3Q": 0.0,
+      "2019_4Q": 0.0,
+      "2020_1Q": 0.0,
+      "2020_2Q": 0.0,
+      "2020_3Q": 0.0,
+      "2020_4Q": 0.0,
+      "2021_1Q": 1.0,
+      "2021_2Q": 1.0,
+      "2021_3Q": 1.0,
+      "2021_4Q": 1.0,
+      "2022_1Q": 1.0,
+      "2022_2Q": 1.0,
+      "2022_3Q": 1.0,
+      "2022_4Q": 1.0,
+      "2023_1Q": 1.0,
+      "2023_2Q": 1.0,
+      "2023_3Q": 1.0,
+      "2023_4Q": 1.0,
+      "2024_1Q": 0.75,
+      "2024_2Q": 0.0,
+      "2024_3Q": 0.0,
+      "2024_4Q": 0.0,
+      "2025_1Q": 0.0,
+      "2025_3Q": 0.0
+    },
+    "ethiopia_benchmark_2024Q2": 57.4313,
+    "ethiopia_benchmark_2024Q3": 109.0843,
+    "caution": "Rate=1 pattern is a diagnostic, not independent verification of payout currency or source quoting units."
+  },
+  "join_cardinality": {
+    "provider_rows": 29542,
+    "input_rows": 29542,
+    "provider_ids": 29542,
+    "corridor_rows": 42,
+    "unique_corridors": 42,
+    "period_rows": 1554,
+    "expected_period_groups": 1554,
+    "channel_total": 29542,
+    "corridor_total": 29542,
+    "period_total": 29542,
+    "non_score_frames_unchanged_with_evidence": true,
+    "duplicate_evidence_key_rejected": "Duplicate destination_code: ['AFG', 'AFG']"
+  },
+  "boundary_examples": {
+    "0": [],
+    "1": [
+      {
+        "destination_code": "CUB",
+        "destination_name": "Cuba",
+        "period": "2017_1Q",
+        "count": 1,
+        "total": 1
+      },
+      {
+        "destination_code": "CUB",
+        "destination_name": "Cuba",
+        "period": "2017_2Q",
+        "count": 1,
+        "total": 1
+      },
+      {
+        "destination_code": "CUB",
+        "destination_name": "Cuba",
+        "period": "2017_3Q",
+        "count": 1,
+        "total": 1
+      },
+      {
+        "destination_code": "CUB",
+        "destination_name": "Cuba",
+        "period": "2021_1Q",
+        "count": 1,
+        "total": 3
+      }
+    ],
+    "5": [
+      {
+        "destination_code": "AFG",
+        "destination_name": "Afghanistan",
+        "period": "2018_2Q",
+        "count": 5,
+        "total": 5
+      },
+      {
+        "destination_code": "ARM",
+        "destination_name": "Armenia",
+        "period": "2018_2Q",
+        "count": 5,
+        "total": 5
+      },
+      {
+        "destination_code": "CUB",
+        "destination_name": "Cuba",
+        "period": "2018_2Q",
+        "count": 5,
+        "total": 5
+      },
+      {
+        "destination_code": "CUB",
+        "destination_name": "Cuba",
+        "period": "2018_3Q",
+        "count": 5,
+        "total": 5
+      }
+    ],
+    "6": [
+      {
+        "destination_code": "AFG",
+        "destination_name": "Afghanistan",
+        "period": "2021_2Q",
+        "count": 6,
+        "total": 6
+      },
+      {
+        "destination_code": "AFG",
+        "destination_name": "Afghanistan",
+        "period": "2021_3Q",
+        "count": 6,
+        "total": 6
+      },
+      {
+        "destination_code": "AFG",
+        "destination_name": "Afghanistan",
+        "period": "2024_3Q",
+        "count": 6,
+        "total": 6
+      },
+      {
+        "destination_code": "AFG",
+        "destination_name": "Afghanistan",
+        "period": "2024_4Q",
+        "count": 6,
+        "total": 6
+      }
+    ]
+  }
+}

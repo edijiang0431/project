@@ -1,0 +1,32 @@
+{
+  "filename": "remitright_briefing_20261202_194929_9ab8436f2b8b.html",
+  "sha256": "1671e2529e11c37514d63c1cb26616ef21099230654e211be5df6fecdefed6ce",
+  "bytes": 116155,
+  "saved_rows": 31,
+  "search_view_rows": 1,
+  "target": {
+    "source_code": "USA",
+    "destination_code": "NPL",
+    "sending_country": "United States",
+    "receiving_country": "Nepal",
+    "service_id": "928234770",
+    "provider": "Western Union",
+    "reporting_period": "2023_2Q",
+    "collection_date": "2023-05-11",
+    "access_point": "Agent",
+    "channel_category": "Counter-only",
+    "Recipient payout method": "Cash",
+    "transparent": "yes",
+    "transfer_amount_usd": "200",
+    "transfer_fee": "193.22",
+    "fee_currency": "USD",
+    "exchange_rate_margin": "3.7200000000000002",
+    "total_cost_pct": "100.33",
+    "transfer_fee_usd": "193.22",
+    "fx_margin_usd": "7.4400000000000004",
+    "component_total_usd": "200.66",
+    "published_total_usd": "200.66",
+    "component_minus_published_usd": "0",
+    "breakdown_status": "Available"
+  }
+}

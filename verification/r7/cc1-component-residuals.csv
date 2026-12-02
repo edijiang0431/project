@@ -1,0 +1,5 @@
+id,destination_name,period,firm,cc1_lcu_amount,cc1_lcu_fee,cc1_fx_margin,cc1_total_cost_pct,component_cost_pct
+1220163480,Dominican Republic,2016_4Q,MoneyGram,200.0,5.0,2.82,7.82,5.32
+1220174030,El Salvador,2017_4Q,Western Union,200.0,10.0,0.0,5.5,5.0
+1220194555,Ghana,2019_4Q,MoneyGram,200.0,1.99,6.42,8.92,7.415
+1220194556,Ghana,2019_4Q,MoneyGram,200.0,0.0,6.42,7.42,6.42
