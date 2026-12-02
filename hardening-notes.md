@@ -844,3 +844,98 @@ Additional replacement wording queued for the deferred documentation task:
 - verification/r6/README.md:55–57: “Elena tests call the script's main function through its real bundled-file reader and unchanged fingerprint guard. The numerical/profile/sensitivity oracles remain unchanged; the R10 refresh caught the original M20–M23 faults and every restored copy passed. The standalone prepared-data command also passed from a fresh tracked-source ZIP without Git metadata.”
 
 Final pre-commit check: a second origin fetch still showed HEAD/origin0/0 at aa6daec. Reviewed the staged script/test changes and notes; scoped `git diff --cached --check` passed. Confirmed no diff in app source/data, validation Markdown/PDF, Elena case Markdown/PDF, or existing verification/r6 files. Only the four requested script/test/evidence-note files are included.
+
+## R9 verification follow-up — actual CSV files and accessible cell precision (2026-12-01)
+
+### State and scope
+
+Read AGENTS.md and the latest hardening notes, including completed R10 commit07cf549. Initial origin fetch/status/history showed integration/module13-team clean at07cf549d11a7203f24c6bea2015a7302f1a37460, HEAD/origin0/0. Preserved the R10 loader, tests and evidence. Installed Streamlit is1.66.1. Ran the real local app from this checkout at http://127.0.0.1:8501; used a separate, explicitly synthetic formatting probe on port8502 under task work/r9_format_probe.py. No app/test/dependency/data/report/PDF/screenshot file was changed. This task appends evidence/options only; it does not silently select a different table component or alter calculation inputs.
+
+### Limitation1 — CSV timeout: resolved as a verification/tool limitation, not a reproduced app defect
+
+**Exact control/workflow:** fresh session → automatic Mexico /2025 Q3 /USD200 /Cost & disclosure results → Provider evidence tab → the main provider table's own toolbar **Download as CSV**. This is a Streamlit per-table CSV control, distinct from Create/Download HTML briefing and from the technical-values expander's table. Scroll until the complete target table/toolbar is positioned, click inside the table to reveal its hover toolbar, then click the visible download-arrow icon. Wait for the current view's Showing count to settle before activating. In the verified unfiltered view, client-side Recipient payout method ascending sorting was active. For the filtered check, used a fresh session, entered MoneyGram2025 Q3 and confirmed Showing3 of46 before revealing/clicking that table's CSV control.
+
+Browser waitForEvent('download') did not report completion even after a real file was saved; one bounded5000ms event wait still returned late at the tool level. Initial offscreen/opacity-zero semantic targeting also produced a table-header/cell interaction instead of establishing a successful download. Changed **verification**, not functioning app code: grounded the target in a fresh screenshot, revealed the toolbar, used its visible icon, and inspected the actual local `Downloads/*export*.csv` files. Did not infer an app failure from missing events. A clean-session filtered download succeeded; not every earlier activation yielded a separately observed file, so no claim is made about the reason for those individual attempts. In particular, native save-picker availability, download-permission state or collision handling was not established. The read-only page-evaluation helper's undefined API result is not treated as proof of browser-native API availability.
+
+**Actual downloaded files** (native UTC-style filenames preserved; task date is December1 locally):
+
+| Browser file in C:/Users/nr_pr/Downloads | Bytes / records | SHA-256 | Confirmed contents |
+|---|---|---|---|
+| 2026-12-02T04-54_export.csv | 7,293 /46 | 1a2ce79492188ff77e736221a0d501841e6dcdfa0ea42bf76025d5eebdbe45ff | Full provider view: Mexico,2025 Q3, executed USD200 basket; all46 saved IDs,18 expected columns;368 exact numeric float round trips |
+| 2026-12-02T05-04_export.csv | 850 /3 | ccfac59110a91b1104581706ae44cab24384dd53d2288596ca534f6ad87d28b4 | MoneyGram2025 Q3 view: IDs1212255417,1212255489,1212255632; all18 columns and24 numeric float round trips match the same saved USD200 analysis |
+| 2026-12-02T05-01_export.csv | 208 /5 synthetic rows | 857410e9061784d80f07324f42d104ee0937da47670307bbbdcbe5fb7f0b799f | Isolated formatting probe, not real quote evidence; Unicode, raw decimals, numeric sort, missing cells and tiny negative preserved |
+
+Inspected existing files and decoded bytes with strict utf-8-sig, then csv.DictReader. All three contain UTF-8 BOM efbbbf. Compared the downloaded provider files by Service ID with the **last/main** provider display frame from a fresh AppTest's actually saved default analysis; the earlier matching frame in the page is a29-row channel drill-down and is not the full provider export. Headers/order, all strings and every numeric value match; used exact float equality after parsing each numerical CSV string. Actual check output:
+
+```text
+2026-12-02T04-54_export.csv PASS 46 rows 368 exact numeric comparisons
+First IDs: ['1212256111', '1212255188', '1212255189']; payout order nondecreasing: True
+2026-12-02T05-04_export.csv PASS 3 rows 24 exact numeric comparisons
+First IDs: ['1212255417', '1212255489', '1212255632']
+UTF8/sorting/missing/tiny negative probe PASS; BOM efbbbf; all original numeric strings preserved.
+```
+
+The18 provider headers are Service ID; Provider; Receiving country; Survey quarter; Quote collection date; Service channel; Recipient payout method; Total cost (%); Exchange-rate disclosure; Transfer fee (stated currency); Fee currency; Exchange-rate margin (%); Transfer fee (USD); Exchange-rate margin (USD); Fee plus exchange-rate margin (USD); Published total cost (USD); Components minus published total (USD); Dollar breakdown availability. Full-view payout counts are31Cash,14Bank account,1Own/partner Bank account. Walmart2World service1212256148 has Cash payout, total cost-2.44%, exchange-rate margin-2.44%, transfer fee USD0, and margin/component/published totals USD-4.88, all matching the saved USD200 results. The CSV has country/quarter fields but **no explicit basket column**; the basket was confirmed from executed settings and exact equality of all basket-dependent costs with the saved USD200 analysis. Do not describe the CSV itself as carrying an explicit transfer-amount field.
+
+**View/export distinction confirmed:** native per-table CSV contains the current provider search/filter view (46 unfiltered versus3 MoneyGram rows) and its current grid order. It is not the complete saved briefing. Native recipient-payout ascending order appears in the46-row file; in the probe, numeric ordering correctly puts2 before10 while preserving the original values. The separate HTML briefing uses the complete saved analysis and ignores view-only search/sort; existing complete-export tests below passed. This clarifies what “complete exports retain all matching rows” means; it does not extend export cautions.
+
+The real provider data in these files are ASCII text, so strict UTF-8 decoding alone would not prove non-ASCII preservation. Downloaded the separate probe through the **same real Streamlit table toolbar**: `México – เงินสด` survived exactly, as did original cost4.484999999999999 and USD1.1799999999999997. The Missing row has three empty numeric CSV cells, not zeroes; the small negative remains-0.0004. File row order is Small negative,Missing,México – เงินสด,Two,Ten after numeric fee sorting. This is synthetic framework/export evidence, never a new case result.
+
+For convenient local review, made byte-identical copies of the two real downloaded files under task outputs/r9-provider-evidence-MEX-2025-Q3-USD200.csv and outputs/r9-provider-evidence-MEX-2025-Q3-USD200-MoneyGram.csv, checking byte equality. They are local deliverables, not committed data or regenerated exports. One scratch inspection initially selected the29-row channel table, then an index dropped the Service ID column and raised KeyError during comparison; corrected the inspection to the actual main46-row table and drop=False, preserving the comparisons. Neither was an app failure or a changed test oracle.
+
+**Classification:** reproduced app download defect: **no**. Verification/tool limitation: **yes**, event reporting/control targeting did not establish completion. Framework save implementation: inspected, but no broken save branch was proven. Status: **resolved for the tested real files/workflows**. Final-live download behavior still needs checking on the eventual deployment/browser; no app code fix was warranted.
+
+### Limitation2 — real accessible-cell defect, attributable to the installed grid renderer; solution tradeoff remains open
+
+**Reproduction on actual app tables:**
+
+- Fresh Mexico,2025 Q3,USD200,Cost & disclosure → Corridor comparison. Visible median4.485 and score0.20973198; accessibility tree reports4.484999999999999 and0.20973198022378342. Read-only DOM inspection found the actual nodes `<td role="gridcell" ... id="glide-cell-1-0">4.484999999999999</td>` and analogous score cell. There is no overriding aria-label. These are **accessible cell contents**, not only hidden Arrow/component metadata. This establishes a user-facing accessibility defect; no screen-reader audio test was performed.
+- Changed basket toUSD500, then Update analysis → Survey quarters → usable-cost coverage. Visible coverage97.826%; accessible cell97.82608695652173 (45/46quotes). Reproduced on a second actual result table, with readable labels/units intact.
+
+Inspected installed `.venv/Lib/site-packages/streamlit/static/static/js/DataFrame.PZArLJF-.js`: numeric renderer uses `getAccessibilityString:e=>e.data?.toString()??''`, while drawing uses displayData. The accessible fallback table therefore receives the underlying numeric value instead of its display text. The [upstream numeric renderer](https://github.com/glideapps/glide-data-grid/blob/main/packages/core/src/cells/number-cell.tsx) likewise uses raw data for accessibility and displayData for painting. This source evidence explains the observed local behavior; it is not a claim all versions are unfixable.
+
+**Supported presentation alternatives actually checked, in an isolated probe using production dashboard_display.display_table:** fixture values include4.484999999999999, USD1.1799999999999997, count29542, missing numeric cells, -0.0004, and2 versus10. Synthetic Unicode provider text was used only in this probe.
+
+| Probe | Visible result | Accessible result | Behavior/tradeoff |
+|---|---|---|---|
+| Current production Styler |4.485;USD1.18;29,542;-0.0004 | Raw long decimals/29542; small negative remains-0.0004 | Native numeric sort/raw CSV preserved, but accessible rounding still fails |
+| Supported NumberColumn with %.3f/%.2f/%,d | Rounded values/grouped count | Same raw long decimal cells as Styler | Does not fix accessibility; naive fixed precision additionally displays-0.000/-0.00 for the small negative |
+| st.table with the same Styler |4.485;USD1.18;29,542;Unavailable;-0.0004 | Those same readable text values | Accessible values work, but this static component has no built-in numeric sorting/CSV toolbar; replacing the grid silently would change workflow |
+
+The probe exposed an additional boundary of prior R9 serialization-only assertions: numeric missing cells have display payload Unavailable, but the actual **interactive** grid paints None and exposes blank accessible cells; st.table paints/exposes Unavailable. No zeros were substituted. This observation is from the production formatter in the synthetic probe, not a fabricated claim that the default46 real-provider rows contain missing costs. Earlier notes claiming all frontend missing values visibly say Unavailable should be read with this qualification.
+
+Consulted official [NumberColumn formatting](https://docs.streamlit.io/develop/api-reference/data/st.column_config/st.column_config.numbercolumn), [dataframe behavior](https://docs.streamlit.io/develop/api-reference/data/st.dataframe), and [static table documentation](https://docs.streamlit.io/develop/api-reference/data/st.table). Supported numeric formatting overrides visible presentation, but the tested installed version does not expose a per-cell accessibility-string override. Current online docs may describe newer versions; the experiment and bundled renderer above establish the installed1.66.1 result.
+
+**Classification:** reproduced user-facing app accessibility defect: **yes**; verification-tool artifact: **no**, confirmed actual DOM gridcell text and a second table. Framework limitation: **supported by local source and an actual NumberColumn experiment**. Status: **open, with demonstrated alternatives**, not declared unfixable. No supported in-place formatting-only fix preserving all required behavior was found in this installed version. Did not stringify numerical grid columns (would compromise native numeric sorting/raw CSV), round calculation inputs, monkeypatch third-party minified JS, upgrade dependencies without validation, or silently replace components.
+
+**Product/implementation options requiring a team choice, none selected:**
+
+1. Add a clearly labeled readable semantic-table view alongside the numeric grid. Keep full precision in the saved result and separate machine-readable downloads. To give assistive users sorting, add explicit controls that sort raw numeric data before formatting; handle pagination for large provider views. Adds a second interaction/view mode; native grid-only client sorts must not be misrepresented as also applied to the readable table.
+2. Replace the shared table rendering with an accessible component or semantic-table implementation with numeric sorting, readable missing values, technical IDs, pagination and separate full-precision download/copy handling. Broader UI/test change; verify actual AX/DOM and files before accepting it.
+3. Investigate an upstream renderer correction or a version that demonstrably uses formatted accessibility strings while retaining raw numeric values for sorting/copy/CSV. A patch at the renderer can conceptually preserve the data model, but Streamlit's supported Python formatting API does not provide that hook here; no suitable released fix was established or installed in this task.
+
+Readable copy behavior and precise-download labeling must be explicitly tested for whichever alternative is selected. A static companion is demonstrably possible; that is why this record does not say accessible numbers are impossible. Under the user's instruction to document material component/workflow tradeoffs, no alternative was silently implemented. R9's visible rounding remains verified, while accessible rounding/missing-value labels are **not complete**.
+
+### Current checks, commands and preserved R6/R10 evidence
+
+Started the actual checkout with `.venv/Scripts/python.exe -B -m streamlit run streamlit_app.py --server.address 127.0.0.1 --server.port 8501 --server.headless true --browser.gatherUsageStats false`. The separate scratch probe used the same interpreter and flags on port8502. Screenshots were inspected in memory, not saved over historical evidence. Read-only source/DOM checks plus direct local filesystem reads established actual CSV files; did not generate a substitute CSV and call it downloaded.
+
+From prof-build-M2 in the documented uv/.venv environment, with PYTHONUTF8=1, PYTHONDONTWRITEBYTECODE=1, task work UV_CACHE_DIR and TEMP/TMP:
+
+```text
+uv run pytest -q -p no:cacheprovider tests/test_r9_display.py tests/test_dashboard.py::test_ui_initial_results_and_blocks_stale_export --basetemp ../../pytest-r9-limitations-check
+................                                                         [100%]
+16 passed in 8.70s
+
+uv run pytest -q -p no:cacheprovider tests/test_recipient_payout.py::test_complete_briefing_keeps_all_payouts_after_view_only_search tests/test_recipient_payout.py::test_briefing_escapes_payout_text_and_preserves_missing tests/test_part4_provider_search_sort.py --basetemp ../../pytest-r9-limitations-exports
+.....                                                                    [100%]
+5 passed in 1.91s
+```
+
+Both exited0. Reviewed existing coverage: saved-state startup/call count, stale controls, failed/successful updates, download availability and complete HTML content are automated; numeric sort/missing-last and multi-field search have existing tests; serialized visible strings/raw numerical parity have R9 tests. Those tests do **not** automate a real browser-native CSV save or screen-reader announcements; the actual downloaded files and real AX/DOM observations above supply separate evidence. Passing serialization tests did not invalidate the reproduced frontend accessibility defect.
+
+Interactive startup/guards also reconfirmed: fresh sessions show USD200 results without Update; changing toUSD500 retains saved USD200 values, displays the stale warning and reports Create HTML briefing enabled=false. Update applies USD500 (45eligible/46matching; median3.040 in findings), removes stale state and reports export enabled=true. Provider payout and negative-cost warnings remain visible. Test fixtures and app source were not changed. Consequently no full suite or R6 mutation was repeated without an affected-code reason; the latest full correct-code result remains **177passed in53.76s at07cf549**, not a newly claimed run. The R6 calculation evidence and R10 no-Git/archive checks remain unchanged and applicable to unchanged code/data.
+
+Only hardening-notes.md is to be committed for this investigation. CSV download verification is locally closed; accessible precision requires the explicit implementation choice above. Final-live checks remain pending after authorized deployment. No other feedback/export-caution work, final-report/PDF edit, shared-branch update or deployment occurred.
+
+Final remote preservation check: integration HEAD/origin remained0/0 at07cf549. The final fetch did discover that origin/feature/mvp-change-requests advanced independently from1bb8577 to3445596; this task did not inspect/integrate those out-of-scope commits, merge either branch or push to that shared branch. Preserve/review that new shared work in a separately scoped integration task. Final diff contains only this appended notes section; application/test/data/R6/R10 files match the completed R10 checkout. Stopped the two local test servers created for this investigation after finishing interactive checks.
