@@ -1261,3 +1261,137 @@ The failed prototype is investigation evidence,not a production test failure. No
 Team decisions needed: select performance method(s)/order and broad Update/export latency targets; select E1/E2/E3(or explicit reasoned combination),neutral wording/saved scope/multiple-record display; choose interim duplicate/residual disclosure and source-question ownership while retaining data,with separately authorized R5 review. All require method and reason before coding. Native transport/final-live checks,repairs and final-report inclusion remain pending; R7 is not closed.
 
 Final investigation check: second origin fetch still integration0/0 and R5shared tip3445596. New probes/JSON parse; complete candidate-flag CSV agrees with829/2,385broad counts; all saved-frame/row guards pass while prototype semantic failures remain explicitly false. Original notes remain an exact prefix; protected production/data/tests/cases/R6/R10/report diff empty and prepared SHA unchanged. git diff --check passed. Only new investigation artifacts and this append are staged; no production repair is authorized by this commit.
+
+
+## Publication context for Kanishk's R7 checks
+
+The following audit was performed on 86f1f43 and is now appended to the team branch after a27ab96. The existing teammate running-app checks, profiling, source investigations and unresolved repair options above are preserved byte for byte. Local AppTest timings below describe that measured environment and do not override other hardware/browser measurements. This publication supplies additional evidence; it does not mark R7 or the final report complete, integrate R5, authorize production repairs or deploy the app.
+
+## R7 remaining-check audit — Kanishk, reviewed snapshot 86f1f43
+
+### Scope, preserved evidence and remaining-gap inventory
+
+The user asked to take the remaining R7 checks and then asked what else remains. Their subsequent message was clarified as a teammate's report, not a claim these checks had been independently rerun here. Fetched the specific `fix/module13-export-reference` branch and verified HEAD `86f1f435687ae42b2e45f00a2a7805b7fddad43e`. Created isolated `audit/r7-remaining-checks` checkout at `~/dso576/project-r7`. Read AGENTS.md, the earlier R7 gap inventory, source overview Watch out for, current app, evidence loader and export notes. Existing history/notes above are preserved; no app, data, test, report, screenshot or hosting source file was edited by this audit. Only this notes file is changed.
+
+Earlier reported 189 full-suite passes remain teammate evidence. Fresh work targeted the missing repeated-use, real maximum selection/export, malformed evidence, data anomalies and downloaded-file consistency checks. It is neither a replacement 189-test run nor a claim of final-hosted verification. R5 lives separately on feature/mvp-change-requests at3445596; its exact-source workbook remains available locally. No branch integration or deployment was performed here.
+
+### R7.1(a) Heavy everyday use — fresh stateful run
+
+Ran an inline scratch AppTest driver, using the existing locked project environment, against the reviewed checkout. The 39 successful recorded actions covered fresh automatic defaults; Cuba Q3; Cuba all periods; Mexico500; Armenia200; Mexico200; every five provider ordering options in both directions; blank, literal `[` and nonexistent searches; contradictory numeric bounds and recovery; invalid weight-sum submission and recovery; community mode without relevance; ACS select/load/update; explicit empty-evidence load/update; return to cost mode; latest-four shortcut; both chart scales; the all-countries/all-periods/USD500 selection; complete export; and return to default Mexico.
+
+No app exception occurred. Invalid analytical weights produced the explicit sum-to-one error and blocked export. Contradictory provider bounds produced `Provider minimum cannot exceed maximum`; clearing them restored rows. Provider-only changes kept the exact saved-result object, so they did not silently recalculate scores. The fresh default loaded without Update and was46matching/46eligible at4.485%. The maximum selection contained29,542matching records; its update took9.795s in this AppTest process. The complete HTML export took13.965s and contained18,440,719bytes,29,542provider rows and29,542unique IDs in the saved result's exact order. All six saved result frames remained identical after export. Return to defaults succeeded in0.595s and recovered46rows/4.485%.
+
+These are local AppTest wall times, not live response times, concurrent-user capacity or a long-duration soak. Normal API/state interactions and large export were checked; no broad performance guarantee is implied. Two scratch setup attempts are retained: the initial server start lacked socket permission and was retried with approved local-only binding; the first AppTest driver used a caller-relative file path under /private/tmp and failed before launching the app. Correcting the scratch path to the absolute checkout app path enabled the completed run. Neither was an application defect.
+
+### R7.1(b) Unusual selections and malformed evidence — fresh checks
+
+- Empty destination/period lists correctly meant all available records; all42countries/all37periods/USD500 completed. Latest-four resolved2024Q4/2025Q1/2025Q3 while retaining the absent2025Q2 in the four-quarter calendar window.
+- Literal special-character/no-match/blank searches caused no app exception. Saved results were retained during view-only changes. The current no-match message was observed and preserved in the scratch output; it did not substitute a zero analytical median.
+- Invalid analytical weight sum blocked export and produced a corrective message. Fixing the weights and explicitly updating recovered. ACS remained pending before loading and before Update. Community mode with empty evidence preserved unavailable scores; cost mode recovered without inventing community ratings.
+- Created six clearly synthetic CSVs under /private/tmp, outside the repo. Directly ran the same pandas CSV reader and `validate_relevance` used by the UI: rating99 rejected with `row 2 relevance_rating: expected finite 0–5, got '99'`; bad date `12/01/2026` rejected with the YYYY-MM-DD instruction; repeated MEX rows rejected with the duplicate-code message; invalid UTF-8 rejected with a decoding error; an unterminated quoted field rejected with ParserError. A correct header-only CSV was accepted with0rows, not fabricated scores. These five rejections plus one empty acceptance are parser/validator checks, not six browser-upload claims.
+- Actual browser, local port8504: selected Upload CSV, uploaded `invalid-rating.csv`, saw its one-row preview marked not applied, then clicked Load community evidence. The app displayed the rating99 validation error and kept Update/export disabled; existing Mexico results remained labelled with their original saved settings. Changed to No community evidence and loaded the explicit empty source; the error cleared,0rows loaded, default46-row saved result remained and export became usable. The browser's `setChecked` helper did not toggle one radio; inspecting unchanged state and using a native click recovered. This was an automation action issue, not evidence of app-state failure.
+- The upload transport/tool call was delayed. Its duration is not reported as application processing time. The eventual upload, validation rejection and recovery were actually observed. Out-of-range typed numeric frontend behavior, every malformed-file variant in the browser, and assistive-technology behavior are not all certified by this one browser upload.
+
+### R7.1(c) Tiny groups — current evidence checked
+
+Fresh targeted command, from prof-build-M2:
+
+```text
+env PYTHONDONTWRITEBYTECODE=1 MPLCONFIGDIR=/private/tmp/r5-matplotlib /Users/balamahalingam/dso576/project-dashboard/prof-build-M2/.venv/bin/python -m pytest -q -p no:cacheprovider tests/test_small_sample_cautions.py tests/test_export_consistency.py
+..............                                                           [100%]
+14 passed in 3.40s
+```
+
+These are14regression cases, distinct from39AppTest actions and the189-test historical full-suite report. The small-group tests cover0/1/5/6eligible quotes, pooled versus quarterly grouping, complete lists, zero-count explanations and readable warning placement. The export tests additionally protect caution propagation/summary precision, complete actual provider rows and published-value preservation. No existing assertions were edited.
+
+Fresh data counts:1,554USD200corridor-quarter groups,108with1–5eligible quotes and39with1–3. The repeated-use run exercised real CubaQ3 with4matching/eligible quotes and all-quarter Cuba with149matching quotes (the earlier147figure is eligible costs, not total quotes). A quote-count threshold is a caution convention, not a statistical-reliability guarantee or company/customer count. Prior R2 logic/evidence supplies the user's chosen1–5threshold; it was not redesigned here.
+
+### R7.1(d) Data problems — independently reproduced, no silent corrections
+
+Prepared SHA-256 remains `fe8d6f2921450494ca27ff9503e50e1d24f53934af1bc4bddb02566bac205910`. Direct standard-library CSV audit found29,542rows/29,542IDs,37periods,42destinations, no blank destination codes and no conflicting destination names per code. There are29,520yes and22no disclosure flags. No2025Q2survey is present. The USD500 basket has544transparent missing costs; these must remain excluded from cost medians rather than filled with zero.
+
+Ignoring ID (including all other prepared columns) found18duplicate-looking groups containing36records:18excess rows if one arbitrarily retained one per group. A **diagnostic only** deletion changes11historical USD200quarter medians:
+
+| Corridor/quarter | Original eligible count | Diagnostic count | Original median (%) | Diagnostic median (%) |
+|---|---:|---:|---:|---:|
+| IND2016Q3 |20|19|3.15|3.06|
+| JOR2016Q4 |7|6|8.81|8.86|
+| PHL2016Q4 |39|38|4.80|4.49|
+| LBN2018Q4 |15|14|7.50|7.785|
+| LBN2019Q1 |13|12|8.26|8.755|
+| LBN2019Q3 |15|14|9.25|8.265|
+| LBN2019Q4 |15|14|9.25|8.265|
+| LBN2020Q1 |15|14|8.35|7.815|
+| LBN2020Q2 |12|11|8.64|7.28|
+| ECU2020Q4 |21|20|4.00|3.75|
+| MEX2021Q1 |26|25|3.905|3.95|
+
+These are sensitivity calculations, not an authorized deduplication or proof the IDs are duplicate real-world services. None of these quarters is the default2025Q3 or Elena's selected2024Q4/2025Q1/2025Q3. This observation does not settle how all historical users should interpret the affected selections. Team disposition remains needed; do not call a fixable presentation issue an inherent limit without justification.
+
+Diagnostic rate formula `100*(1-provider_rate/reference_rate)`, restricted to disclosed quotes with positive, known rates and a known published margin, differs by more than1percentage point in28USD200rows and0USD500rows. Smaller residuals are not counted by that criterion. The absolute difference between published total and (fee/recorded-basket*100 + published margin) exceeds0.05point in4USD200rows and2USD500rows. Negative published totals remain126/USD200 and191/USD500. The checks assume compatible units/quoting direction; an arithmetic residual alone does not establish which source field is wrong or justify replacing a published margin.
+
+Original-source provenance gap narrowed: independently opened the **exact** untouched workbook with SHA-256 `f1d7265b1856d61812c158d3d03fae686dbff58735deabe016a6bfe23482d2a8`, matching app preparation metadata and R5. Spot-read seven original records:620163864,920163598,920163603,1220174030,928234770,1212255632,1212256148. Eritrea620163864 has published reference1/provider16.1/margin1%/total6%; Nepal928234770 has feeUSD193.22,total100.33%; ElSalvador1220174030 has feeUSD10 on200, margin0,total5.5%. They are present in the exact original source, not invented during cleaning. India920163598/920163603 are identical on the published fields exceptID in that source. Mexico's two checked rate/margin examples also match that exact source. This resolves the *file identity/spot-provenance* limitation of the teammate's different-checksum workbook comparison; it does not establish why the publisher rates/components disagree.
+
+The overview's list-valued access categories, currency units, quote-versus-transaction weights, negative/zero costs, two baskets, missing quarter, source sampling/composition and modern-versus-legacy separation were reviewed.301/1,010latest-quarter rows have provider rate1; this is a diagnostic fact, not by itself an independently verified payout-currency label. Old/legacy rows were not stacked into this app. No publisher value, ID or source row was removed or repaired during this audit.
+
+### R7.1(e) Consistency and actual downloaded HTML — fresh verification
+
+In the actual browser created `remitright_briefing_20261202_221132_4e1835f4b41a.html` from the restored Mexico/Q3/200/Cost&disclosure session, clicked Download HTML briefing, and received the real saved file at the user's Downloads path. Read that file from disk and compared it byte for byte with the app-created file: identical,127,426bytes, SHA-256 `5a92f748a02f40d6ad28c5dbca6ad28f17f7524645ba3d8710f55fdd6baff7c7`.
+
+Parsed the downloaded provider table:46body rows,46distinct service IDs, complete ID set equal to the raw prepared Mexico/Q3selection, Recipient payout method present, and the2-of46negative-cost warning included. This is an actual current-commit browser HTML save plus file-content comparison, not a generated file misrepresented as a download. It closes the local HTML-download gap left in the teammate export notes. It does **not** claim a fresh native-grid CSV save or a final-hosted download. The separate max-selection AppTest verified29,542rows in saved order and all six saved frames unchanged.
+
+Fresh local state tests agreed with the known default46/46/0and4.485% baseline and recovered that state after the large selection. Existing report/README/video do not yet describe one finalized combined release. Current validation source still says127passing tests/old prepared-only verification and describes Elena's old git-show check, despite newer code; those document-versus-code mismatches require the final report update. R5 remains on another branch, so the final merged snapshot must rerun its checker. Historical screenshots are not new evidence of this reviewed deployment.
+
+### R7 disposition and what remains
+
+- **Checked locally:** all five R7 categories now have fresh evidence, in addition to earlier records. No new app exception or arithmetic regression was reproduced in these covered workflows. Invalid inputs were rejected with recovery. Do not describe this as a complete final-release certification.
+- **Team decision needed:** how to retain/explain/flag duplicate-looking historical records and unresolved publisher-rate/component anomalies. Two methods remain available: retain published IDs/values with a nearby scope/sensitivity explanation, or investigate source identities/units and apply only supported documented corrections with regression checks. No method or team reason was invented here. Historical price sampling, unknown transaction/customer weights and inability to infer true undisclosed prices remain data limits; the correct treatment of a specific duplicate/rate residual is not proven solely by those limits.
+- **Reporting:** transfer the accurate five-kind findings and fixes/limits into validation Part4; include current suite and existing R6 mutation evidence, fixed-bug links and removed-test inventory. This audit changes only notes, as AGENTS.md requires of checks. It does not silently mark R7.1 fully handed-in.
+- **Release:** integrate86f1f43 and R5 into one final branch; then verify the hosted commit/code/data, replay key public workflows/downloads and refresh final-live screenshots. Actual screen-reader certification, a long-duration/concurrency soak and every browser/file/locale combination remain untested and are not claimed necessary completed deliverables.
+- **Other required work confirmed by source inspection:** R3 named same-decision tool comparison, switching judgement and user-specific reasons for omitted features; update R10 case wording to match the implemented portable command; finish the response letter for R1–R10/O1–O9; new final-live decision video and final README/ZIP checks. R6/R9/R10 implementation exists in the reviewed branch; do not redo them merely because the PDF is stale.
+
+### Fresh state-check output (actual per-action record)
+
+```jsonl
+{"check": "Fresh automatic defaults", "elapsed_seconds": 2.797, "matching": 46, "basket": 200, "export_disabled": false, "errors": []}
+{"check": "Repeated selection CUB/['2025_3Q']/200", "elapsed_seconds": 0.617, "matching": 4, "basket": 200, "export_disabled": false, "errors": []}
+{"check": "Repeated selection CUB/all periods/200", "elapsed_seconds": 0.634, "matching": 149, "basket": 200, "export_disabled": false, "errors": []}
+{"check": "Repeated selection MEX/['2025_3Q']/500", "elapsed_seconds": 0.634, "matching": 46, "basket": 500, "export_disabled": false, "errors": []}
+{"check": "Repeated selection ARM/['2025_3Q']/200", "elapsed_seconds": 0.844, "matching": 16, "basket": 200, "export_disabled": false, "errors": []}
+{"check": "Repeated selection MEX/['2025_3Q']/200", "elapsed_seconds": 0.625, "matching": 46, "basket": 200, "export_disabled": false, "errors": []}
+{"check": "Provider sort Most recent selected records/False", "elapsed_seconds": 0.414, "matching": 46, "basket": 200, "export_disabled": false, "errors": []}
+{"check": "Provider sort Most recent selected records/True", "elapsed_seconds": 0.5, "matching": 46, "basket": 200, "export_disabled": false, "errors": []}
+{"check": "Provider sort Total cost (%)/False", "elapsed_seconds": 1.078, "matching": 46, "basket": 200, "export_disabled": false, "errors": []}
+{"check": "Provider sort Total cost (%)/True", "elapsed_seconds": 0.467, "matching": 46, "basket": 200, "export_disabled": false, "errors": []}
+{"check": "Provider sort Transfer fee/False", "elapsed_seconds": 0.482, "matching": 46, "basket": 200, "export_disabled": false, "errors": []}
+{"check": "Provider sort Transfer fee/True", "elapsed_seconds": 0.413, "matching": 46, "basket": 200, "export_disabled": false, "errors": []}
+{"check": "Provider sort FX margin (%)/False", "elapsed_seconds": 0.399, "matching": 46, "basket": 200, "export_disabled": false, "errors": []}
+{"check": "Provider sort FX margin (%)/True", "elapsed_seconds": 0.396, "matching": 46, "basket": 200, "export_disabled": false, "errors": []}
+{"check": "Provider sort Provider/False", "elapsed_seconds": 0.399, "matching": 46, "basket": 200, "export_disabled": false, "errors": []}
+{"check": "Provider sort Provider/True", "elapsed_seconds": 1.064, "matching": 46, "basket": 200, "export_disabled": false, "errors": []}
+{"check": "View search 'MoneyGram 2025 Q3'", "elapsed_seconds": 2.096, "matching": 46, "basket": 200, "export_disabled": false, "errors": []}
+{"check": "View search '['", "elapsed_seconds": 0.489, "matching": 46, "basket": 200, "export_disabled": false, "errors": []}
+{"check": "View search 'r7-no-such-provider-2026'", "elapsed_seconds": 0.548, "matching": 46, "basket": 200, "export_disabled": false, "errors": []}
+{"check": "View search '  '", "elapsed_seconds": 0.417, "matching": 46, "basket": 200, "export_disabled": false, "errors": []}
+{"check": "Inverted provider bounds", "elapsed_seconds": 0.444, "matching": 46, "basket": 200, "export_disabled": false, "errors": ["Provider minimum cannot exceed maximum"]}
+{"check": "Recover provider bounds", "elapsed_seconds": 0.432, "matching": 46, "basket": 200, "export_disabled": false, "errors": []}
+{"check": "Invalid weight sum pending", "elapsed_seconds": 0.352, "matching": 46, "basket": 200, "export_disabled": true, "errors": []}
+{"check": "Invalid weight sum submitted", "elapsed_seconds": 0.045, "matching": 46, "basket": 200, "export_disabled": true, "errors": ["Analysis could not be updated: Weights must be finite, nonnegative and sum to 1 within 1e-9. Correct the settings and click Update analysis to retry. Export is blocked."]}
+{"check": "Recover weights", "elapsed_seconds": 0.683, "matching": 46, "basket": 200, "export_disabled": false, "errors": []}
+{"check": "Community mode without documented relevance", "elapsed_seconds": 1.11, "matching": 46, "basket": 200, "export_disabled": false, "errors": []}
+{"check": "ACS source pending load", "elapsed_seconds": 0.55, "matching": 46, "basket": 200, "export_disabled": true, "errors": []}
+{"check": "Load ACS evidence", "elapsed_seconds": 0.738, "matching": 46, "basket": 200, "export_disabled": true, "errors": []}
+{"check": "Apply ACS evidence", "elapsed_seconds": 0.663, "matching": 46, "basket": 200, "export_disabled": false, "errors": []}
+{"check": "Choose no community evidence", "elapsed_seconds": 0.364, "matching": 46, "basket": 200, "export_disabled": true, "errors": []}
+{"check": "Load explicit empty evidence", "elapsed_seconds": 0.494, "matching": 46, "basket": 200, "export_disabled": true, "errors": []}
+{"check": "Apply empty community evidence", "elapsed_seconds": 0.662, "matching": 46, "basket": 200, "export_disabled": false, "errors": []}
+{"check": "Restore cost mode", "elapsed_seconds": 1.026, "matching": 46, "basket": 200, "export_disabled": false, "errors": []}
+{"check": "Latest four calendar quarters shortcut", "elapsed_seconds": 0.622, "matching": 138, "basket": 200, "export_disabled": false, "errors": []}
+{"check": "Chart scale Focus on variation", "elapsed_seconds": 0.445, "matching": 138, "basket": 200, "export_disabled": false, "errors": []}
+{"check": "Chart scale Start at zero", "elapsed_seconds": 0.43, "matching": 138, "basket": 200, "export_disabled": false, "errors": []}
+{"check": "All destinations/all periods/USD500", "elapsed_seconds": 9.795, "matching": 29542, "basket": 500, "export_disabled": false, "errors": []}
+{"check": "Create largest HTML briefing", "elapsed_seconds": 13.965, "matching": 29542, "basket": 500, "export_disabled": false, "errors": []}
+{"check": "Return to defaults after largest export", "elapsed_seconds": 0.595, "matching": 46, "basket": 200, "export_disabled": false, "errors": []}
+```
+
+Scratch drivers/output and synthetic files are under /private/tmp/r7* and are not added to the team product. Generated app briefings are ignored runtime artifacts. Only hardening-notes.md is changed by this audit.
