@@ -1,0 +1,3 @@
+/validation.pdf binary
+/verification/r5-validation.pdf binary
+verification/r5-output/*.csv whitespace=cr-at-eol
