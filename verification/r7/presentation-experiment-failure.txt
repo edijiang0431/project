@@ -1,0 +1,12 @@
+      "candidate": "Unavailable"
+    }
+  ],
+  "synthetic_semantic_equal": false
+}
+  File "C:\Users\nr_pr\Documents\Codex\2026-12-01\integrate-our-five-teammates-module-13\work\project\verification\r7\experiment_presentation.py", line 126, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "C:\Users\nr_pr\Documents\Codex\2026-12-01\integrate-our-five-teammates-module-13\work\project\verification\r7\experiment_presentation.py", line 122, in main
+    assert a==b, 'Prototype failed semantic equivalence; see recorded actual_mismatches'
+           ^^^^
+AssertionError: Prototype failed semantic equivalence; see recorded actual_mismatches

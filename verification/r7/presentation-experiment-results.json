@@ -1,0 +1,130 @@
+{
+  "basket": 500,
+  "rows": 29542,
+  "columns": 18,
+  "grid": [
+    {
+      "mode": "styler",
+      "wall_seconds": 7.247458299971186,
+      "emit_seconds": 6.4022204000502825,
+      "raw_frame_exact_equal": true,
+      "rows": 29542,
+      "columns": 18
+    },
+    {
+      "mode": "number-columns",
+      "wall_seconds": 0.5201522000133991,
+      "emit_seconds": 0.2238865999970585,
+      "raw_frame_exact_equal": true,
+      "rows": 29542,
+      "columns": 18
+    },
+    {
+      "mode": "number-columns",
+      "wall_seconds": 0.6148869999451563,
+      "emit_seconds": 0.2053153000306338,
+      "raw_frame_exact_equal": true,
+      "rows": 29542,
+      "columns": 18
+    }
+  ],
+  "html": {
+    "baseline_seconds": 9.146360300015658,
+    "candidate_seconds": 3.6064880000194535,
+    "all_table_cells_equal": false,
+    "tables": 13,
+    "provider_rows": 29542,
+    "embedded_pngs_identical": true,
+    "saved_frames_exact_equal": true,
+    "limitation": "Prototype markup/classes/whitespace differ. Browser/assistive/style and full R9 format acceptance still required before any production choice."
+  },
+  "actual_mismatches": [
+    {
+      "table": 4,
+      "row": 0,
+      "column": "relevance_rationale",
+      "baseline": "<NA>",
+      "candidate": "Unavailable"
+    },
+    {
+      "table": 4,
+      "row": 0,
+      "column": "relevance_evidence_source",
+      "baseline": "<NA>",
+      "candidate": "Unavailable"
+    },
+    {
+      "table": 4,
+      "row": 1,
+      "column": "relevance_rationale",
+      "baseline": "<NA>",
+      "candidate": "Unavailable"
+    },
+    {
+      "table": 4,
+      "row": 1,
+      "column": "relevance_evidence_source",
+      "baseline": "<NA>",
+      "candidate": "Unavailable"
+    },
+    {
+      "table": 4,
+      "row": 2,
+      "column": "relevance_rationale",
+      "baseline": "<NA>",
+      "candidate": "Unavailable"
+    },
+    {
+      "table": 4,
+      "row": 2,
+      "column": "relevance_evidence_source",
+      "baseline": "<NA>",
+      "candidate": "Unavailable"
+    },
+    {
+      "table": 4,
+      "row": 3,
+      "column": "relevance_rationale",
+      "baseline": "<NA>",
+      "candidate": "Unavailable"
+    },
+    {
+      "table": 4,
+      "row": 3,
+      "column": "relevance_evidence_source",
+      "baseline": "<NA>",
+      "candidate": "Unavailable"
+    },
+    {
+      "table": 4,
+      "row": 4,
+      "column": "relevance_rationale",
+      "baseline": "<NA>",
+      "candidate": "Unavailable"
+    },
+    {
+      "table": 4,
+      "row": 4,
+      "column": "relevance_evidence_source",
+      "baseline": "<NA>",
+      "candidate": "Unavailable"
+    },
+    {
+      "table": 4,
+      "row": 5,
+      "column": "relevance_rationale",
+      "baseline": "<NA>",
+      "candidate": "Unavailable"
+    },
+    {
+      "table": 4,
+      "row": 5,
+      "column": "relevance_evidence_source",
+      "baseline": "<NA>",
+      "candidate": "Unavailable"
+    }
+  ],
+  "synthetic_semantic_equal": false,
+  "synthetic_html_baseline": "<div class=\"table-wrap\"><table border=\"1\" class=\"dataframe\">\n  <thead>\n    <tr style=\"text-align: right;\">\n      <th>label</th>\n      <th>value</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td>&lt;script&gt;&amp;\"quoted\"</td>\n      <td>-0.00040000000000000002</td>\n    </tr>\n    <tr>\n      <td>México – เงินสด</td>\n      <td>4.4850000000000003</td>\n    </tr>\n    <tr>\n      <td>line\\nbreak</td>\n      <td>Unavailable</td>\n    </tr>\n    <tr>\n      <td>Unavailable</td>\n      <td>10</td>\n    </tr>\n  </tbody>\n</table></div>",
+  "synthetic_html_candidate": "<div class=\"table-wrap\"><table><thead><tr><th>label</th><th>value</th></tr></thead><tbody><tr><td>&lt;script&gt;&amp;\"quoted\"</td><td>-0.00040000000000000002</td></tr><tr><td>México – เงินสด</td><td>4.4850000000000003</td></tr><tr><td>line\nbreak</td><td>Unavailable</td></tr><tr><td>Unavailable</td><td>10</td></tr></tbody></table></div>"
+}

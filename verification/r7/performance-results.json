@@ -1,0 +1,3046 @@
+{
+  "commit": "99e4d05a2ce3fd5465c067d28ac2609352f4cf3a",
+  "prepared_sha256": "fe8d6f2921450494ca27ff9503e50e1d24f53934af1bc4bddb02566bac205910",
+  "python": "3.14.7 (main, Aug 14 2026, 15:39:58) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu": "AMD64 Family 26 Model 96 Stepping 0, AuthenticAMD",
+  "logical_cpus": 16,
+  "versions": {
+    "streamlit": "1.66.1",
+    "pandas": "3.0.6",
+    "matplotlib": "3.11.2",
+    "plotly": "7.1.0",
+    "pyarrow": "26.0.0"
+  },
+  "settings": {
+    "destinations": "empty = all 42",
+    "periods": "empty = all 37",
+    "amount": 500,
+    "scoring_mode": "Cost & disclosure",
+    "weights": "2/3, 1/3, 0",
+    "evidence": "No community evidence",
+    "provider_search": "",
+    "provider_sort": "Most recent selected records",
+    "provider_ascending": false,
+    "keep_unavailable": true,
+    "channel_country": "Mexico",
+    "channel_category": "Internet-only",
+    "chart_scale": "Start at zero",
+    "companions": "all closed"
+  },
+  "runs": [
+    {
+      "label": "cold-default-session-load",
+      "profiled": false,
+      "main_seconds": 3.074029400013387,
+      "timers": {
+        "app.load_preparation_metadata": {
+          "calls": 1,
+          "inclusive_seconds": 0.0035825000377371907,
+          "self_seconds": 0.0035825000377371907
+        },
+        "app.load_data": {
+          "calls": 1,
+          "inclusive_seconds": 0.93190379999578,
+          "self_seconds": 0.93190379999578
+        },
+        "workflow.validate_inputs": {
+          "calls": 2,
+          "inclusive_seconds": 0.2938589999685064,
+          "self_seconds": 0.2938589999685064
+        },
+        "workflow.analyze": {
+          "calls": 1,
+          "inclusive_seconds": 0.3580718000885099,
+          "self_seconds": 0.22587750013917685
+        },
+        "workflow.matches": {
+          "calls": 1,
+          "inclusive_seconds": 0.16228839999530464,
+          "self_seconds": 0.00062369997613132
+        },
+        "app.display_table": {
+          "calls": 16,
+          "inclusive_seconds": 0.05345719994511455,
+          "self_seconds": 0.05345719994511455
+        },
+        "styler._translate": {
+          "calls": 16,
+          "inclusive_seconds": 0.05111830017995089,
+          "self_seconds": 0.05111830017995089
+        },
+        "streamlit.dataframe": {
+          "calls": 16,
+          "inclusive_seconds": 0.26148219977039844,
+          "self_seconds": 0.21036389959044755
+        },
+        "app.companion": {
+          "calls": 16,
+          "inclusive_seconds": 0.008976700017228723,
+          "self_seconds": 0.008976700017228723
+        },
+        "app.table": {
+          "calls": 16,
+          "inclusive_seconds": 0.3274003000697121,
+          "self_seconds": 0.003484200336970389
+        },
+        "app.raw_table": {
+          "calls": 5,
+          "inclusive_seconds": 0.1251388001255691,
+          "self_seconds": 0.0015389000764116645
+        },
+        "app.trend_figure": {
+          "calls": 2,
+          "inclusive_seconds": 0.09365009993780404,
+          "self_seconds": 0.09365009993780404
+        },
+        "streamlit.plotly_chart": {
+          "calls": 2,
+          "inclusive_seconds": 0.008918400038965046,
+          "self_seconds": 0.008918400038965046
+        },
+        "app.provider_table": {
+          "calls": 2,
+          "inclusive_seconds": 0.16729249991476536,
+          "self_seconds": 0.029815899906679988
+        },
+        "app.fee_distribution_figures": {
+          "calls": 1,
+          "inclusive_seconds": 0.029776700073853135,
+          "self_seconds": 0.029776700073853135
+        },
+        "streamlit.pyplot": {
+          "calls": 1,
+          "inclusive_seconds": 0.2753355000168085,
+          "self_seconds": 0.2753355000168085
+        },
+        "app.show_results": {
+          "calls": 1,
+          "inclusive_seconds": 0.8634734000079334,
+          "self_seconds": 0.09703759988769889
+        }
+      },
+      "tables": [
+        {
+          "name": "Corridor comparison",
+          "rows": 1,
+          "columns": 6,
+          "seconds": 0.011713000014424324
+        },
+        {
+          "name": "Score contributions",
+          "rows": 2,
+          "columns": 5,
+          "seconds": 0.010936599923297763
+        },
+        {
+          "name": "Corridor calculated fields",
+          "rows": 1,
+          "columns": 21,
+          "seconds": 0.02566020004451275
+        },
+        {
+          "name": "Usable-cost coverage",
+          "rows": 1,
+          "columns": 8,
+          "seconds": 0.0256019999505952
+        },
+        {
+          "name": "Quarterly values and gaps",
+          "rows": 1,
+          "columns": 9,
+          "seconds": 0.018306100042536855
+        },
+        {
+          "name": "Quarterly calculated fields",
+          "rows": 1,
+          "columns": 11,
+          "seconds": 0.022955399937927723
+        },
+        {
+          "name": "Channel comparison",
+          "rows": 3,
+          "columns": 7,
+          "seconds": 0.019861500011757016
+        },
+        {
+          "name": "Channel median differences",
+          "rows": 1,
+          "columns": 9,
+          "seconds": 0.011717999936081469
+        },
+        {
+          "name": "Channel quarterly details",
+          "rows": 1,
+          "columns": 4,
+          "seconds": 0.00677390000782907
+        },
+        {
+          "name": "Channel provider evidence",
+          "rows": 29,
+          "columns": 18,
+          "seconds": 0.02016900002490729
+        },
+        {
+          "name": "Channel provider evidence technical values",
+          "rows": 29,
+          "columns": 17,
+          "seconds": 0.020144700072705746
+        },
+        {
+          "name": "Transfer fee medians",
+          "rows": 1,
+          "columns": 7,
+          "seconds": 0.011203699978068471
+        },
+        {
+          "name": "Exchange-rate margin medians",
+          "rows": 1,
+          "columns": 7,
+          "seconds": 0.00867790007032454
+        },
+        {
+          "name": "Visible-fee distribution",
+          "rows": 1,
+          "columns": 7,
+          "seconds": 0.017100300057791173
+        },
+        {
+          "name": "Provider evidence",
+          "rows": 46,
+          "columns": 18,
+          "seconds": 0.05267499992623925
+        },
+        {
+          "name": "Provider evidence technical values",
+          "rows": 46,
+          "columns": 17,
+          "seconds": 0.04390300007071346
+        }
+      ],
+      "apptest_wall_seconds": 4.764104300062172,
+      "rows": 46
+    },
+    {
+      "label": "load-explicit-no-evidence",
+      "profiled": false,
+      "main_seconds": 1.4406185999978334,
+      "timers": {
+        "workflow.validate_inputs": {
+          "calls": 1,
+          "inclusive_seconds": 0.24329459993168712,
+          "self_seconds": 0.24329459993168712
+        },
+        "workflow.matches": {
+          "calls": 1,
+          "inclusive_seconds": 0.24472269997932017,
+          "self_seconds": 0.0014281000476330519
+        },
+        "app.display_table": {
+          "calls": 16,
+          "inclusive_seconds": 0.0839565001660958,
+          "self_seconds": 0.0839565001660958
+        },
+        "styler._translate": {
+          "calls": 16,
+          "inclusive_seconds": 0.06856399949174374,
+          "self_seconds": 0.06856399949174374
+        },
+        "streamlit.dataframe": {
+          "calls": 16,
+          "inclusive_seconds": 0.37689699954353273,
+          "self_seconds": 0.308333000051789
+        },
+        "app.companion": {
+          "calls": 16,
+          "inclusive_seconds": 0.00968400004785508,
+          "self_seconds": 0.00968400004785508
+        },
+        "app.table": {
+          "calls": 16,
+          "inclusive_seconds": 0.47538929991424084,
+          "self_seconds": 0.0048518001567572355
+        },
+        "app.raw_table": {
+          "calls": 5,
+          "inclusive_seconds": 0.19959079986438155,
+          "self_seconds": 0.005012699984945357
+        },
+        "app.trend_figure": {
+          "calls": 2,
+          "inclusive_seconds": 0.05070350004825741,
+          "self_seconds": 0.05070350004825741
+        },
+        "streamlit.plotly_chart": {
+          "calls": 2,
+          "inclusive_seconds": 0.007111300015822053,
+          "self_seconds": 0.007111300015822053
+        },
+        "app.provider_table": {
+          "calls": 2,
+          "inclusive_seconds": 0.23582970001734793,
+          "self_seconds": 0.05765090009663254
+        },
+        "app.fee_distribution_figures": {
+          "calls": 1,
+          "inclusive_seconds": 0.02579889993648976,
+          "self_seconds": 0.02579889993648976
+        },
+        "streamlit.pyplot": {
+          "calls": 1,
+          "inclusive_seconds": 0.33903020003344864,
+          "self_seconds": 0.33903020003344864
+        },
+        "app.show_results": {
+          "calls": 1,
+          "inclusive_seconds": 1.102515299920924,
+          "self_seconds": 0.1418184998910874
+        }
+      },
+      "tables": [
+        {
+          "name": "Corridor comparison",
+          "rows": 1,
+          "columns": 6,
+          "seconds": 0.0170456999912858
+        },
+        {
+          "name": "Score contributions",
+          "rows": 2,
+          "columns": 5,
+          "seconds": 0.0211719999788329
+        },
+        {
+          "name": "Corridor calculated fields",
+          "rows": 1,
+          "columns": 21,
+          "seconds": 0.053907199995592237
+        },
+        {
+          "name": "Usable-cost coverage",
+          "rows": 1,
+          "columns": 8,
+          "seconds": 0.020957200089469552
+        },
+        {
+          "name": "Quarterly values and gaps",
+          "rows": 1,
+          "columns": 9,
+          "seconds": 0.027238899958319962
+        },
+        {
+          "name": "Quarterly calculated fields",
+          "rows": 1,
+          "columns": 11,
+          "seconds": 0.031214000075124204
+        },
+        {
+          "name": "Channel comparison",
+          "rows": 3,
+          "columns": 7,
+          "seconds": 0.01847689994610846
+        },
+        {
+          "name": "Channel median differences",
+          "rows": 1,
+          "columns": 9,
+          "seconds": 0.025718400022014976
+        },
+        {
+          "name": "Channel quarterly details",
+          "rows": 1,
+          "columns": 4,
+          "seconds": 0.012107399990782142
+        },
+        {
+          "name": "Channel provider evidence",
+          "rows": 29,
+          "columns": 18,
+          "seconds": 0.03908630006480962
+        },
+        {
+          "name": "Channel provider evidence technical values",
+          "rows": 29,
+          "columns": 17,
+          "seconds": 0.04086939990520477
+        },
+        {
+          "name": "Transfer fee medians",
+          "rows": 1,
+          "columns": 7,
+          "seconds": 0.020522100036032498
+        },
+        {
+          "name": "Exchange-rate margin medians",
+          "rows": 1,
+          "columns": 7,
+          "seconds": 0.03273019997868687
+        },
+        {
+          "name": "Visible-fee distribution",
+          "rows": 1,
+          "columns": 7,
+          "seconds": 0.016738499980419874
+        },
+        {
+          "name": "Provider evidence",
+          "rows": 46,
+          "columns": 18,
+          "seconds": 0.05018959997687489
+        },
+        {
+          "name": "Provider evidence technical values",
+          "rows": 46,
+          "columns": 17,
+          "seconds": 0.04741549992468208
+        }
+      ],
+      "apptest_wall_seconds": 1.4988783000735566,
+      "rows": 46
+    },
+    {
+      "label": "first-broad-update-unprofiled",
+      "profiled": false,
+      "main_seconds": 19.577234499971382,
+      "timers": {
+        "workflow.validate_inputs": {
+          "calls": 2,
+          "inclusive_seconds": 0.35875899996608496,
+          "self_seconds": 0.35875899996608496
+        },
+        "workflow.analyze": {
+          "calls": 1,
+          "inclusive_seconds": 1.0364517999114469,
+          "self_seconds": 0.840921999886632
+        },
+        "workflow.matches": {
+          "calls": 1,
+          "inclusive_seconds": 0.16410209995228797,
+          "self_seconds": 0.0008729000110179186
+        },
+        "app.display_table": {
+          "calls": 16,
+          "inclusive_seconds": 0.5460272999480367,
+          "self_seconds": 0.5460272999480367
+        },
+        "styler._translate": {
+          "calls": 16,
+          "inclusive_seconds": 11.083411100087687,
+          "self_seconds": 11.083411100087687
+        },
+        "streamlit.dataframe": {
+          "calls": 16,
+          "inclusive_seconds": 15.679362299968489,
+          "self_seconds": 4.595951199880801
+        },
+        "app.companion": {
+          "calls": 16,
+          "inclusive_seconds": 0.006753800087608397,
+          "self_seconds": 0.006753800087608397
+        },
+        "app.table": {
+          "calls": 16,
+          "inclusive_seconds": 16.388408900005743,
+          "self_seconds": 0.15626550000160933
+        },
+        "app.raw_table": {
+          "calls": 5,
+          "inclusive_seconds": 7.874950999976136,
+          "self_seconds": 0.0020237999269738793
+        },
+        "app.trend_figure": {
+          "calls": 2,
+          "inclusive_seconds": 0.29267220001202077,
+          "self_seconds": 0.29267220001202077
+        },
+        "streamlit.plotly_chart": {
+          "calls": 2,
+          "inclusive_seconds": 0.017322400002740324,
+          "self_seconds": 0.017322400002740324
+        },
+        "app.provider_table": {
+          "calls": 2,
+          "inclusive_seconds": 15.687026500003412,
+          "self_seconds": 0.06618360010907054
+        },
+        "app.fee_distribution_figures": {
+          "calls": 1,
+          "inclusive_seconds": 0.11993020004592836,
+          "self_seconds": 0.11993020004592836
+        },
+        "streamlit.pyplot": {
+          "calls": 1,
+          "inclusive_seconds": 0.90057399997022,
+          "self_seconds": 0.90057399997022
+        },
+        "app.show_results": {
+          "calls": 1,
+          "inclusive_seconds": 18.35170279990416,
+          "self_seconds": 0.5645876998314634
+        }
+      },
+      "tables": [
+        {
+          "name": "Corridor comparison",
+          "rows": 42,
+          "columns": 6,
+          "seconds": 0.025148199987597764
+        },
+        {
+          "name": "Score contributions",
+          "rows": 84,
+          "columns": 5,
+          "seconds": 0.03154029999859631
+        },
+        {
+          "name": "Corridor calculated fields",
+          "rows": 42,
+          "columns": 21,
+          "seconds": 0.049333799979649484
+        },
+        {
+          "name": "Usable-cost coverage",
+          "rows": 1554,
+          "columns": 8,
+          "seconds": 0.13478600000962615
+        },
+        {
+          "name": "Quarterly values and gaps",
+          "rows": 1596,
+          "columns": 9,
+          "seconds": 0.22877449996303767
+        },
+        {
+          "name": "Quarterly calculated fields",
+          "rows": 1554,
+          "columns": 11,
+          "seconds": 0.19768159999512136
+        },
+        {
+          "name": "Channel comparison",
+          "rows": 134,
+          "columns": 7,
+          "seconds": 0.019214600091800094
+        },
+        {
+          "name": "Channel median differences",
+          "rows": 42,
+          "columns": 9,
+          "seconds": 0.014154199976474047
+        },
+        {
+          "name": "Channel quarterly details",
+          "rows": 37,
+          "columns": 4,
+          "seconds": 0.008222499978728592
+        },
+        {
+          "name": "Channel provider evidence",
+          "rows": 816,
+          "columns": 18,
+          "seconds": 0.16396099992562085
+        },
+        {
+          "name": "Channel provider evidence technical values",
+          "rows": 816,
+          "columns": 17,
+          "seconds": 0.12311260006390512
+        },
+        {
+          "name": "Transfer fee medians",
+          "rows": 42,
+          "columns": 7,
+          "seconds": 0.028551299939863384
+        },
+        {
+          "name": "Exchange-rate margin medians",
+          "rows": 42,
+          "columns": 7,
+          "seconds": 0.017534199985675514
+        },
+        {
+          "name": "Visible-fee distribution",
+          "rows": 42,
+          "columns": 7,
+          "seconds": 0.013634400092996657
+        },
+        {
+          "name": "Provider evidence",
+          "rows": 29542,
+          "columns": 18,
+          "seconds": 7.86150080000516
+        },
+        {
+          "name": "Provider evidence technical values",
+          "rows": 29542,
+          "columns": 17,
+          "seconds": 7.47125890001189
+        }
+      ],
+      "apptest_wall_seconds": 19.613100999966264,
+      "rows": 29542
+    },
+    {
+      "label": "warm-broad-update-unprofiled",
+      "profiled": false,
+      "main_seconds": 20.107554999995045,
+      "timers": {
+        "workflow.validate_inputs": {
+          "calls": 2,
+          "inclusive_seconds": 0.34157059993594885,
+          "self_seconds": 0.34157059993594885
+        },
+        "workflow.analyze": {
+          "calls": 1,
+          "inclusive_seconds": 0.8666063999990001,
+          "self_seconds": 0.6701578000793234
+        },
+        "workflow.matches": {
+          "calls": 1,
+          "inclusive_seconds": 0.1458042999729514,
+          "self_seconds": 0.0006822999566793442
+        },
+        "app.display_table": {
+          "calls": 16,
+          "inclusive_seconds": 0.6386725003831089,
+          "self_seconds": 0.6386725003831089
+        },
+        "styler._translate": {
+          "calls": 16,
+          "inclusive_seconds": 10.80049600021448,
+          "self_seconds": 10.80049600021448
+        },
+        "streamlit.dataframe": {
+          "calls": 16,
+          "inclusive_seconds": 15.110026400070637,
+          "self_seconds": 4.309530399856158
+        },
+        "app.companion": {
+          "calls": 16,
+          "inclusive_seconds": 0.012288400088436902,
+          "self_seconds": 0.012288400088436902
+        },
+        "app.table": {
+          "calls": 16,
+          "inclusive_seconds": 16.02505990024656,
+          "self_seconds": 0.26407259970437735
+        },
+        "app.raw_table": {
+          "calls": 5,
+          "inclusive_seconds": 8.335276600089855,
+          "self_seconds": 0.002460799994878471
+        },
+        "app.trend_figure": {
+          "calls": 2,
+          "inclusive_seconds": 0.6086498000659049,
+          "self_seconds": 0.6086498000659049
+        },
+        "streamlit.plotly_chart": {
+          "calls": 2,
+          "inclusive_seconds": 0.02883950003888458,
+          "self_seconds": 0.02883950003888458
+        },
+        "app.provider_table": {
+          "calls": 2,
+          "inclusive_seconds": 14.81631969998125,
+          "self_seconds": 0.07570559997111559
+        },
+        "app.fee_distribution_figures": {
+          "calls": 1,
+          "inclusive_seconds": 0.20243349997326732,
+          "self_seconds": 0.20243349997326732
+        },
+        "streamlit.pyplot": {
+          "calls": 1,
+          "inclusive_seconds": 1.4133234000764787,
+          "self_seconds": 1.4133234000764787
+        },
+        "app.show_results": {
+          "calls": 1,
+          "inclusive_seconds": 19.067347700009122,
+          "self_seconds": 0.7108751996420324
+        }
+      },
+      "tables": [
+        {
+          "name": "Corridor comparison",
+          "rows": 42,
+          "columns": 6,
+          "seconds": 0.0218375000404194
+        },
+        {
+          "name": "Score contributions",
+          "rows": 84,
+          "columns": 5,
+          "seconds": 0.025317200110293925
+        },
+        {
+          "name": "Corridor calculated fields",
+          "rows": 42,
+          "columns": 21,
+          "seconds": 0.05739460000768304
+        },
+        {
+          "name": "Usable-cost coverage",
+          "rows": 1554,
+          "columns": 8,
+          "seconds": 0.2302987000439316
+        },
+        {
+          "name": "Quarterly values and gaps",
+          "rows": 1596,
+          "columns": 9,
+          "seconds": 0.28583559999242425
+        },
+        {
+          "name": "Quarterly calculated fields",
+          "rows": 1554,
+          "columns": 11,
+          "seconds": 0.523385199951008
+        },
+        {
+          "name": "Channel comparison",
+          "rows": 134,
+          "columns": 7,
+          "seconds": 0.029831000021658838
+        },
+        {
+          "name": "Channel median differences",
+          "rows": 42,
+          "columns": 9,
+          "seconds": 0.02412950003053993
+        },
+        {
+          "name": "Channel quarterly details",
+          "rows": 37,
+          "columns": 4,
+          "seconds": 0.012717199977487326
+        },
+        {
+          "name": "Channel provider evidence",
+          "rows": 816,
+          "columns": 18,
+          "seconds": 0.20943699998315424
+        },
+        {
+          "name": "Channel provider evidence technical values",
+          "rows": 816,
+          "columns": 17,
+          "seconds": 0.24327099998481572
+        },
+        {
+          "name": "Transfer fee medians",
+          "rows": 42,
+          "columns": 7,
+          "seconds": 0.02320040005724877
+        },
+        {
+          "name": "Exchange-rate margin medians",
+          "rows": 42,
+          "columns": 7,
+          "seconds": 0.029244499979540706
+        },
+        {
+          "name": "Visible-fee distribution",
+          "rows": 42,
+          "columns": 7,
+          "seconds": 0.022634100052528083
+        },
+        {
+          "name": "Provider evidence",
+          "rows": 29542,
+          "columns": 18,
+          "seconds": 6.80307859997265
+        },
+        {
+          "name": "Provider evidence technical values",
+          "rows": 29542,
+          "columns": 17,
+          "seconds": 7.483447800041176
+        }
+      ],
+      "apptest_wall_seconds": 20.149325800011866,
+      "rows": 29542
+    },
+    {
+      "label": "first-broad-export-unprofiled",
+      "profiled": false,
+      "main_seconds": 28.127543800044805,
+      "timers": {
+        "workflow.validate_inputs": {
+          "calls": 2,
+          "inclusive_seconds": 0.4513280000537634,
+          "self_seconds": 0.4513280000537634
+        },
+        "workflow.matches": {
+          "calls": 2,
+          "inclusive_seconds": 0.4540378999663517,
+          "self_seconds": 0.0027098999125882983
+        },
+        "app.display_table": {
+          "calls": 16,
+          "inclusive_seconds": 0.49451890017371625,
+          "self_seconds": 0.49451890017371625
+        },
+        "styler._translate": {
+          "calls": 16,
+          "inclusive_seconds": 9.417955799843185,
+          "self_seconds": 9.417955799843185
+        },
+        "streamlit.dataframe": {
+          "calls": 16,
+          "inclusive_seconds": 14.234458199818619,
+          "self_seconds": 4.816502399975434
+        },
+        "app.companion": {
+          "calls": 16,
+          "inclusive_seconds": 0.009232099866494536,
+          "self_seconds": 0.009232099866494536
+        },
+        "app.table": {
+          "calls": 16,
+          "inclusive_seconds": 14.92632559989579,
+          "self_seconds": 0.18811640003696084
+        },
+        "app.raw_table": {
+          "calls": 5,
+          "inclusive_seconds": 7.165321200038306,
+          "self_seconds": 0.0023858000058680773
+        },
+        "app.trend_figure": {
+          "calls": 2,
+          "inclusive_seconds": 0.521421100012958,
+          "self_seconds": 0.521421100012958
+        },
+        "streamlit.plotly_chart": {
+          "calls": 2,
+          "inclusive_seconds": 0.024280400131829083,
+          "self_seconds": 0.024280400131829083
+        },
+        "app.provider_table": {
+          "calls": 2,
+          "inclusive_seconds": 14.050045099924318,
+          "self_seconds": 0.08506670000497252
+        },
+        "app.fee_distribution_figures": {
+          "calls": 1,
+          "inclusive_seconds": 0.18868639995343983,
+          "self_seconds": 0.18868639995343983
+        },
+        "streamlit.pyplot": {
+          "calls": 1,
+          "inclusive_seconds": 1.4154124000342563,
+          "self_seconds": 1.4154124000342563
+        },
+        "app.show_results": {
+          "calls": 1,
+          "inclusive_seconds": 17.906657199957408,
+          "self_seconds": 0.743078799918294
+        },
+        "html.header_html": {
+          "calls": 1,
+          "inclusive_seconds": 0.0003236000193282962,
+          "self_seconds": 0.0003236000193282962
+        },
+        "pandas.to_html": {
+          "calls": 12,
+          "inclusive_seconds": 7.302439499762841,
+          "self_seconds": 7.302439499762841
+        },
+        "html.formatted_table": {
+          "calls": 12,
+          "inclusive_seconds": 7.403047599713318,
+          "self_seconds": 0.10060809995047748
+        },
+        "html.make_figures": {
+          "calls": 1,
+          "inclusive_seconds": 0.08181510004214942,
+          "self_seconds": 0.08181510004214942
+        },
+        "html.figure_html": {
+          "calls": 2,
+          "inclusive_seconds": 1.230516399955377,
+          "self_seconds": 1.230516399955377
+        },
+        "html.fee_distribution_figures": {
+          "calls": 1,
+          "inclusive_seconds": 0.16500599996652454,
+          "self_seconds": 0.16500599996652454
+        },
+        "html.export_briefing": {
+          "calls": 1,
+          "inclusive_seconds": 9.536397899966687,
+          "self_seconds": 0.6556892002699897
+        }
+      },
+      "tables": [
+        {
+          "name": "Corridor comparison",
+          "rows": 42,
+          "columns": 6,
+          "seconds": 0.025640000007115304
+        },
+        {
+          "name": "Score contributions",
+          "rows": 84,
+          "columns": 5,
+          "seconds": 0.024476499995216727
+        },
+        {
+          "name": "Corridor calculated fields",
+          "rows": 42,
+          "columns": 21,
+          "seconds": 0.059970200061798096
+        },
+        {
+          "name": "Usable-cost coverage",
+          "rows": 1554,
+          "columns": 8,
+          "seconds": 0.22864419990219176
+        },
+        {
+          "name": "Quarterly values and gaps",
+          "rows": 1596,
+          "columns": 9,
+          "seconds": 0.22312360000796616
+        },
+        {
+          "name": "Quarterly calculated fields",
+          "rows": 1554,
+          "columns": 11,
+          "seconds": 0.2936073000309989
+        },
+        {
+          "name": "Channel comparison",
+          "rows": 134,
+          "columns": 7,
+          "seconds": 0.028845599968917668
+        },
+        {
+          "name": "Channel median differences",
+          "rows": 42,
+          "columns": 9,
+          "seconds": 0.018098899978213012
+        },
+        {
+          "name": "Channel quarterly details",
+          "rows": 37,
+          "columns": 4,
+          "seconds": 0.012928300071507692
+        },
+        {
+          "name": "Channel provider evidence",
+          "rows": 816,
+          "columns": 18,
+          "seconds": 0.2163082999177277
+        },
+        {
+          "name": "Channel provider evidence technical values",
+          "rows": 816,
+          "columns": 17,
+          "seconds": 0.23413989995606244
+        },
+        {
+          "name": "Transfer fee medians",
+          "rows": 42,
+          "columns": 7,
+          "seconds": 0.016415599966421723
+        },
+        {
+          "name": "Exchange-rate margin medians",
+          "rows": 42,
+          "columns": 7,
+          "seconds": 0.014695500023663044
+        },
+        {
+          "name": "Visible-fee distribution",
+          "rows": 42,
+          "columns": 7,
+          "seconds": 0.016161800012923777
+        },
+        {
+          "name": "Provider evidence",
+          "rows": 29542,
+          "columns": 18,
+          "seconds": 6.962528400006704
+        },
+        {
+          "name": "Provider evidence technical values",
+          "rows": 29542,
+          "columns": 17,
+          "seconds": 6.550741499988362
+        }
+      ],
+      "apptest_wall_seconds": 28.154572799918242,
+      "rows": 29542,
+      "export_bytes": 19225856,
+      "export_sha256": "85901511ef97a5203613918011a3bd28af7c327850ddc695dc4d80e6ad9146ab"
+    },
+    {
+      "label": "warm-broad-export-unprofiled",
+      "profiled": false,
+      "main_seconds": 25.77265190007165,
+      "timers": {
+        "workflow.validate_inputs": {
+          "calls": 2,
+          "inclusive_seconds": 0.27860060008242726,
+          "self_seconds": 0.27860060008242726
+        },
+        "workflow.matches": {
+          "calls": 2,
+          "inclusive_seconds": 0.28122350003104657,
+          "self_seconds": 0.002622899948619306
+        },
+        "app.display_table": {
+          "calls": 16,
+          "inclusive_seconds": 0.539561300072819,
+          "self_seconds": 0.539561300072819
+        },
+        "styler._translate": {
+          "calls": 16,
+          "inclusive_seconds": 9.477918399730697,
+          "self_seconds": 9.477918399730697
+        },
+        "streamlit.dataframe": {
+          "calls": 16,
+          "inclusive_seconds": 13.204746299772523,
+          "self_seconds": 3.726827900041826
+        },
+        "app.companion": {
+          "calls": 16,
+          "inclusive_seconds": 0.0077048997627571225,
+          "self_seconds": 0.0077048997627571225
+        },
+        "app.table": {
+          "calls": 16,
+          "inclusive_seconds": 13.919815799803473,
+          "self_seconds": 0.1678033001953736
+        },
+        "app.raw_table": {
+          "calls": 5,
+          "inclusive_seconds": 6.4967785000335425,
+          "self_seconds": 0.001994800171814859
+        },
+        "app.trend_figure": {
+          "calls": 2,
+          "inclusive_seconds": 0.2836419999366626,
+          "self_seconds": 0.2836419999366626
+        },
+        "streamlit.plotly_chart": {
+          "calls": 2,
+          "inclusive_seconds": 0.01917169999796897,
+          "self_seconds": 0.01917169999796897
+        },
+        "app.provider_table": {
+          "calls": 2,
+          "inclusive_seconds": 13.076695500058122,
+          "self_seconds": 0.07047990011051297
+        },
+        "app.fee_distribution_figures": {
+          "calls": 1,
+          "inclusive_seconds": 0.1378885000012815,
+          "self_seconds": 0.1378885000012815
+        },
+        "streamlit.pyplot": {
+          "calls": 1,
+          "inclusive_seconds": 0.918969799997285,
+          "self_seconds": 0.918969799997285
+        },
+        "app.show_results": {
+          "calls": 1,
+          "inclusive_seconds": 15.900263199931942,
+          "self_seconds": 0.548300699912943
+        },
+        "html.header_html": {
+          "calls": 1,
+          "inclusive_seconds": 0.0002212999388575554,
+          "self_seconds": 0.0002212999388575554
+        },
+        "pandas.to_html": {
+          "calls": 12,
+          "inclusive_seconds": 7.333637699950486,
+          "self_seconds": 7.333637699950486
+        },
+        "html.formatted_table": {
+          "calls": 12,
+          "inclusive_seconds": 7.406735200434923,
+          "self_seconds": 0.07309750048443675
+        },
+        "html.make_figures": {
+          "calls": 1,
+          "inclusive_seconds": 0.09267839998938143,
+          "self_seconds": 0.09267839998938143
+        },
+        "html.figure_html": {
+          "calls": 2,
+          "inclusive_seconds": 1.1813482999568805,
+          "self_seconds": 1.1813482999568805
+        },
+        "html.fee_distribution_figures": {
+          "calls": 1,
+          "inclusive_seconds": 0.1678348999703303,
+          "self_seconds": 0.1678348999703303
+        },
+        "html.export_briefing": {
+          "calls": 1,
+          "inclusive_seconds": 9.350766899995506,
+          "self_seconds": 0.5019487997051328
+        }
+      },
+      "tables": [
+        {
+          "name": "Corridor comparison",
+          "rows": 42,
+          "columns": 6,
+          "seconds": 0.012343900045379996
+        },
+        {
+          "name": "Score contributions",
+          "rows": 84,
+          "columns": 5,
+          "seconds": 0.016490599955432117
+        },
+        {
+          "name": "Corridor calculated fields",
+          "rows": 42,
+          "columns": 21,
+          "seconds": 0.03663149999920279
+        },
+        {
+          "name": "Usable-cost coverage",
+          "rows": 1554,
+          "columns": 8,
+          "seconds": 0.3499438000144437
+        },
+        {
+          "name": "Quarterly values and gaps",
+          "rows": 1596,
+          "columns": 9,
+          "seconds": 0.1707319999113679
+        },
+        {
+          "name": "Quarterly calculated fields",
+          "rows": 1554,
+          "columns": 11,
+          "seconds": 0.22056299995165318
+        },
+        {
+          "name": "Channel comparison",
+          "rows": 134,
+          "columns": 7,
+          "seconds": 0.03241750004235655
+        },
+        {
+          "name": "Channel median differences",
+          "rows": 42,
+          "columns": 9,
+          "seconds": 0.02041929995175451
+        },
+        {
+          "name": "Channel quarterly details",
+          "rows": 37,
+          "columns": 4,
+          "seconds": 0.011880600010044873
+        },
+        {
+          "name": "Channel provider evidence",
+          "rows": 816,
+          "columns": 18,
+          "seconds": 0.18174679996445775
+        },
+        {
+          "name": "Channel provider evidence technical values",
+          "rows": 816,
+          "columns": 17,
+          "seconds": 0.16885190003085881
+        },
+        {
+          "name": "Transfer fee medians",
+          "rows": 42,
+          "columns": 7,
+          "seconds": 0.014848500024527311
+        },
+        {
+          "name": "Exchange-rate margin medians",
+          "rows": 42,
+          "columns": 7,
+          "seconds": 0.012829500017687678
+        },
+        {
+          "name": "Visible-fee distribution",
+          "rows": 42,
+          "columns": 7,
+          "seconds": 0.01547809992916882
+        },
+        {
+          "name": "Provider evidence",
+          "rows": 29542,
+          "columns": 18,
+          "seconds": 6.602392100030556
+        },
+        {
+          "name": "Provider evidence technical values",
+          "rows": 29542,
+          "columns": 17,
+          "seconds": 6.052246699924581
+        }
+      ],
+      "apptest_wall_seconds": 25.798344900016673,
+      "rows": 29542,
+      "export_bytes": 19225856,
+      "export_sha256": "9fcff0f10e106a326483d4c6d3b85231e9a36cc634a89b22e490cff004e10f2d"
+    },
+    {
+      "label": "warm-broad-update-cprofile",
+      "profiled": true,
+      "main_seconds": 29.26212349999696,
+      "timers": {
+        "workflow.validate_inputs": {
+          "calls": 2,
+          "inclusive_seconds": 0.3818345000036061,
+          "self_seconds": 0.3818345000036061
+        },
+        "workflow.analyze": {
+          "calls": 1,
+          "inclusive_seconds": 1.0500761000439525,
+          "self_seconds": 0.8697896000230685
+        },
+        "workflow.matches": {
+          "calls": 1,
+          "inclusive_seconds": 0.2037004999583587,
+          "self_seconds": 0.0021524999756366014
+        },
+        "app.display_table": {
+          "calls": 16,
+          "inclusive_seconds": 0.7851241998141631,
+          "self_seconds": 0.7851241998141631
+        },
+        "styler._translate": {
+          "calls": 16,
+          "inclusive_seconds": 16.32081210007891,
+          "self_seconds": 16.32081210007891
+        },
+        "streamlit.dataframe": {
+          "calls": 16,
+          "inclusive_seconds": 23.440534800407477,
+          "self_seconds": 7.119722700328566
+        },
+        "app.companion": {
+          "calls": 16,
+          "inclusive_seconds": 0.014308100217022002,
+          "self_seconds": 0.014308100217022002
+        },
+        "app.table": {
+          "calls": 16,
+          "inclusive_seconds": 24.398810100043193,
+          "self_seconds": 0.15884299960453063
+        },
+        "app.raw_table": {
+          "calls": 5,
+          "inclusive_seconds": 12.181439699954353,
+          "self_seconds": 0.0035091000609099865
+        },
+        "app.trend_figure": {
+          "calls": 2,
+          "inclusive_seconds": 0.7141397999366745,
+          "self_seconds": 0.7141397999366745
+        },
+        "streamlit.plotly_chart": {
+          "calls": 2,
+          "inclusive_seconds": 0.06518060003872961,
+          "self_seconds": 0.06518060003872961
+        },
+        "app.provider_table": {
+          "calls": 2,
+          "inclusive_seconds": 23.028324000071734,
+          "self_seconds": 0.10737260000314564
+        },
+        "app.fee_distribution_figures": {
+          "calls": 1,
+          "inclusive_seconds": 0.32050569995772094,
+          "self_seconds": 0.32050569995772094
+        },
+        "streamlit.pyplot": {
+          "calls": 1,
+          "inclusive_seconds": 1.3719600000185892,
+          "self_seconds": 1.3719600000185892
+        },
+        "app.show_results": {
+          "calls": 1,
+          "inclusive_seconds": 27.948868000064977,
+          "self_seconds": 0.9673901000060141
+        }
+      },
+      "tables": [
+        {
+          "name": "Corridor comparison",
+          "rows": 42,
+          "columns": 6,
+          "seconds": 0.03219800000078976
+        },
+        {
+          "name": "Score contributions",
+          "rows": 84,
+          "columns": 5,
+          "seconds": 0.03668610006570816
+        },
+        {
+          "name": "Corridor calculated fields",
+          "rows": 42,
+          "columns": 21,
+          "seconds": 0.08456809993367642
+        },
+        {
+          "name": "Usable-cost coverage",
+          "rows": 1554,
+          "columns": 8,
+          "seconds": 0.27606720000039786
+        },
+        {
+          "name": "Quarterly values and gaps",
+          "rows": 1596,
+          "columns": 9,
+          "seconds": 0.2972332000499591
+        },
+        {
+          "name": "Quarterly calculated fields",
+          "rows": 1554,
+          "columns": 11,
+          "seconds": 0.5587924999417737
+        },
+        {
+          "name": "Channel comparison",
+          "rows": 134,
+          "columns": 7,
+          "seconds": 0.04281179991085082
+        },
+        {
+          "name": "Channel median differences",
+          "rows": 42,
+          "columns": 9,
+          "seconds": 0.03838370006997138
+        },
+        {
+          "name": "Channel quarterly details",
+          "rows": 37,
+          "columns": 4,
+          "seconds": 0.01753009995445609
+        },
+        {
+          "name": "Channel provider evidence",
+          "rows": 816,
+          "columns": 18,
+          "seconds": 0.3407301000552252
+        },
+        {
+          "name": "Channel provider evidence technical values",
+          "rows": 816,
+          "columns": 17,
+          "seconds": 0.2987026999471709
+        },
+        {
+          "name": "Transfer fee medians",
+          "rows": 42,
+          "columns": 7,
+          "seconds": 0.03315560007467866
+        },
+        {
+          "name": "Exchange-rate margin medians",
+          "rows": 42,
+          "columns": 7,
+          "seconds": 0.03386610001325607
+        },
+        {
+          "name": "Visible-fee distribution",
+          "rows": 42,
+          "columns": 7,
+          "seconds": 0.02816059999167919
+        },
+        {
+          "name": "Provider evidence",
+          "rows": 29542,
+          "columns": 18,
+          "seconds": 11.080743100028485
+        },
+        {
+          "name": "Provider evidence technical values",
+          "rows": 29542,
+          "columns": 17,
+          "seconds": 11.199181200005114
+        }
+      ],
+      "profile_top_cumulative": [
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method time.sleep>",
+          "calls": 3425,
+          "self_seconds": 6.0688386,
+          "cumulative_seconds": 118.24042030000001
+        },
+        {
+          "file": "prof-build-M2\\streamlit_app.py",
+          "line": 369,
+          "function": "main",
+          "calls": 1,
+          "self_seconds": 0.0003188,
+          "cumulative_seconds": 29.2394299
+        },
+        {
+          "file": "verification\\r7\\profile_broad.py",
+          "line": 44,
+          "function": "call",
+          "calls": 98,
+          "self_seconds": 0.019722200000000002,
+          "cumulative_seconds": 29.2036465
+        },
+        {
+          "file": "prof-build-M2\\streamlit_app.py",
+          "line": 165,
+          "function": "show_results",
+          "calls": 1,
+          "self_seconds": 0.0043852000000000006,
+          "cumulative_seconds": 27.947972900000003
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\streamlit\\runtime\\metrics_util.py",
+          "line": 681,
+          "function": "wrapped_func",
+          "calls": 566,
+          "self_seconds": 0.0065294,
+          "cumulative_seconds": 25.071059700000003
+        },
+        {
+          "file": "prof-build-M2\\streamlit_app.py",
+          "line": 35,
+          "function": "table",
+          "calls": 16,
+          "self_seconds": 0.0004484,
+          "cumulative_seconds": 24.245039900000002
+        },
+        {
+          "file": "prof-build-M2\\streamlit_app.py",
+          "line": 148,
+          "function": "provider_table",
+          "calls": 2,
+          "self_seconds": 0.0008339,
+          "cumulative_seconds": 23.0274252
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\streamlit\\elements\\lib\\pandas_styler_utils.py",
+          "line": 33,
+          "function": "marshall_styler",
+          "calls": 16,
+          "self_seconds": 0.0013644,
+          "cumulative_seconds": 22.9636259
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\style_render.py",
+          "line": 765,
+          "function": "_generate_body_row",
+          "calls": 65927,
+          "self_seconds": 6.499905200000001,
+          "cumulative_seconds": 13.0235944
+        },
+        {
+          "file": "prof-build-M2\\streamlit_app.py",
+          "line": 131,
+          "function": "raw_table",
+          "calls": 5,
+          "self_seconds": 7.86e-05,
+          "cumulative_seconds": 12.181283200000001
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\style_render.py",
+          "line": 2019,
+          "function": "<lambda>",
+          "calls": 1110320,
+          "self_seconds": 1.1643701,
+          "cumulative_seconds": 4.8591902000000005
+        },
+        {
+          "file": "prof-build-M2\\src\\dashboard_display.py",
+          "line": 109,
+          "function": "<lambda>",
+          "calls": 382185,
+          "self_seconds": 0.1814118,
+          "cumulative_seconds": 2.1297272
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\streamlit\\elements\\arrow.py",
+          "line": 674,
+          "function": "dataframe",
+          "calls": 16,
+          "self_seconds": 0.0348557,
+          "cumulative_seconds": 1.9844983
+        },
+        {
+          "file": "prof-build-M2\\src\\dashboard_display.py",
+          "line": 74,
+          "function": "number",
+          "calls": 384041,
+          "self_seconds": 1.0967247,
+          "cumulative_seconds": 1.9220676
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\core\\arrays\\arrow\\array.py",
+          "line": 875,
+          "function": "__iter__",
+          "calls": 1003162,
+          "self_seconds": 1.6263142000000002,
+          "cumulative_seconds": 1.6267125
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\streamlit\\elements\\lib\\pandas_styler_utils.py",
+          "line": 254,
+          "function": "_use_display_values",
+          "calls": 16,
+          "self_seconds": 0.1098157,
+          "cumulative_seconds": 1.5293886
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\style_render.py",
+          "line": 625,
+          "function": "_translate_body",
+          "calls": 16,
+          "self_seconds": 0.0647183,
+          "cumulative_seconds": 1.4887031000000002
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\core\\dtypes\\missing.py",
+          "line": 97,
+          "function": "isna",
+          "calls": 1511842,
+          "self_seconds": 0.5745911,
+          "cumulative_seconds": 1.4607665
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\streamlit\\elements\\pyplot.py",
+          "line": 82,
+          "function": "pyplot",
+          "calls": 1,
+          "self_seconds": 9.14e-05,
+          "cumulative_seconds": 1.3717046000000002
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\streamlit\\elements\\pyplot.py",
+          "line": 238,
+          "function": "marshall",
+          "calls": 1,
+          "self_seconds": 9.06e-05,
+          "cumulative_seconds": 1.3708404
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\core\\indexing.py",
+          "line": 917,
+          "function": "__setitem__",
+          "calls": 179,
+          "self_seconds": 0.0028031,
+          "cumulative_seconds": 1.3584186
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\core\\indexing.py",
+          "line": 1889,
+          "function": "_setitem_with_indexer",
+          "calls": 179,
+          "self_seconds": 0.0018021,
+          "cumulative_seconds": 1.3376055
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\core\\indexing.py",
+          "line": 1957,
+          "function": "_setitem_with_indexer_split_path",
+          "calls": 179,
+          "self_seconds": 0.0040628,
+          "cumulative_seconds": 1.3331486000000001
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\core\\internals\\managers.py",
+          "line": 399,
+          "function": "apply",
+          "calls": 907,
+          "self_seconds": 0.0110442,
+          "cumulative_seconds": 1.1540754
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\matplotlib\\figure.py",
+          "line": 3360,
+          "function": "savefig",
+          "calls": 1,
+          "self_seconds": 0.0010536,
+          "cumulative_seconds": 1.1445197
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\matplotlib\\backend_bases.py",
+          "line": 2155,
+          "function": "print_figure",
+          "calls": 1,
+          "self_seconds": 0.0001628,
+          "cumulative_seconds": 1.1433699000000002
+        },
+        {
+          "file": "prof-build-M2\\src\\dashboard_workflow.py",
+          "line": 26,
+          "function": "analyze",
+          "calls": 1,
+          "self_seconds": 0.000687,
+          "cumulative_seconds": 1.0508969000000001
+        },
+        {
+          "file": "prof-build-M2\\src\\calculate_summaries.py",
+          "line": 42,
+          "function": "calculate_summaries",
+          "calls": 1,
+          "self_seconds": 0.0026757,
+          "cumulative_seconds": 1.0501325000000001
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\style_render.py",
+          "line": 285,
+          "function": "_translate",
+          "calls": 16,
+          "self_seconds": 0.0016556000000000001,
+          "cumulative_seconds": 1.0259673
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\style_render.py",
+          "line": 1717,
+          "function": "_element",
+          "calls": 1176450,
+          "self_seconds": 1.0058346,
+          "cumulative_seconds": 1.0058346
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\core\\indexing.py",
+          "line": 2122,
+          "function": "_setitem_single_column",
+          "calls": 181,
+          "self_seconds": 0.003752,
+          "cumulative_seconds": 0.8956335000000001
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\matplotlib\\artist.py",
+          "line": 92,
+          "function": "draw_wrapper",
+          "calls": 2,
+          "self_seconds": 2.37e-05,
+          "cumulative_seconds": 0.8818792000000001
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\matplotlib\\artist.py",
+          "line": 53,
+          "function": "draw_wrapper",
+          "calls": 1218,
+          "self_seconds": 0.0040883000000000004,
+          "cumulative_seconds": 0.8818555
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\matplotlib\\figure.py",
+          "line": 3262,
+          "function": "draw",
+          "calls": 2,
+          "self_seconds": 0.0001609,
+          "cumulative_seconds": 0.8818101
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\core\\dtypes\\missing.py",
+          "line": 180,
+          "function": "_isna",
+          "calls": 1511842,
+          "self_seconds": 0.8022207,
+          "cumulative_seconds": 0.8719084
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\core\\internals\\managers.py",
+          "line": 1512,
+          "function": "column_setitem",
+          "calls": 181,
+          "self_seconds": 0.0029212,
+          "cumulative_seconds": 0.8345739000000001
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\core\\internals\\managers.py",
+          "line": 552,
+          "function": "setitem",
+          "calls": 181,
+          "self_seconds": 0.0008153,
+          "cumulative_seconds": 0.799814
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\core\\internals\\blocks.py",
+          "line": 1631,
+          "function": "setitem",
+          "calls": 177,
+          "self_seconds": 0.0019374000000000001,
+          "cumulative_seconds": 0.7918912
+        },
+        {
+          "file": "prof-build-M2\\src\\dashboard_display.py",
+          "line": 126,
+          "function": "display_table",
+          "calls": 16,
+          "self_seconds": 0.0009113000000000001,
+          "cumulative_seconds": 0.7850146
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'match' of 're.Pattern' objects>",
+          "calls": 1179235,
+          "self_seconds": 0.7563189,
+          "cumulative_seconds": 0.7563189
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\streamlit\\elements\\lib\\pandas_styler_utils.py",
+          "line": 231,
+          "function": "_marshall_display_values",
+          "calls": 16,
+          "self_seconds": 0.013160100000000001,
+          "cumulative_seconds": 0.7230483000000001
+        },
+        {
+          "file": "prof-build-M2\\src\\dashboard_presentation.py",
+          "line": 187,
+          "function": "trend_figure",
+          "calls": 2,
+          "self_seconds": 0.010136500000000001,
+          "cumulative_seconds": 0.7138305
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\core\\series.py",
+          "line": 4506,
+          "function": "map",
+          "calls": 13,
+          "self_seconds": 0.0002156,
+          "cumulative_seconds": 0.7004034
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\core\\base.py",
+          "line": 996,
+          "function": "_map_values",
+          "calls": 13,
+          "self_seconds": 7.55e-05,
+          "cumulative_seconds": 0.6783914000000001
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\core\\arrays\\arrow\\array.py",
+          "line": 1819,
+          "function": "map",
+          "calls": 9,
+          "self_seconds": 6.24e-05,
+          "cumulative_seconds": 0.6760851
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\core\\arrays\\base.py",
+          "line": 2725,
+          "function": "map",
+          "calls": 9,
+          "self_seconds": 0.0011948,
+          "cumulative_seconds": 0.6758189
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'get' of 'dict' objects>",
+          "calls": 2421415,
+          "self_seconds": 0.6740041,
+          "cumulative_seconds": 0.6740041
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.isinstance>",
+          "calls": 2056547,
+          "self_seconds": 0.5325226000000001,
+          "cumulative_seconds": 0.5821838
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\style_render.py",
+          "line": 1885,
+          "function": "_default_formatter",
+          "calls": 786141,
+          "self_seconds": 0.5590809,
+          "cumulative_seconds": 0.5590809
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\core\\arrays\\arrow\\array.py",
+          "line": 2282,
+          "function": "__setitem__",
+          "calls": 354,
+          "self_seconds": 0.016928600000000002,
+          "cumulative_seconds": 0.5497089000000001
+        },
+        {
+          "file": "threading.py",
+          "line": 1030,
+          "function": "_bootstrap",
+          "calls": 39,
+          "self_seconds": 0.0004803,
+          "cumulative_seconds": 0.5391987
+        },
+        {
+          "file": "threading.py",
+          "line": 1065,
+          "function": "_bootstrap_inner",
+          "calls": 39,
+          "self_seconds": 0.0037696,
+          "cumulative_seconds": 0.5377426000000001
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\matplotlib\\backend_bases.py",
+          "line": 2146,
+          "function": "<lambda>",
+          "calls": 2,
+          "self_seconds": 2.15e-05,
+          "cumulative_seconds": 0.5098418
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\matplotlib\\backends\\backend_agg.py",
+          "line": 490,
+          "function": "print_png",
+          "calls": 2,
+          "self_seconds": 1.1400000000000001e-05,
+          "cumulative_seconds": 0.5098198
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\matplotlib\\backends\\backend_agg.py",
+          "line": 480,
+          "function": "_print_pil",
+          "calls": 2,
+          "self_seconds": 9.17e-05,
+          "cumulative_seconds": 0.5098084
+        }
+      ],
+      "profile_top_self": [
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\style_render.py",
+          "line": 765,
+          "function": "_generate_body_row",
+          "calls": 65927,
+          "self_seconds": 6.499905200000001,
+          "cumulative_seconds": 13.0235944
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method time.sleep>",
+          "calls": 3425,
+          "self_seconds": 6.0688386,
+          "cumulative_seconds": 118.24042030000001
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\core\\arrays\\arrow\\array.py",
+          "line": 875,
+          "function": "__iter__",
+          "calls": 1003162,
+          "self_seconds": 1.6263142000000002,
+          "cumulative_seconds": 1.6267125
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\style_render.py",
+          "line": 2019,
+          "function": "<lambda>",
+          "calls": 1110320,
+          "self_seconds": 1.1643701,
+          "cumulative_seconds": 4.8591902000000005
+        },
+        {
+          "file": "prof-build-M2\\src\\dashboard_display.py",
+          "line": 74,
+          "function": "number",
+          "calls": 384041,
+          "self_seconds": 1.0967247,
+          "cumulative_seconds": 1.9220676
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\style_render.py",
+          "line": 1717,
+          "function": "_element",
+          "calls": 1176450,
+          "self_seconds": 1.0058346,
+          "cumulative_seconds": 1.0058346
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\core\\dtypes\\missing.py",
+          "line": 180,
+          "function": "_isna",
+          "calls": 1511842,
+          "self_seconds": 0.8022207,
+          "cumulative_seconds": 0.8719084
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'match' of 're.Pattern' objects>",
+          "calls": 1179235,
+          "self_seconds": 0.7563189,
+          "cumulative_seconds": 0.7563189
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'get' of 'dict' objects>",
+          "calls": 2421415,
+          "self_seconds": 0.6740041,
+          "cumulative_seconds": 0.6740041
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\core\\dtypes\\missing.py",
+          "line": 97,
+          "function": "isna",
+          "calls": 1511842,
+          "self_seconds": 0.5745911,
+          "cumulative_seconds": 1.4607665
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\style_render.py",
+          "line": 1885,
+          "function": "_default_formatter",
+          "calls": 786141,
+          "self_seconds": 0.5590809,
+          "cumulative_seconds": 0.5590809
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.isinstance>",
+          "calls": 2056547,
+          "self_seconds": 0.5325226000000001,
+          "cumulative_seconds": 0.5821838
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method numpy.asarray>",
+          "calls": 10977,
+          "self_seconds": 0.44670420000000005,
+          "cumulative_seconds": 0.4743503
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'append' of 'list' objects>",
+          "calls": 1289769,
+          "self_seconds": 0.3043282,
+          "cumulative_seconds": 0.3043282
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'groups' of 're.Match' objects>",
+          "calls": 1110321,
+          "self_seconds": 0.3039924,
+          "cumulative_seconds": 0.3039924
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.round>",
+          "calls": 324642,
+          "self_seconds": 0.2578568,
+          "cumulative_seconds": 0.2578568
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\streamlit\\testing\\v1\\local_script_runner.py",
+          "line": 192,
+          "function": "<genexpr>",
+          "calls": 991808,
+          "self_seconds": 0.21115620000000002,
+          "cumulative_seconds": 0.21115620000000002
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\streamlit\\testing\\v1\\local_script_runner.py",
+          "line": 191,
+          "function": "script_stopped",
+          "calls": 3425,
+          "self_seconds": 0.2050989,
+          "cumulative_seconds": 0.41620300000000005
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\style_render.py",
+          "line": 671,
+          "function": "_check_trim",
+          "calls": 1176418,
+          "self_seconds": 0.19527640000000002,
+          "cumulative_seconds": 0.19527640000000002
+        },
+        {
+          "file": "prof-build-M2\\src\\dashboard_display.py",
+          "line": 109,
+          "function": "<lambda>",
+          "calls": 382185,
+          "self_seconds": 0.1814118,
+          "cumulative_seconds": 2.1297272
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\core\\construction.py",
+          "line": 76,
+          "function": "array",
+          "calls": 177,
+          "self_seconds": 0.1634043,
+          "cumulative_seconds": 0.17977520000000002
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pyarrow\\compute.py",
+          "line": 468,
+          "function": "take",
+          "calls": 2063,
+          "self_seconds": 0.1363906,
+          "cumulative_seconds": 0.1377327
+        },
+        {
+          "file": "prof-build-M2\\src\\contracts.py",
+          "line": 96,
+          "function": "period_start",
+          "calls": 29542,
+          "self_seconds": 0.110589,
+          "cumulative_seconds": 0.22158380000000003
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\streamlit\\elements\\lib\\pandas_styler_utils.py",
+          "line": 254,
+          "function": "_use_display_values",
+          "calls": 16,
+          "self_seconds": 0.1098157,
+          "cumulative_seconds": 1.5293886
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\core\\arrays\\arrow\\array.py",
+          "line": 626,
+          "function": "_box_pa_array",
+          "calls": 439,
+          "self_seconds": 0.1068931,
+          "cumulative_seconds": 0.15082
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method numpy.array>",
+          "calls": 5692,
+          "self_seconds": 0.0982351,
+          "cumulative_seconds": 0.148565
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pyarrow\\compute.py",
+          "line": 247,
+          "function": "wrapper",
+          "calls": 636,
+          "self_seconds": 0.0878647,
+          "cumulative_seconds": 0.0884005
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\core\\arrays\\string_arrow.py",
+          "line": 195,
+          "function": "_from_sequence",
+          "calls": 624,
+          "self_seconds": 0.08616610000000001,
+          "cumulative_seconds": 0.1111584
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.len>",
+          "calls": 415786,
+          "self_seconds": 0.07946940000000001,
+          "cumulative_seconds": 0.0917998
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method math.isfinite>",
+          "calls": 386213,
+          "self_seconds": 0.07746310000000001,
+          "cumulative_seconds": 0.07746310000000001
+        },
+        {
+          "file": "__init__.py",
+          "line": 453,
+          "function": "_make",
+          "calls": 74343,
+          "self_seconds": 0.072934,
+          "cumulative_seconds": 0.11496260000000001
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'rstrip' of 'str' objects>",
+          "calls": 256818,
+          "self_seconds": 0.07174320000000001,
+          "cumulative_seconds": 0.07174320000000001
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\style_render.py",
+          "line": 625,
+          "function": "_translate_body",
+          "calls": 16,
+          "self_seconds": 0.0647183,
+          "cumulative_seconds": 1.4887031000000002
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\style_render.py",
+          "line": 147,
+          "function": "<lambda>",
+          "calls": 65927,
+          "self_seconds": 0.0560538,
+          "cumulative_seconds": 0.0560538
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\core\\arrays\\arrow\\array.py",
+          "line": 778,
+          "function": "__getitem__",
+          "calls": 5902,
+          "self_seconds": 0.054777000000000006,
+          "cumulative_seconds": 0.1320715
+        }
+      ],
+      "apptest_wall_seconds": 29.481842100038193,
+      "rows": 29542
+    },
+    {
+      "label": "warm-broad-export-cprofile",
+      "profiled": true,
+      "main_seconds": 59.56984959996771,
+      "timers": {
+        "workflow.validate_inputs": {
+          "calls": 2,
+          "inclusive_seconds": 0.402720500016585,
+          "self_seconds": 0.402720500016585
+        },
+        "workflow.matches": {
+          "calls": 2,
+          "inclusive_seconds": 0.40668570005800575,
+          "self_seconds": 0.003965200041420758
+        },
+        "app.display_table": {
+          "calls": 16,
+          "inclusive_seconds": 0.5194096000632271,
+          "self_seconds": 0.5194096000632271
+        },
+        "styler._translate": {
+          "calls": 16,
+          "inclusive_seconds": 16.23450489982497,
+          "self_seconds": 16.23450489982497
+        },
+        "streamlit.dataframe": {
+          "calls": 16,
+          "inclusive_seconds": 22.86476599983871,
+          "self_seconds": 6.63026110001374
+        },
+        "app.companion": {
+          "calls": 16,
+          "inclusive_seconds": 0.01702179980929941,
+          "self_seconds": 0.01702179980929941
+        },
+        "app.table": {
+          "calls": 16,
+          "inclusive_seconds": 23.55013800004963,
+          "self_seconds": 0.14894060033839196
+        },
+        "app.raw_table": {
+          "calls": 5,
+          "inclusive_seconds": 11.013321700156666,
+          "self_seconds": 0.0037180001381784678
+        },
+        "app.trend_figure": {
+          "calls": 2,
+          "inclusive_seconds": 0.7647403000155464,
+          "self_seconds": 0.7647403000155464
+        },
+        "streamlit.plotly_chart": {
+          "calls": 2,
+          "inclusive_seconds": 0.0751282999990508,
+          "self_seconds": 0.0751282999990508
+        },
+        "app.provider_table": {
+          "calls": 2,
+          "inclusive_seconds": 22.247218300006352,
+          "self_seconds": 0.12384000001475215
+        },
+        "app.fee_distribution_figures": {
+          "calls": 1,
+          "inclusive_seconds": 0.32422850001603365,
+          "self_seconds": 0.32422850001603365
+        },
+        "streamlit.pyplot": {
+          "calls": 1,
+          "inclusive_seconds": 1.4996470999903977,
+          "self_seconds": 1.4996470999903977
+        },
+        "app.show_results": {
+          "calls": 1,
+          "inclusive_seconds": 27.41542189999018,
+          "self_seconds": 1.0739816997665912
+        },
+        "html.header_html": {
+          "calls": 1,
+          "inclusive_seconds": 0.00042289996054023504,
+          "self_seconds": 0.00042289996054023504
+        },
+        "pandas.to_html": {
+          "calls": 12,
+          "inclusive_seconds": 27.516624800045975,
+          "self_seconds": 27.516624800045975
+        },
+        "html.formatted_table": {
+          "calls": 12,
+          "inclusive_seconds": 27.732471899827942,
+          "self_seconds": 0.2158470997819677
+        },
+        "html.make_figures": {
+          "calls": 1,
+          "inclusive_seconds": 0.22334600007161498,
+          "self_seconds": 0.22334600007161498
+        },
+        "html.figure_html": {
+          "calls": 2,
+          "inclusive_seconds": 2.2480845999671146,
+          "self_seconds": 2.2480845999671146
+        },
+        "html.fee_distribution_figures": {
+          "calls": 1,
+          "inclusive_seconds": 0.3433987000025809,
+          "self_seconds": 0.3433987000025809
+        },
+        "html.export_briefing": {
+          "calls": 1,
+          "inclusive_seconds": 31.487399099976756,
+          "self_seconds": 0.9396750001469627
+        }
+      },
+      "tables": [
+        {
+          "name": "Corridor comparison",
+          "rows": 42,
+          "columns": 6,
+          "seconds": 0.03611450002063066
+        },
+        {
+          "name": "Score contributions",
+          "rows": 84,
+          "columns": 5,
+          "seconds": 0.0368159000063315
+        },
+        {
+          "name": "Corridor calculated fields",
+          "rows": 42,
+          "columns": 21,
+          "seconds": 0.0842568000080064
+        },
+        {
+          "name": "Usable-cost coverage",
+          "rows": 1554,
+          "columns": 8,
+          "seconds": 0.29219910001847893
+        },
+        {
+          "name": "Quarterly values and gaps",
+          "rows": 1596,
+          "columns": 9,
+          "seconds": 0.34821650001686066
+        },
+        {
+          "name": "Quarterly calculated fields",
+          "rows": 1554,
+          "columns": 11,
+          "seconds": 0.41044850007165223
+        },
+        {
+          "name": "Channel comparison",
+          "rows": 134,
+          "columns": 7,
+          "seconds": 0.05489770008716732
+        },
+        {
+          "name": "Channel median differences",
+          "rows": 42,
+          "columns": 9,
+          "seconds": 0.04314249998424202
+        },
+        {
+          "name": "Channel quarterly details",
+          "rows": 37,
+          "columns": 4,
+          "seconds": 0.025641099899075925
+        },
+        {
+          "name": "Channel provider evidence",
+          "rows": 816,
+          "columns": 18,
+          "seconds": 0.3922600999940187
+        },
+        {
+          "name": "Channel provider evidence technical values",
+          "rows": 816,
+          "columns": 17,
+          "seconds": 0.4835222999099642
+        },
+        {
+          "name": "Transfer fee medians",
+          "rows": 42,
+          "columns": 7,
+          "seconds": 0.03538070002105087
+        },
+        {
+          "name": "Exchange-rate margin medians",
+          "rows": 42,
+          "columns": 7,
+          "seconds": 0.030463899951428175
+        },
+        {
+          "name": "Visible-fee distribution",
+          "rows": 42,
+          "columns": 7,
+          "seconds": 0.03096430003643036
+        },
+        {
+          "name": "Provider evidence",
+          "rows": 29542,
+          "columns": 18,
+          "seconds": 11.251253900001757
+        },
+        {
+          "name": "Provider evidence technical values",
+          "rows": 29542,
+          "columns": 17,
+          "seconds": 9.994560200022534
+        }
+      ],
+      "profile_top_cumulative": [
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method time.sleep>",
+          "calls": 6442,
+          "self_seconds": 7.7395016000000005,
+          "cumulative_seconds": 271.207583
+        },
+        {
+          "file": "prof-build-M2\\streamlit_app.py",
+          "line": 369,
+          "function": "main",
+          "calls": 2,
+          "self_seconds": 0.0005831,
+          "cumulative_seconds": 59.567360300000004
+        },
+        {
+          "file": "verification\\r7\\profile_broad.py",
+          "line": 44,
+          "function": "call",
+          "calls": 128,
+          "self_seconds": 0.0241693,
+          "cumulative_seconds": 59.30960760000001
+        },
+        {
+          "file": "prof-build-M2\\src\\dashboard_workflow.py",
+          "line": 55,
+          "function": "export",
+          "calls": 1,
+          "self_seconds": 2.0300000000000002e-05,
+          "cumulative_seconds": 31.6771965
+        },
+        {
+          "file": "verification\\r7\\profile_broad.py",
+          "line": 68,
+          "function": "<lambda>",
+          "calls": 1,
+          "self_seconds": 0.003517,
+          "cumulative_seconds": 31.487377000000002
+        },
+        {
+          "file": "prof-build-M2\\src\\rendering.py",
+          "line": 165,
+          "function": "body_sections",
+          "calls": 1,
+          "self_seconds": 0.0019031,
+          "cumulative_seconds": 31.345819100000003
+        },
+        {
+          "file": "prof-build-M2\\src\\rendering.py",
+          "line": 116,
+          "function": "formatted_table",
+          "calls": 12,
+          "self_seconds": 0.021126600000000002,
+          "cumulative_seconds": 27.7286685
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\core\\frame.py",
+          "line": 3324,
+          "function": "to_html",
+          "calls": 12,
+          "self_seconds": 0.0272843,
+          "cumulative_seconds": 27.516193100000002
+        },
+        {
+          "file": "prof-build-M2\\streamlit_app.py",
+          "line": 165,
+          "function": "show_results",
+          "calls": 1,
+          "self_seconds": 0.0055887,
+          "cumulative_seconds": 27.4143951
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\html.py",
+          "line": 94,
+          "function": "render",
+          "calls": 12,
+          "self_seconds": 0.0001037,
+          "cumulative_seconds": 27.2875534
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\html.py",
+          "line": 423,
+          "function": "_write_body",
+          "calls": 12,
+          "self_seconds": 0.00022850000000000002,
+          "cumulative_seconds": 27.2662288
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\streamlit\\runtime\\metrics_util.py",
+          "line": 681,
+          "function": "wrapped_func",
+          "calls": 570,
+          "self_seconds": 0.0075171000000000005,
+          "cumulative_seconds": 24.6712378
+        },
+        {
+          "file": "prof-build-M2\\streamlit_app.py",
+          "line": 35,
+          "function": "table",
+          "calls": 16,
+          "self_seconds": 0.0004974000000000001,
+          "cumulative_seconds": 23.4063908
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\streamlit\\elements\\lib\\pandas_styler_utils.py",
+          "line": 33,
+          "function": "marshall_styler",
+          "calls": 16,
+          "self_seconds": 0.0011833,
+          "cumulative_seconds": 22.388355
+        },
+        {
+          "file": "prof-build-M2\\streamlit_app.py",
+          "line": 148,
+          "function": "provider_table",
+          "calls": 2,
+          "self_seconds": 0.0008754,
+          "cumulative_seconds": 22.246678000000003
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\html.py",
+          "line": 210,
+          "function": "write_tr",
+          "calls": 33174,
+          "self_seconds": 0.6701858,
+          "cumulative_seconds": 17.4449192
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\printing.py",
+          "line": 174,
+          "function": "pprint_thing",
+          "calls": 1924803,
+          "self_seconds": 3.9847449000000004,
+          "cumulative_seconds": 16.5814989
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\html.py",
+          "line": 180,
+          "function": "write_td",
+          "calls": 713314,
+          "self_seconds": 0.415084,
+          "cumulative_seconds": 16.0021557
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\html.py",
+          "line": 183,
+          "function": "_write_cell",
+          "calls": 713432,
+          "self_seconds": 1.6130984000000002,
+          "cumulative_seconds": 15.5281675
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\style_render.py",
+          "line": 765,
+          "function": "_generate_body_row",
+          "calls": 65927,
+          "self_seconds": 6.0807753,
+          "cumulative_seconds": 12.4721319
+        },
+        {
+          "file": "prof-build-M2\\streamlit_app.py",
+          "line": 131,
+          "function": "raw_table",
+          "calls": 5,
+          "self_seconds": 0.0002507,
+          "cumulative_seconds": 11.013282
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\format.py",
+          "line": 1090,
+          "function": "format_array",
+          "calls": 222,
+          "self_seconds": 0.0119126,
+          "cumulative_seconds": 9.0898122
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\format.py",
+          "line": 1204,
+          "function": "get_result",
+          "calls": 222,
+          "self_seconds": 0.012146500000000001,
+          "cumulative_seconds": 9.076995100000001
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\html.py",
+          "line": 418,
+          "function": "_get_formatted_values",
+          "calls": 12,
+          "self_seconds": 0.000532,
+          "cumulative_seconds": 8.8338078
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\format.py",
+          "line": 751,
+          "function": "format_col",
+          "calls": 118,
+          "self_seconds": 0.0012415,
+          "cumulative_seconds": 8.831443400000001
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\html.py",
+          "line": 143,
+          "function": "write",
+          "calls": 779852,
+          "self_seconds": 0.9590559000000001,
+          "cumulative_seconds": 6.9347561
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\format.py",
+          "line": 1524,
+          "function": "_format_strings",
+          "calls": 78,
+          "self_seconds": 0.0006500000000000001,
+          "cumulative_seconds": 6.827678100000001
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\printing.py",
+          "line": 205,
+          "function": "as_escaped_string",
+          "calls": 1924761,
+          "self_seconds": 3.187284,
+          "cumulative_seconds": 6.5505282000000005
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.isinstance>",
+          "calls": 10364688,
+          "self_seconds": 3.28593,
+          "cumulative_seconds": 6.091710600000001
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\format.py",
+          "line": 1231,
+          "function": "_format",
+          "calls": 431645,
+          "self_seconds": 0.8969829,
+          "cumulative_seconds": 5.1164376
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\style_render.py",
+          "line": 2019,
+          "function": "<lambda>",
+          "calls": 1110320,
+          "self_seconds": 1.1444373,
+          "cumulative_seconds": 4.7860568
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\matplotlib\\figure.py",
+          "line": 3360,
+          "function": "savefig",
+          "calls": 3,
+          "self_seconds": 0.0013624000000000002,
+          "cumulative_seconds": 3.4913926
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\matplotlib\\backend_bases.py",
+          "line": 2155,
+          "function": "print_figure",
+          "calls": 3,
+          "self_seconds": 0.0003257,
+          "cumulative_seconds": 3.4899262
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\matplotlib\\artist.py",
+          "line": 92,
+          "function": "draw_wrapper",
+          "calls": 6,
+          "self_seconds": 4.2000000000000004e-05,
+          "cumulative_seconds": 3.0989238
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\matplotlib\\artist.py",
+          "line": 53,
+          "function": "draw_wrapper",
+          "calls": 3252,
+          "self_seconds": 0.0131248,
+          "cumulative_seconds": 3.0988818
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\matplotlib\\figure.py",
+          "line": 3262,
+          "function": "draw",
+          "calls": 6,
+          "self_seconds": 0.00046990000000000004,
+          "cumulative_seconds": 3.0987826000000003
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\core\\dtypes\\inference.py",
+          "line": 452,
+          "function": "is_sequence",
+          "calls": 1924810,
+          "self_seconds": 1.7343348,
+          "cumulative_seconds": 2.7755852
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\style_render.py",
+          "line": 625,
+          "function": "_translate_body",
+          "calls": 16,
+          "self_seconds": 0.0687099,
+          "cumulative_seconds": 2.7721826000000003
+        },
+        {
+          "file": "<frozen abc>",
+          "line": 117,
+          "function": "__instancecheck__",
+          "calls": 3868077,
+          "self_seconds": 1.3274048,
+          "cumulative_seconds": 2.7134938
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\streamlit\\elements\\arrow.py",
+          "line": 674,
+          "function": "dataframe",
+          "calls": 16,
+          "self_seconds": 0.0369016,
+          "cumulative_seconds": 2.2907984000000003
+        },
+        {
+          "file": "prof-build-M2\\src\\rendering.py",
+          "line": 109,
+          "function": "figure_html",
+          "calls": 2,
+          "self_seconds": 0.00023290000000000002,
+          "cumulative_seconds": 2.2480504000000003
+        },
+        {
+          "file": "prof-build-M2\\src\\dashboard_display.py",
+          "line": 109,
+          "function": "<lambda>",
+          "calls": 382311,
+          "self_seconds": 0.18200070000000002,
+          "cumulative_seconds": 2.1039941
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\core\\dtypes\\missing.py",
+          "line": 97,
+          "function": "isna",
+          "calls": 2036179,
+          "self_seconds": 0.7790159000000001,
+          "cumulative_seconds": 1.9538033000000001
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\matplotlib\\image.py",
+          "line": 115,
+          "function": "_draw_list_compositing_images",
+          "calls": 14,
+          "self_seconds": 0.0027458,
+          "cumulative_seconds": 1.913045
+        },
+        {
+          "file": "prof-build-M2\\src\\dashboard_display.py",
+          "line": 74,
+          "function": "number",
+          "calls": 384245,
+          "self_seconds": 1.0815934,
+          "cumulative_seconds": 1.9008947
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\format.py",
+          "line": 1208,
+          "function": "_format_strings",
+          "calls": 82,
+          "self_seconds": 0.1796484,
+          "cumulative_seconds": 1.8093014
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\matplotlib\\backend_bases.py",
+          "line": 2146,
+          "function": "<lambda>",
+          "calls": 6,
+          "self_seconds": 6.74e-05,
+          "cumulative_seconds": 1.628317
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\matplotlib\\backends\\backend_agg.py",
+          "line": 490,
+          "function": "print_png",
+          "calls": 6,
+          "self_seconds": 3.09e-05,
+          "cumulative_seconds": 1.6282481000000002
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\matplotlib\\backends\\backend_agg.py",
+          "line": 480,
+          "function": "_print_pil",
+          "calls": 6,
+          "self_seconds": 0.00017820000000000002,
+          "cumulative_seconds": 1.6282172000000001
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\core\\arrays\\arrow\\array.py",
+          "line": 875,
+          "function": "__iter__",
+          "calls": 970128,
+          "self_seconds": 1.6163181000000002,
+          "cumulative_seconds": 1.6168472
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\streamlit\\elements\\lib\\pandas_styler_utils.py",
+          "line": 254,
+          "function": "_use_display_values",
+          "calls": 16,
+          "self_seconds": 0.1215515,
+          "cumulative_seconds": 1.5109925000000002
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\streamlit\\elements\\pyplot.py",
+          "line": 82,
+          "function": "pyplot",
+          "calls": 1,
+          "self_seconds": 8.170000000000001e-05,
+          "cumulative_seconds": 1.4994261
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\streamlit\\elements\\pyplot.py",
+          "line": 238,
+          "function": "marshall",
+          "calls": 1,
+          "self_seconds": 5.7100000000000006e-05,
+          "cumulative_seconds": 1.4985549
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\matplotlib\\axes\\_base.py",
+          "line": 3307,
+          "function": "draw",
+          "calls": 8,
+          "self_seconds": 0.0004465,
+          "cumulative_seconds": 1.4613745
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\format.py",
+          "line": 895,
+          "function": "to_html",
+          "calls": 12,
+          "self_seconds": 0.0024055,
+          "cumulative_seconds": 1.4328952000000001
+        }
+      ],
+      "profile_top_self": [
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method time.sleep>",
+          "calls": 6442,
+          "self_seconds": 7.7395016000000005,
+          "cumulative_seconds": 271.207583
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\style_render.py",
+          "line": 765,
+          "function": "_generate_body_row",
+          "calls": 65927,
+          "self_seconds": 6.0807753,
+          "cumulative_seconds": 12.4721319
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\printing.py",
+          "line": 174,
+          "function": "pprint_thing",
+          "calls": 1924803,
+          "self_seconds": 3.9847449000000004,
+          "cumulative_seconds": 16.5814989
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.isinstance>",
+          "calls": 10364688,
+          "self_seconds": 3.28593,
+          "cumulative_seconds": 6.091710600000001
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\printing.py",
+          "line": 205,
+          "function": "as_escaped_string",
+          "calls": 1924761,
+          "self_seconds": 3.187284,
+          "cumulative_seconds": 6.5505282000000005
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\core\\dtypes\\inference.py",
+          "line": 452,
+          "function": "is_sequence",
+          "calls": 1924810,
+          "self_seconds": 1.7343348,
+          "cumulative_seconds": 2.7755852
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\core\\arrays\\arrow\\array.py",
+          "line": 875,
+          "function": "__iter__",
+          "calls": 970128,
+          "self_seconds": 1.6163181000000002,
+          "cumulative_seconds": 1.6168472
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\html.py",
+          "line": 183,
+          "function": "_write_cell",
+          "calls": 713432,
+          "self_seconds": 1.6130984000000002,
+          "cumulative_seconds": 15.5281675
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method _abc._abc_instancecheck>",
+          "calls": 3868077,
+          "self_seconds": 1.3905566,
+          "cumulative_seconds": 1.3922559
+        },
+        {
+          "file": "<frozen abc>",
+          "line": 117,
+          "function": "__instancecheck__",
+          "calls": 3868077,
+          "self_seconds": 1.3274048,
+          "cumulative_seconds": 2.7134938
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\style_render.py",
+          "line": 2019,
+          "function": "<lambda>",
+          "calls": 1110320,
+          "self_seconds": 1.1444373,
+          "cumulative_seconds": 4.7860568
+        },
+        {
+          "file": "prof-build-M2\\src\\dashboard_display.py",
+          "line": 74,
+          "function": "number",
+          "calls": 384245,
+          "self_seconds": 1.0815934,
+          "cumulative_seconds": 1.9008947
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\core\\dtypes\\missing.py",
+          "line": 180,
+          "function": "_isna",
+          "calls": 2036179,
+          "self_seconds": 1.0709374,
+          "cumulative_seconds": 1.1564726
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'replace' of 'str' objects>",
+          "calls": 4153328,
+          "self_seconds": 1.0053631,
+          "cumulative_seconds": 1.0053631
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\style_render.py",
+          "line": 1717,
+          "function": "_element",
+          "calls": 1176450,
+          "self_seconds": 0.9602431,
+          "cumulative_seconds": 0.9602431
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\html.py",
+          "line": 143,
+          "function": "write",
+          "calls": 779852,
+          "self_seconds": 0.9590559000000001,
+          "cumulative_seconds": 6.9347561
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\format.py",
+          "line": 1231,
+          "function": "_format",
+          "calls": 431645,
+          "self_seconds": 0.8969829,
+          "cumulative_seconds": 5.1164376
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'get' of 'dict' objects>",
+          "calls": 3168889,
+          "self_seconds": 0.7892534,
+          "cumulative_seconds": 0.7892534
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\core\\dtypes\\missing.py",
+          "line": 97,
+          "function": "isna",
+          "calls": 2036179,
+          "self_seconds": 0.7790159000000001,
+          "cumulative_seconds": 1.9538033000000001
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'match' of 're.Pattern' objects>",
+          "calls": 1182682,
+          "self_seconds": 0.6925422,
+          "cumulative_seconds": 0.6925422
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\html.py",
+          "line": 210,
+          "function": "write_tr",
+          "calls": 33174,
+          "self_seconds": 0.6701858,
+          "cumulative_seconds": 17.4449192
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.len>",
+          "calls": 3624978,
+          "self_seconds": 0.6291742,
+          "cumulative_seconds": 0.6737519000000001
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'append' of 'list' objects>",
+          "calls": 2610821,
+          "self_seconds": 0.6126439,
+          "cumulative_seconds": 0.6126439
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\style_render.py",
+          "line": 1885,
+          "function": "_default_formatter",
+          "calls": 786141,
+          "self_seconds": 0.5398008000000001,
+          "cumulative_seconds": 0.5398008000000001
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\streamlit\\testing\\v1\\local_script_runner.py",
+          "line": 192,
+          "function": "<genexpr>",
+          "calls": 2292448,
+          "self_seconds": 0.4946242,
+          "cumulative_seconds": 0.4946242
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\format.py",
+          "line": 1751,
+          "function": "<genexpr>",
+          "calls": 1205832,
+          "self_seconds": 0.4768661,
+          "cumulative_seconds": 1.005358
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\streamlit\\testing\\v1\\local_script_runner.py",
+          "line": 191,
+          "function": "script_stopped",
+          "calls": 6443,
+          "self_seconds": 0.46875560000000005,
+          "cumulative_seconds": 0.9633798
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.hasattr>",
+          "calls": 2010314,
+          "self_seconds": 0.46631920000000004,
+          "cumulative_seconds": 0.47188990000000003
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method numpy.asarray>",
+          "calls": 24406,
+          "self_seconds": 0.4455007,
+          "cumulative_seconds": 0.5151062000000001
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.iter>",
+          "calls": 1945441,
+          "self_seconds": 0.4298773,
+          "cumulative_seconds": 0.430057
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\html.py",
+          "line": 180,
+          "function": "write_td",
+          "calls": 713314,
+          "self_seconds": 0.415084,
+          "cumulative_seconds": 16.0021557
+        },
+        {
+          "file": "prof-build-M2\\.venv\\Lib\\site-packages\\pandas\\io\\formats\\printing.py",
+          "line": 525,
+          "function": "len",
+          "calls": 1268214,
+          "self_seconds": 0.3619971,
+          "cumulative_seconds": 0.5386574000000001
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'groups' of 're.Match' objects>",
+          "calls": 1110321,
+          "self_seconds": 0.2798868,
+          "cumulative_seconds": 0.2798868
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.round>",
+          "calls": 327483,
+          "self_seconds": 0.25785840000000004,
+          "cumulative_seconds": 0.25785840000000004
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'strip' of 'str' objects>",
+          "calls": 714206,
+          "self_seconds": 0.2167774,
+          "cumulative_seconds": 0.2167774
+        }
+      ],
+      "apptest_wall_seconds": 59.816366599989124,
+      "rows": 29542
+    }
+  ],
+  "result_frames_unchanged": true,
+  "result_deep_bytes": {
+    "corridor_summary": 11650,
+    "period_summary": 236059,
+    "channel_summary": 21069,
+    "provider_details": 6802350,
+    "fee_summary": 5050,
+    "fx_margin_summary": 5050
+  },
+  "notes": "Timers are inclusive and must not be summed across nesting. cProfile adds overhead; ordinary runs supply latency. Cold session does not flush OS caches. No browser/network latency measurement."
+}

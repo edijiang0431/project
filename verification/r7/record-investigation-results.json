@@ -1,0 +1,3418 @@
+{
+  "commit": "99e4d05a2ce3fd5465c067d28ac2609352f4cf3a",
+  "prepared_sha256": "fe8d6f2921450494ca27ff9503e50e1d24f53934af1bc4bddb02566bac205910",
+  "nepal_stored": {
+    "id": "928234770",
+    "period": "2023_2Q",
+    "source_code": "USA",
+    "source_name": "United States",
+    "source_region": "..",
+    "source_income": "High income",
+    "source_lending": "..",
+    "source_g8g20": "G8/G20",
+    "destination_code": "NPL",
+    "destination_name": "Nepal",
+    "destination_region": "South Asia",
+    "destination_income": "Lower middle income",
+    "destination_lending": "IDA",
+    "destination_g8g20": "..",
+    "firm": "Western Union",
+    "firm_type": "Money Transfer Operator",
+    "payment_instrument": "Cash",
+    "access_point": "Agent",
+    "speed_actual": "Less than one hour",
+    "cc1_lcu_amount": 200.0,
+    "cc1_denomination_amount": 200.0,
+    "cc1_lcu_code": "USD",
+    "cc1_lcu_fee": 193.22,
+    "cc1_lcu_fx_rate": 126.3109,
+    "cc1_fx_margin": 3.72,
+    "cc1_total_cost_pct": 100.33,
+    "cc2_lcu_amount": 500.0,
+    "cc2_denomination_amount": 500.0,
+    "cc2_lcu_code": "USD",
+    "cc2_lcu_fee": 8.0,
+    "cc2_lcu_fx_rate": 126.3109,
+    "cc2_fx_margin": 3.72,
+    "cc2_total_cost_pct": 5.32,
+    "inter_lcu_bank_fx": 131.185,
+    "transparent": "yes",
+    "standard_note": null,
+    "note2": null,
+    "receiving_network_coverage": "High",
+    "pickup_location": null,
+    "pickup_method": "Cash",
+    "date": "2023-05-11 00:00:00",
+    "corridor": "USANPL",
+    "period_start": "2023-04-01 00:00:00",
+    "corridor_label": "United States to Nepal"
+  },
+  "nepal_results": {
+    "200": {
+      "corridor_summary": [
+        {
+          "source_code": "USA",
+          "destination_code": "NPL",
+          "sending_country": "United States",
+          "receiving_country": "Nepal",
+          "median_total_cost": 4.23,
+          "observations": 31,
+          "total_quotes": 31,
+          "non_transparent_quotes": 0,
+          "non_transparent_quote_share": 0.0,
+          "relevance_rating": NaN,
+          "relevance_rationale": null,
+          "relevance_evidence_source": null,
+          "relevance_evidence_date": "NaT",
+          "cost_normalized": 0.04692454026632848,
+          "transparency_normalized": 0.0,
+          "relevance_normalized": NaN,
+          "cost_weight": 0.6666666666666666,
+          "transparency_weight": 0.3333333333333333,
+          "relevance_weight": 0.0,
+          "campaign_priority_score": 0.031283026844218985,
+          "unscored_reasons": []
+        }
+      ],
+      "period_summary": [
+        {
+          "source_code": "USA",
+          "destination_code": "NPL",
+          "sending_country": "United States",
+          "receiving_country": "Nepal",
+          "reporting_period": "2023_2Q",
+          "period_start": "2023-04-01 00:00:00",
+          "median_total_cost": 4.23,
+          "observations": 31,
+          "total_quotes": 31,
+          "non_transparent_quotes": 0,
+          "non_transparent_quote_share": 0.0
+        }
+      ],
+      "channel_summary": [
+        {
+          "source_code": "USA",
+          "destination_code": "NPL",
+          "sending_country": "United States",
+          "receiving_country": "Nepal",
+          "channel_category": "Internet-only",
+          "median_total_cost": 4.02,
+          "observations": 23,
+          "total_quotes": 23,
+          "non_transparent_quotes": 0,
+          "non_transparent_quote_share": 0.0
+        },
+        {
+          "source_code": "USA",
+          "destination_code": "NPL",
+          "sending_country": "United States",
+          "receiving_country": "Nepal",
+          "channel_category": "Counter-only",
+          "median_total_cost": 5.615,
+          "observations": 8,
+          "total_quotes": 8,
+          "non_transparent_quotes": 0,
+          "non_transparent_quote_share": 0.0
+        }
+      ],
+      "fee_summary": [
+        {
+          "source_code": "USA",
+          "destination_code": "NPL",
+          "sending_country": "United States",
+          "receiving_country": "Nepal",
+          "fee_currency": "USD",
+          "median_transfer_fee": 5.0,
+          "fee_observations": 31
+        }
+      ],
+      "fx_margin_summary": [
+        {
+          "source_code": "USA",
+          "destination_code": "NPL",
+          "sending_country": "United States",
+          "receiving_country": "Nepal",
+          "fee_currency": "USD",
+          "median_exchange_margin": 1.6,
+          "fx_margin_observations": 31
+        }
+      ],
+      "quote_breakdown": [
+        {
+          "source_code": "USA",
+          "destination_code": "NPL",
+          "sending_country": "United States",
+          "receiving_country": "Nepal",
+          "service_id": "928234770",
+          "provider": "Western Union",
+          "reporting_period": "2023_2Q",
+          "collection_date": "2023-05-11 00:00:00",
+          "access_point": "Agent",
+          "channel_category": "Counter-only",
+          "pickup_method": "Cash",
+          "transparent": "yes",
+          "transfer_amount_usd": 200,
+          "transfer_fee": 193.22,
+          "fee_currency": "USD",
+          "exchange_rate_margin": 3.72,
+          "total_cost_pct": 100.33,
+          "transfer_fee_usd": 193.22,
+          "fx_margin_usd": 7.44,
+          "component_total_usd": 200.66,
+          "published_total_usd": 200.66,
+          "component_minus_published_usd": 0.0,
+          "breakdown_status": "Available"
+        }
+      ]
+    },
+    "500": {
+      "corridor_summary": [
+        {
+          "source_code": "USA",
+          "destination_code": "NPL",
+          "sending_country": "United States",
+          "receiving_country": "Nepal",
+          "median_total_cost": 2.9400000000000004,
+          "observations": 30,
+          "total_quotes": 31,
+          "non_transparent_quotes": 0,
+          "non_transparent_quote_share": 0.0,
+          "relevance_rating": NaN,
+          "relevance_rationale": null,
+          "relevance_evidence_source": null,
+          "relevance_evidence_date": "NaT",
+          "cost_normalized": 0.07587768969422425,
+          "transparency_normalized": 0.0,
+          "relevance_normalized": NaN,
+          "cost_weight": 0.6666666666666666,
+          "transparency_weight": 0.3333333333333333,
+          "relevance_weight": 0.0,
+          "campaign_priority_score": 0.05058512646281616,
+          "unscored_reasons": []
+        }
+      ],
+      "period_summary": [
+        {
+          "source_code": "USA",
+          "destination_code": "NPL",
+          "sending_country": "United States",
+          "receiving_country": "Nepal",
+          "reporting_period": "2023_2Q",
+          "period_start": "2023-04-01 00:00:00",
+          "median_total_cost": 2.9400000000000004,
+          "observations": 30,
+          "total_quotes": 31,
+          "non_transparent_quotes": 0,
+          "non_transparent_quote_share": 0.0
+        }
+      ],
+      "channel_summary": [
+        {
+          "source_code": "USA",
+          "destination_code": "NPL",
+          "sending_country": "United States",
+          "receiving_country": "Nepal",
+          "channel_category": "Internet-only",
+          "median_total_cost": 2.92,
+          "observations": 23,
+          "total_quotes": 23,
+          "non_transparent_quotes": 0,
+          "non_transparent_quote_share": 0.0
+        },
+        {
+          "source_code": "USA",
+          "destination_code": "NPL",
+          "sending_country": "United States",
+          "receiving_country": "Nepal",
+          "channel_category": "Counter-only",
+          "median_total_cost": 2.95,
+          "observations": 7,
+          "total_quotes": 8,
+          "non_transparent_quotes": 0,
+          "non_transparent_quote_share": 0.0
+        }
+      ],
+      "fee_summary": [
+        {
+          "source_code": "USA",
+          "destination_code": "NPL",
+          "sending_country": "United States",
+          "receiving_country": "Nepal",
+          "fee_currency": "USD",
+          "median_transfer_fee": 7.995,
+          "fee_observations": 30
+        }
+      ],
+      "fx_margin_summary": [
+        {
+          "source_code": "USA",
+          "destination_code": "NPL",
+          "sending_country": "United States",
+          "receiving_country": "Nepal",
+          "fee_currency": "USD",
+          "median_exchange_margin": 1.565,
+          "fx_margin_observations": 30
+        }
+      ],
+      "quote_breakdown": [
+        {
+          "source_code": "USA",
+          "destination_code": "NPL",
+          "sending_country": "United States",
+          "receiving_country": "Nepal",
+          "service_id": "928234770",
+          "provider": "Western Union",
+          "reporting_period": "2023_2Q",
+          "collection_date": "2023-05-11 00:00:00",
+          "access_point": "Agent",
+          "channel_category": "Counter-only",
+          "pickup_method": "Cash",
+          "transparent": "yes",
+          "transfer_amount_usd": 500,
+          "transfer_fee": 8.0,
+          "fee_currency": "USD",
+          "exchange_rate_margin": 3.72,
+          "total_cost_pct": 5.32,
+          "transfer_fee_usd": 8.0,
+          "fx_margin_usd": 18.6,
+          "component_total_usd": 26.6,
+          "published_total_usd": 26.6,
+          "component_minus_published_usd": 0.0,
+          "breakdown_status": "Available"
+        }
+      ]
+    }
+  },
+  "caution_option_counts": {
+    "200": {
+      "cost_exceeds_principal": [
+        {
+          "id": "928234770",
+          "period": "2023_2Q",
+          "destination_code": "NPL",
+          "cc1_total_cost_pct": 100.33
+        }
+      ],
+      "reviewed_register": [
+        {
+          "id": "928234770",
+          "period": "2023_2Q",
+          "destination_code": "NPL",
+          "cc1_total_cost_pct": 100.33
+        }
+      ]
+    },
+    "500": {
+      "cost_exceeds_principal": [],
+      "reviewed_register": []
+    }
+  },
+  "existing_boxplot_rule_probe": [
+    {
+      "selection": "nepal",
+      "amount": 200,
+      "count": 1,
+      "groups": [
+        {
+          "group": [
+            "Nepal",
+            "USD"
+          ],
+          "count": 31,
+          "q1": 3.6950000000000003,
+          "q3": 7.995,
+          "iqr": 4.3,
+          "whislo": 0.0,
+          "whishi": 13.19
+        }
+      ],
+      "flags": [
+        {
+          "service_id": "928234770",
+          "receiving_country": "Nepal",
+          "reporting_period": "2023_2Q",
+          "transfer_fee": 193.22,
+          "fee_currency": "USD",
+          "total_cost_pct": 100.33
+        }
+      ]
+    },
+    {
+      "selection": "nepal",
+      "amount": 500,
+      "count": 2,
+      "groups": [
+        {
+          "group": [
+            "Nepal",
+            "USD"
+          ],
+          "count": 30,
+          "q1": 4.99,
+          "q3": 10.875,
+          "iqr": 5.885,
+          "whislo": 0.0,
+          "whishi": 19.0
+        }
+      ],
+      "flags": [
+        {
+          "service_id": "928235981",
+          "receiving_country": "Nepal",
+          "reporting_period": "2023_2Q",
+          "transfer_fee": 22.49,
+          "fee_currency": "USD",
+          "total_cost_pct": 5.73
+        },
+        {
+          "service_id": "928230258",
+          "receiving_country": "Nepal",
+          "reporting_period": "2023_2Q",
+          "transfer_fee": 28.61,
+          "fee_currency": "USD",
+          "total_cost_pct": 5.72
+        }
+      ]
+    },
+    {
+      "selection": "mexico-normal-for-fee-probe",
+      "amount": 200,
+      "count": 3,
+      "groups": [
+        {
+          "group": [
+            "Mexico",
+            "USD"
+          ],
+          "count": 46,
+          "q1": 3.99,
+          "q3": 7.7425,
+          "iqr": 3.7524999999999995,
+          "whislo": 0.0,
+          "whishi": 11.99
+        }
+      ],
+      "flags": [
+        {
+          "service_id": "1212256077",
+          "receiving_country": "Mexico",
+          "reporting_period": "2025_3Q",
+          "transfer_fee": 35.0,
+          "fee_currency": "USD",
+          "total_cost_pct": 17.5
+        },
+        {
+          "service_id": "1212255853",
+          "receiving_country": "Mexico",
+          "reporting_period": "2025_3Q",
+          "transfer_fee": 14.0,
+          "fee_currency": "USD",
+          "total_cost_pct": 10.13
+        },
+        {
+          "service_id": "1212255225",
+          "receiving_country": "Mexico",
+          "reporting_period": "2025_3Q",
+          "transfer_fee": 14.38,
+          "fee_currency": "USD",
+          "total_cost_pct": 7.22
+        }
+      ]
+    },
+    {
+      "selection": "mexico-normal-for-fee-probe",
+      "amount": 500,
+      "count": 2,
+      "groups": [
+        {
+          "group": [
+            "Mexico",
+            "USD"
+          ],
+          "count": 45,
+          "q1": 3.99,
+          "q3": 14.0,
+          "iqr": 10.01,
+          "whislo": 0.0,
+          "whishi": 24.69
+        }
+      ],
+      "flags": [
+        {
+          "service_id": "1212256077",
+          "receiving_country": "Mexico",
+          "reporting_period": "2025_3Q",
+          "transfer_fee": 35.0,
+          "fee_currency": "USD",
+          "total_cost_pct": 7.0
+        },
+        {
+          "service_id": "1212255225",
+          "receiving_country": "Mexico",
+          "reporting_period": "2025_3Q",
+          "transfer_fee": 34.45,
+          "fee_currency": "USD",
+          "total_cost_pct": 6.92
+        }
+      ]
+    },
+    {
+      "selection": "brazil",
+      "amount": 200,
+      "count": 3,
+      "groups": [
+        {
+          "group": [
+            "Brazil",
+            "USD"
+          ],
+          "count": 32,
+          "q1": 2.99,
+          "q3": 5.99,
+          "iqr": 3.0,
+          "whislo": 0.0,
+          "whishi": 9.99
+        }
+      ],
+      "flags": [
+        {
+          "service_id": "1212255328",
+          "receiving_country": "Brazil",
+          "reporting_period": "2025_3Q",
+          "transfer_fee": 11.99,
+          "fee_currency": "USD",
+          "total_cost_pct": 11.11
+        },
+        {
+          "service_id": "1212255856",
+          "receiving_country": "Brazil",
+          "reporting_period": "2025_3Q",
+          "transfer_fee": 14.0,
+          "fee_currency": "USD",
+          "total_cost_pct": 12.74
+        },
+        {
+          "service_id": "1212255915",
+          "receiving_country": "Brazil",
+          "reporting_period": "2025_3Q",
+          "transfer_fee": 11.99,
+          "fee_currency": "USD",
+          "total_cost_pct": 12.84
+        }
+      ]
+    },
+    {
+      "selection": "brazil",
+      "amount": 500,
+      "count": 4,
+      "groups": [
+        {
+          "group": [
+            "Brazil",
+            "USD"
+          ],
+          "count": 32,
+          "q1": 3.99,
+          "q3": 8.99,
+          "iqr": 5.0,
+          "whislo": 0.0,
+          "whishi": 15.0
+        }
+      ],
+      "flags": [
+        {
+          "service_id": "1212255328",
+          "receiving_country": "Brazil",
+          "reporting_period": "2025_3Q",
+          "transfer_fee": 22.49,
+          "fee_currency": "USD",
+          "total_cost_pct": 9.61
+        },
+        {
+          "service_id": "1212255593",
+          "receiving_country": "Brazil",
+          "reporting_period": "2025_3Q",
+          "transfer_fee": 20.49,
+          "fee_currency": "USD",
+          "total_cost_pct": 5.93
+        },
+        {
+          "service_id": "1212255282",
+          "receiving_country": "Brazil",
+          "reporting_period": "2025_3Q",
+          "transfer_fee": 18.99,
+          "fee_currency": "USD",
+          "total_cost_pct": 6.61
+        },
+        {
+          "service_id": "1212255915",
+          "receiving_country": "Brazil",
+          "reporting_period": "2025_3Q",
+          "transfer_fee": 22.49,
+          "fee_currency": "USD",
+          "total_cost_pct": 11.34
+        }
+      ]
+    },
+    {
+      "selection": "all",
+      "amount": 200,
+      "count": 829,
+      "groups": [
+        {
+          "group": [
+            "Afghanistan",
+            "USD"
+          ],
+          "count": 234,
+          "q1": 5.0,
+          "q3": 10.0,
+          "iqr": 5.0,
+          "whislo": 0.0,
+          "whishi": 15.0
+        },
+        {
+          "group": [
+            "Armenia",
+            "USD"
+          ],
+          "count": 365,
+          "q1": 5.0,
+          "q3": 9.99,
+          "iqr": 4.99,
+          "whislo": 0.0,
+          "whishi": 15.99
+        },
+        {
+          "group": [
+            "Bangladesh",
+            "USD"
+          ],
+          "count": 636,
+          "q1": 3.0,
+          "q3": 7.36,
+          "iqr": 4.36,
+          "whislo": 0.0,
+          "whishi": 12.81
+        },
+        {
+          "group": [
+            "Brazil",
+            "USD"
+          ],
+          "count": 968,
+          "q1": 4.99,
+          "q3": 8.0,
+          "iqr": 3.01,
+          "whislo": 1.9,
+          "whishi": 12.06
+        },
+        {
+          "group": [
+            "Cabo Verde",
+            "USD"
+          ],
+          "count": 405,
+          "q1": 5.0,
+          "q3": 12.0,
+          "iqr": 7.0,
+          "whislo": 0.0,
+          "whishi": 15.0
+        },
+        {
+          "group": [
+            "China",
+            "USD"
+          ],
+          "count": 667,
+          "q1": 5.615,
+          "q3": 18.994999999999997,
+          "iqr": 13.379999999999997,
+          "whislo": 0.0,
+          "whishi": 35.0
+        },
+        {
+          "group": [
+            "Colombia",
+            "USD"
+          ],
+          "count": 1198,
+          "q1": 4.0,
+          "q3": 8.0,
+          "iqr": 4.0,
+          "whislo": 0.0,
+          "whishi": 14.0
+        },
+        {
+          "group": [
+            "Costa Rica",
+            "USD"
+          ],
+          "count": 700,
+          "q1": 5.0,
+          "q3": 9.99,
+          "iqr": 4.99,
+          "whislo": 0.0,
+          "whishi": 16.56
+        },
+        {
+          "group": [
+            "Cuba",
+            "USD"
+          ],
+          "count": 147,
+          "q1": 12.0,
+          "q3": 21.875,
+          "iqr": 9.875,
+          "whislo": 0.0,
+          "whishi": 36.0
+        },
+        {
+          "group": [
+            "Dominican Republic",
+            "USD"
+          ],
+          "count": 1010,
+          "q1": 5.0,
+          "q3": 10.0,
+          "iqr": 5.0,
+          "whislo": 0.0,
+          "whishi": 15.77
+        },
+        {
+          "group": [
+            "Ecuador",
+            "USD"
+          ],
+          "count": 992,
+          "q1": 5.99,
+          "q3": 9.99,
+          "iqr": 4.0,
+          "whislo": 0.0,
+          "whishi": 14.0
+        },
+        {
+          "group": [
+            "Egypt, Arab Rep.",
+            "USD"
+          ],
+          "count": 573,
+          "q1": 4.99,
+          "q3": 9.99,
+          "iqr": 5.0,
+          "whislo": 0.0,
+          "whishi": 16.99
+        },
+        {
+          "group": [
+            "El Salvador",
+            "USD"
+          ],
+          "count": 1314,
+          "q1": 6.0,
+          "q3": 10.0,
+          "iqr": 4.0,
+          "whislo": 0.0,
+          "whishi": 15.0
+        },
+        {
+          "group": [
+            "Eritrea",
+            "USD"
+          ],
+          "count": 265,
+          "q1": 5.99,
+          "q3": 9.99,
+          "iqr": 4.0,
+          "whislo": 0.0,
+          "whishi": 15.0
+        },
+        {
+          "group": [
+            "Ethiopia",
+            "USD"
+          ],
+          "count": 529,
+          "q1": 5.99,
+          "q3": 10.3,
+          "iqr": 4.3100000000000005,
+          "whislo": 0.0,
+          "whishi": 15.0
+        },
+        {
+          "group": [
+            "Ghana",
+            "USD"
+          ],
+          "count": 934,
+          "q1": 4.0,
+          "q3": 8.0,
+          "iqr": 4.0,
+          "whislo": 0.0,
+          "whishi": 12.87
+        },
+        {
+          "group": [
+            "Guatemala",
+            "USD"
+          ],
+          "count": 811,
+          "q1": 4.0,
+          "q3": 8.0,
+          "iqr": 4.0,
+          "whislo": 0.0,
+          "whishi": 14.0
+        },
+        {
+          "group": [
+            "Guyana",
+            "USD"
+          ],
+          "count": 606,
+          "q1": 5.0,
+          "q3": 10.0,
+          "iqr": 5.0,
+          "whislo": 0.0,
+          "whishi": 15.0
+        },
+        {
+          "group": [
+            "Haiti",
+            "USD"
+          ],
+          "count": 480,
+          "q1": 8.0,
+          "q3": 10.99,
+          "iqr": 2.99,
+          "whislo": 3.99,
+          "whishi": 15.0
+        },
+        {
+          "group": [
+            "Honduras",
+            "USD"
+          ],
+          "count": 836,
+          "q1": 5.99,
+          "q3": 8.99,
+          "iqr": 3.0,
+          "whislo": 1.99,
+          "whishi": 13.04
+        },
+        {
+          "group": [
+            "India",
+            "USD"
+          ],
+          "count": 1350,
+          "q1": 2.99,
+          "q3": 8.0,
+          "iqr": 5.01,
+          "whislo": 0.0,
+          "whishi": 15.0
+        },
+        {
+          "group": [
+            "Indonesia",
+            "USD"
+          ],
+          "count": 752,
+          "q1": 5.0,
+          "q3": 9.99,
+          "iqr": 4.99,
+          "whislo": 0.0,
+          "whishi": 15.99
+        },
+        {
+          "group": [
+            "Jamaica",
+            "USD"
+          ],
+          "count": 643,
+          "q1": 4.99,
+          "q3": 9.99,
+          "iqr": 5.0,
+          "whislo": 0.0,
+          "whishi": 15.0
+        },
+        {
+          "group": [
+            "Jordan",
+            "USD"
+          ],
+          "count": 603,
+          "q1": 5.0,
+          "q3": 11.0,
+          "iqr": 6.0,
+          "whislo": 0.0,
+          "whishi": 15.0
+        },
+        {
+          "group": [
+            "Kenya",
+            "USD"
+          ],
+          "count": 1009,
+          "q1": 1.99,
+          "q3": 8.0,
+          "iqr": 6.01,
+          "whislo": 0.0,
+          "whishi": 12.87
+        },
+        {
+          "group": [
+            "Lebanon",
+            "USD"
+          ],
+          "count": 499,
+          "q1": 10.0,
+          "q3": 35.0,
+          "iqr": 25.0,
+          "whislo": 0.0,
+          "whishi": 50.0
+        },
+        {
+          "group": [
+            "Liberia",
+            "USD"
+          ],
+          "count": 510,
+          "q1": 7.0,
+          "q3": 12.0,
+          "iqr": 5.0,
+          "whislo": 0.0,
+          "whishi": 16.99
+        },
+        {
+          "group": [
+            "Mexico",
+            "USD"
+          ],
+          "count": 1328,
+          "q1": 3.99,
+          "q3": 8.0,
+          "iqr": 4.01,
+          "whislo": 0.0,
+          "whishi": 14.0
+        },
+        {
+          "group": [
+            "Nepal",
+            "USD"
+          ],
+          "count": 806,
+          "q1": 3.0,
+          "q3": 8.0,
+          "iqr": 5.0,
+          "whislo": 0.0,
+          "whishi": 15.0
+        },
+        {
+          "group": [
+            "Nicaragua",
+            "USD"
+          ],
+          "count": 638,
+          "q1": 7.8725000000000005,
+          "q3": 10.0075,
+          "iqr": 2.135,
+          "whislo": 4.99,
+          "whishi": 13.02
+        },
+        {
+          "group": [
+            "Nigeria",
+            "USD"
+          ],
+          "count": 651,
+          "q1": 4.99,
+          "q3": 9.99,
+          "iqr": 5.0,
+          "whislo": 0.0,
+          "whishi": 17.01
+        },
+        {
+          "group": [
+            "Pakistan",
+            "USD"
+          ],
+          "count": 684,
+          "q1": 2.99,
+          "q3": 8.0,
+          "iqr": 5.01,
+          "whislo": 0.0,
+          "whishi": 15.0
+        },
+        {
+          "group": [
+            "Panama",
+            "USD"
+          ],
+          "count": 482,
+          "q1": 5.99,
+          "q3": 11.485,
+          "iqr": 5.494999999999999,
+          "whislo": 0.0,
+          "whishi": 15.0
+        },
+        {
+          "group": [
+            "Peru",
+            "USD"
+          ],
+          "count": 660,
+          "q1": 5.0,
+          "q3": 9.0,
+          "iqr": 4.0,
+          "whislo": 0.0,
+          "whishi": 14.08
+        },
+        {
+          "group": [
+            "Philippines",
+            "USD"
+          ],
+          "count": 1911,
+          "q1": 3.95,
+          "q3": 8.0,
+          "iqr": 4.05,
+          "whislo": 0.0,
+          "whishi": 14.0
+        },
+        {
+          "group": [
+            "Somalia",
+            "USD"
+          ],
+          "count": 203,
+          "q1": 11.75,
+          "q3": 12.0,
+          "iqr": 0.25,
+          "whislo": 11.5,
+          "whishi": 12.0
+        },
+        {
+          "group": [
+            "South Africa",
+            "USD"
+          ],
+          "count": 459,
+          "q1": 4.99,
+          "q3": 10.21,
+          "iqr": 5.220000000000001,
+          "whislo": 0.0,
+          "whishi": 16.64
+        },
+        {
+          "group": [
+            "South Sudan",
+            "USD"
+          ],
+          "count": 211,
+          "q1": 5.99,
+          "q3": 11.99,
+          "iqr": 6.0,
+          "whislo": 0.0,
+          "whishi": 16.99
+        },
+        {
+          "group": [
+            "Thailand",
+            "USD"
+          ],
+          "count": 700,
+          "q1": 4.99,
+          "q3": 10.0,
+          "iqr": 5.01,
+          "whislo": 0.0,
+          "whishi": 16.52
+        },
+        {
+          "group": [
+            "Ukraine",
+            "USD"
+          ],
+          "count": 484,
+          "q1": 2.5,
+          "q3": 9.99,
+          "iqr": 7.49,
+          "whislo": 0.0,
+          "whishi": 18.0
+        },
+        {
+          "group": [
+            "Vietnam",
+            "USD"
+          ],
+          "count": 913,
+          "q1": 4.99,
+          "q3": 9.99,
+          "iqr": 5.0,
+          "whislo": 0.0,
+          "whishi": 17.02
+        },
+        {
+          "group": [
+            "Yemen, Rep.",
+            "USD"
+          ],
+          "count": 354,
+          "q1": 5.99,
+          "q3": 11.99,
+          "iqr": 6.0,
+          "whislo": 0.0,
+          "whishi": 20.0
+        }
+      ],
+      "complete_flags_file": "boxplot-candidate-flags.csv (filter selection=all and basket)"
+    },
+    {
+      "selection": "all",
+      "amount": 500,
+      "count": 2385,
+      "groups": [
+        {
+          "group": [
+            "Afghanistan",
+            "USD"
+          ],
+          "count": 234,
+          "q1": 8.0,
+          "q3": 11.0,
+          "iqr": 3.0,
+          "whislo": 3.75,
+          "whishi": 15.0
+        },
+        {
+          "group": [
+            "Armenia",
+            "USD"
+          ],
+          "count": 344,
+          "q1": 5.99,
+          "q3": 10.49,
+          "iqr": 4.5,
+          "whislo": 0.0,
+          "whishi": 15.0
+        },
+        {
+          "group": [
+            "Bangladesh",
+            "USD"
+          ],
+          "count": 636,
+          "q1": 3.0,
+          "q3": 10.0,
+          "iqr": 7.0,
+          "whislo": 0.0,
+          "whishi": 19.94
+        },
+        {
+          "group": [
+            "Brazil",
+            "USD"
+          ],
+          "count": 967,
+          "q1": 4.99,
+          "q3": 10.0,
+          "iqr": 5.01,
+          "whislo": 0.0,
+          "whishi": 17.49
+        },
+        {
+          "group": [
+            "Cabo Verde",
+            "USD"
+          ],
+          "count": 405,
+          "q1": 7.19,
+          "q3": 22.49,
+          "iqr": 15.299999999999997,
+          "whislo": 0.0,
+          "whishi": 45.0
+        },
+        {
+          "group": [
+            "China",
+            "USD"
+          ],
+          "count": 667,
+          "q1": 7.995,
+          "q3": 22.494999999999997,
+          "iqr": 14.499999999999996,
+          "whislo": 0.0,
+          "whishi": 43.46
+        },
+        {
+          "group": [
+            "Colombia",
+            "USD"
+          ],
+          "count": 1183,
+          "q1": 4.95,
+          "q3": 12.98,
+          "iqr": 8.030000000000001,
+          "whislo": 0.0,
+          "whishi": 24.5
+        },
+        {
+          "group": [
+            "Costa Rica",
+            "USD"
+          ],
+          "count": 697,
+          "q1": 5.0,
+          "q3": 14.45,
+          "iqr": 9.45,
+          "whislo": 0.0,
+          "whishi": 26.99
+        },
+        {
+          "group": [
+            "Cuba",
+            "USD"
+          ],
+          "count": 147,
+          "q1": 16.0,
+          "q3": 54.0,
+          "iqr": 38.0,
+          "whislo": 0.0,
+          "whishi": 108.49
+        },
+        {
+          "group": [
+            "Dominican Republic",
+            "USD"
+          ],
+          "count": 957,
+          "q1": 5.99,
+          "q3": 15.0,
+          "iqr": 9.01,
+          "whislo": 0.0,
+          "whishi": 26.0
+        },
+        {
+          "group": [
+            "Ecuador",
+            "USD"
+          ],
+          "count": 975,
+          "q1": 8.0,
+          "q3": 15.0,
+          "iqr": 7.0,
+          "whislo": 0.0,
+          "whishi": 25.5
+        },
+        {
+          "group": [
+            "Egypt, Arab Rep.",
+            "USD"
+          ],
+          "count": 573,
+          "q1": 4.99,
+          "q3": 10.99,
+          "iqr": 6.0,
+          "whislo": 0.0,
+          "whishi": 19.99
+        },
+        {
+          "group": [
+            "El Salvador",
+            "USD"
+          ],
+          "count": 1287,
+          "q1": 7.99,
+          "q3": 11.0,
+          "iqr": 3.01,
+          "whislo": 3.99,
+          "whishi": 15.5
+        },
+        {
+          "group": [
+            "Eritrea",
+            "USD"
+          ],
+          "count": 265,
+          "q1": 7.99,
+          "q3": 10.5,
+          "iqr": 2.51,
+          "whislo": 4.99,
+          "whishi": 12.0
+        },
+        {
+          "group": [
+            "Ethiopia",
+            "USD"
+          ],
+          "count": 510,
+          "q1": 7.0,
+          "q3": 17.49,
+          "iqr": 10.489999999999998,
+          "whislo": 0.0,
+          "whishi": 31.0
+        },
+        {
+          "group": [
+            "Ghana",
+            "USD"
+          ],
+          "count": 893,
+          "q1": 4.99,
+          "q3": 10.0,
+          "iqr": 5.01,
+          "whislo": 0.0,
+          "whishi": 17.5
+        },
+        {
+          "group": [
+            "Guatemala",
+            "USD"
+          ],
+          "count": 796,
+          "q1": 4.0,
+          "q3": 9.99,
+          "iqr": 5.99,
+          "whislo": 0.0,
+          "whishi": 17.99
+        },
+        {
+          "group": [
+            "Guyana",
+            "USD"
+          ],
+          "count": 578,
+          "q1": 5.4975000000000005,
+          "q3": 20.0,
+          "iqr": 14.5025,
+          "whislo": 0.0,
+          "whishi": 23.75
+        },
+        {
+          "group": [
+            "Haiti",
+            "USD"
+          ],
+          "count": 473,
+          "q1": 9.99,
+          "q3": 14.0,
+          "iqr": 4.01,
+          "whislo": 4.99,
+          "whishi": 19.99
+        },
+        {
+          "group": [
+            "Honduras",
+            "USD"
+          ],
+          "count": 821,
+          "q1": 6.95,
+          "q3": 10.99,
+          "iqr": 4.04,
+          "whislo": 1.99,
+          "whishi": 15.0
+        },
+        {
+          "group": [
+            "India",
+            "USD"
+          ],
+          "count": 1335,
+          "q1": 2.99,
+          "q3": 9.99,
+          "iqr": 7.0,
+          "whislo": 0.0,
+          "whishi": 20.49
+        },
+        {
+          "group": [
+            "Indonesia",
+            "USD"
+          ],
+          "count": 733,
+          "q1": 5.0,
+          "q3": 12.0,
+          "iqr": 7.0,
+          "whislo": 0.0,
+          "whishi": 22.5
+        },
+        {
+          "group": [
+            "Jamaica",
+            "USD"
+          ],
+          "count": 627,
+          "q1": 6.9,
+          "q3": 15.0,
+          "iqr": 8.1,
+          "whislo": 0.0,
+          "whishi": 25.0
+        },
+        {
+          "group": [
+            "Jordan",
+            "USD"
+          ],
+          "count": 587,
+          "q1": 7.495,
+          "q3": 15.0,
+          "iqr": 7.505,
+          "whislo": 0.0,
+          "whishi": 23.75
+        },
+        {
+          "group": [
+            "Kenya",
+            "USD"
+          ],
+          "count": 992,
+          "q1": 1.99,
+          "q3": 10.0,
+          "iqr": 8.01,
+          "whislo": 0.0,
+          "whishi": 21.51
+        },
+        {
+          "group": [
+            "Lebanon",
+            "USD"
+          ],
+          "count": 499,
+          "q1": 11.0,
+          "q3": 45.0,
+          "iqr": 34.0,
+          "whislo": 0.0,
+          "whishi": 61.47
+        },
+        {
+          "group": [
+            "Liberia",
+            "USD"
+          ],
+          "count": 493,
+          "q1": 8.99,
+          "q3": 16.0,
+          "iqr": 7.01,
+          "whislo": 0.0,
+          "whishi": 25.99
+        },
+        {
+          "group": [
+            "Mexico",
+            "USD"
+          ],
+          "count": 1314,
+          "q1": 3.99,
+          "q3": 10.0,
+          "iqr": 6.01,
+          "whislo": 0.0,
+          "whishi": 18.99
+        },
+        {
+          "group": [
+            "Nepal",
+            "USD"
+          ],
+          "count": 787,
+          "q1": 3.99,
+          "q3": 10.47,
+          "iqr": 6.48,
+          "whislo": 0.0,
+          "whishi": 20.0
+        },
+        {
+          "group": [
+            "Nicaragua",
+            "USD"
+          ],
+          "count": 621,
+          "q1": 8.0,
+          "q3": 17.0,
+          "iqr": 9.0,
+          "whislo": 0.0,
+          "whishi": 25.99
+        },
+        {
+          "group": [
+            "Nigeria",
+            "USD"
+          ],
+          "count": 647,
+          "q1": 5.0,
+          "q3": 11.99,
+          "iqr": 6.99,
+          "whislo": 0.0,
+          "whishi": 21.5
+        },
+        {
+          "group": [
+            "Pakistan",
+            "USD"
+          ],
+          "count": 648,
+          "q1": 3.95,
+          "q3": 10.0,
+          "iqr": 6.05,
+          "whislo": 0.0,
+          "whishi": 17.49
+        },
+        {
+          "group": [
+            "Panama",
+            "USD"
+          ],
+          "count": 465,
+          "q1": 8.0,
+          "q3": 16.99,
+          "iqr": 8.989999999999998,
+          "whislo": 0.0,
+          "whishi": 30.0
+        },
+        {
+          "group": [
+            "Peru",
+            "USD"
+          ],
+          "count": 653,
+          "q1": 7.67,
+          "q3": 10.0,
+          "iqr": 2.33,
+          "whislo": 4.99,
+          "whishi": 12.9
+        },
+        {
+          "group": [
+            "Philippines",
+            "USD"
+          ],
+          "count": 1896,
+          "q1": 3.99,
+          "q3": 9.99,
+          "iqr": 6.0,
+          "whislo": 0.0,
+          "whishi": 18.99
+        },
+        {
+          "group": [
+            "Somalia",
+            "USD"
+          ],
+          "count": 203,
+          "q1": 25.0,
+          "q3": 30.0,
+          "iqr": 5.0,
+          "whislo": 25.0,
+          "whishi": 36.25
+        },
+        {
+          "group": [
+            "South Africa",
+            "USD"
+          ],
+          "count": 454,
+          "q1": 4.99,
+          "q3": 15.49,
+          "iqr": 10.5,
+          "whislo": 0.0,
+          "whishi": 30.91
+        },
+        {
+          "group": [
+            "South Sudan",
+            "USD"
+          ],
+          "count": 211,
+          "q1": 8.0,
+          "q3": 15.0,
+          "iqr": 7.0,
+          "whislo": 0.0,
+          "whishi": 25.0
+        },
+        {
+          "group": [
+            "Thailand",
+            "USD"
+          ],
+          "count": 685,
+          "q1": 5.99,
+          "q3": 16.99,
+          "iqr": 10.999999999999998,
+          "whislo": 0.0,
+          "whishi": 32.51
+        },
+        {
+          "group": [
+            "Ukraine",
+            "USD"
+          ],
+          "count": 469,
+          "q1": 4.99,
+          "q3": 13.0,
+          "iqr": 8.01,
+          "whislo": 0.0,
+          "whishi": 24.29
+        },
+        {
+          "group": [
+            "Vietnam",
+            "USD"
+          ],
+          "count": 895,
+          "q1": 4.99,
+          "q3": 10.99,
+          "iqr": 6.0,
+          "whislo": 0.0,
+          "whishi": 19.99
+        },
+        {
+          "group": [
+            "Yemen, Rep.",
+            "USD"
+          ],
+          "count": 354,
+          "q1": 8.0,
+          "q3": 20.0,
+          "iqr": 12.0,
+          "whislo": 0.0,
+          "whishi": 35.0
+        }
+      ],
+      "complete_flags_file": "boxplot-candidate-flags.csv (filter selection=all and basket)"
+    }
+  ],
+  "duplicate_groups": [
+    {
+      "ids": [
+        "920163598",
+        "920163603"
+      ],
+      "differing_fields": [
+        "id"
+      ],
+      "matching_published_fields": [
+        "period",
+        "source_code",
+        "source_name",
+        "source_region",
+        "source_income",
+        "source_lending",
+        "source_g8g20",
+        "destination_code",
+        "destination_name",
+        "destination_region",
+        "destination_income",
+        "destination_lending",
+        "destination_g8g20",
+        "firm",
+        "firm_type",
+        "payment_instrument",
+        "access_point",
+        "speed_actual",
+        "cc1_lcu_amount",
+        "cc1_denomination_amount",
+        "cc1_lcu_code",
+        "cc1_lcu_fee",
+        "cc1_lcu_fx_rate",
+        "cc1_fx_margin",
+        "cc1_total_cost_pct",
+        "cc2_lcu_amount",
+        "cc2_denomination_amount",
+        "cc2_lcu_code",
+        "cc2_lcu_fee",
+        "cc2_lcu_fx_rate",
+        "cc2_fx_margin",
+        "cc2_total_cost_pct",
+        "inter_lcu_bank_fx",
+        "transparent",
+        "standard_note",
+        "note2",
+        "receiving_network_coverage",
+        "pickup_location",
+        "pickup_method",
+        "date",
+        "corridor"
+      ],
+      "matching_derived_fields": [
+        "period_start",
+        "corridor_label"
+      ],
+      "country": "IND",
+      "period": "2016_3Q",
+      "provider": "MoneyGram",
+      "payment_instrument": "Bank account transfer",
+      "pickup_method": "Cash",
+      "collection_date": "2016-07-29 00:00:00",
+      "cc1_total_cost_pct": 3.25,
+      "cc2_total_cost_pct": 1.75
+    },
+    {
+      "ids": [
+        "920163762",
+        "920163764"
+      ],
+      "differing_fields": [
+        "id"
+      ],
+      "matching_published_fields": [
+        "period",
+        "source_code",
+        "source_name",
+        "source_region",
+        "source_income",
+        "source_lending",
+        "source_g8g20",
+        "destination_code",
+        "destination_name",
+        "destination_region",
+        "destination_income",
+        "destination_lending",
+        "destination_g8g20",
+        "firm",
+        "firm_type",
+        "payment_instrument",
+        "access_point",
+        "speed_actual",
+        "cc1_lcu_amount",
+        "cc1_denomination_amount",
+        "cc1_lcu_code",
+        "cc1_lcu_fee",
+        "cc1_lcu_fx_rate",
+        "cc1_fx_margin",
+        "cc1_total_cost_pct",
+        "cc2_lcu_amount",
+        "cc2_denomination_amount",
+        "cc2_lcu_code",
+        "cc2_lcu_fee",
+        "cc2_lcu_fx_rate",
+        "cc2_fx_margin",
+        "cc2_total_cost_pct",
+        "inter_lcu_bank_fx",
+        "transparent",
+        "standard_note",
+        "note2",
+        "receiving_network_coverage",
+        "pickup_location",
+        "pickup_method",
+        "date",
+        "corridor"
+      ],
+      "matching_derived_fields": [
+        "period_start",
+        "corridor_label"
+      ],
+      "country": "PHL",
+      "period": "2016_3Q",
+      "provider": "MoneyGram",
+      "payment_instrument": "Debit/credit card",
+      "pickup_method": "Cash",
+      "collection_date": "2016-07-30 00:00:00",
+      "cc1_total_cost_pct": 5.05,
+      "cc2_total_cost_pct": 3.75
+    },
+    {
+      "ids": [
+        "1220163617",
+        "1220163623"
+      ],
+      "differing_fields": [
+        "id"
+      ],
+      "matching_published_fields": [
+        "period",
+        "source_code",
+        "source_name",
+        "source_region",
+        "source_income",
+        "source_lending",
+        "source_g8g20",
+        "destination_code",
+        "destination_name",
+        "destination_region",
+        "destination_income",
+        "destination_lending",
+        "destination_g8g20",
+        "firm",
+        "firm_type",
+        "payment_instrument",
+        "access_point",
+        "speed_actual",
+        "cc1_lcu_amount",
+        "cc1_denomination_amount",
+        "cc1_lcu_code",
+        "cc1_lcu_fee",
+        "cc1_lcu_fx_rate",
+        "cc1_fx_margin",
+        "cc1_total_cost_pct",
+        "cc2_lcu_amount",
+        "cc2_denomination_amount",
+        "cc2_lcu_code",
+        "cc2_lcu_fee",
+        "cc2_lcu_fx_rate",
+        "cc2_fx_margin",
+        "cc2_total_cost_pct",
+        "inter_lcu_bank_fx",
+        "transparent",
+        "standard_note",
+        "note2",
+        "receiving_network_coverage",
+        "pickup_location",
+        "pickup_method",
+        "date",
+        "corridor"
+      ],
+      "matching_derived_fields": [
+        "period_start",
+        "corridor_label"
+      ],
+      "country": "JOR",
+      "period": "2016_4Q",
+      "provider": "MoneyGram",
+      "payment_instrument": "Cash",
+      "pickup_method": "Cash",
+      "collection_date": "2016-11-07 00:00:00",
+      "cc1_total_cost_pct": 5.5,
+      "cc2_total_cost_pct": 2.2
+    },
+    {
+      "ids": [
+        "1220163751",
+        "1220163769"
+      ],
+      "differing_fields": [
+        "id"
+      ],
+      "matching_published_fields": [
+        "period",
+        "source_code",
+        "source_name",
+        "source_region",
+        "source_income",
+        "source_lending",
+        "source_g8g20",
+        "destination_code",
+        "destination_name",
+        "destination_region",
+        "destination_income",
+        "destination_lending",
+        "destination_g8g20",
+        "firm",
+        "firm_type",
+        "payment_instrument",
+        "access_point",
+        "speed_actual",
+        "cc1_lcu_amount",
+        "cc1_denomination_amount",
+        "cc1_lcu_code",
+        "cc1_lcu_fee",
+        "cc1_lcu_fx_rate",
+        "cc1_fx_margin",
+        "cc1_total_cost_pct",
+        "cc2_lcu_amount",
+        "cc2_denomination_amount",
+        "cc2_lcu_code",
+        "cc2_lcu_fee",
+        "cc2_lcu_fx_rate",
+        "cc2_fx_margin",
+        "cc2_total_cost_pct",
+        "inter_lcu_bank_fx",
+        "transparent",
+        "standard_note",
+        "note2",
+        "receiving_network_coverage",
+        "pickup_location",
+        "pickup_method",
+        "date",
+        "corridor"
+      ],
+      "matching_derived_fields": [
+        "period_start",
+        "corridor_label"
+      ],
+      "country": "PHL",
+      "period": "2016_4Q",
+      "provider": "MoneyGram",
+      "payment_instrument": "Debit/credit card",
+      "pickup_method": "Cash",
+      "collection_date": "2016-11-11 00:00:00",
+      "cc1_total_cost_pct": 5.27,
+      "cc2_total_cost_pct": 4.18
+    },
+    {
+      "ids": [
+        "1220184243",
+        "1220184247"
+      ],
+      "differing_fields": [
+        "id"
+      ],
+      "matching_published_fields": [
+        "period",
+        "source_code",
+        "source_name",
+        "source_region",
+        "source_income",
+        "source_lending",
+        "source_g8g20",
+        "destination_code",
+        "destination_name",
+        "destination_region",
+        "destination_income",
+        "destination_lending",
+        "destination_g8g20",
+        "firm",
+        "firm_type",
+        "payment_instrument",
+        "access_point",
+        "speed_actual",
+        "cc1_lcu_amount",
+        "cc1_denomination_amount",
+        "cc1_lcu_code",
+        "cc1_lcu_fee",
+        "cc1_lcu_fx_rate",
+        "cc1_fx_margin",
+        "cc1_total_cost_pct",
+        "cc2_lcu_amount",
+        "cc2_denomination_amount",
+        "cc2_lcu_code",
+        "cc2_lcu_fee",
+        "cc2_lcu_fx_rate",
+        "cc2_fx_margin",
+        "cc2_total_cost_pct",
+        "inter_lcu_bank_fx",
+        "transparent",
+        "standard_note",
+        "note2",
+        "receiving_network_coverage",
+        "pickup_location",
+        "pickup_method",
+        "date",
+        "corridor"
+      ],
+      "matching_derived_fields": [
+        "period_start",
+        "corridor_label"
+      ],
+      "country": "LBN",
+      "period": "2018_4Q",
+      "provider": "Western Union",
+      "payment_instrument": "Cash",
+      "pickup_method": "Cash",
+      "collection_date": "2018-10-28 00:00:00",
+      "cc1_total_cost_pct": 6.0,
+      "cc2_total_cost_pct": 2.4
+    },
+    {
+      "ids": [
+        "325194343",
+        "325194345"
+      ],
+      "differing_fields": [
+        "id"
+      ],
+      "matching_published_fields": [
+        "period",
+        "source_code",
+        "source_name",
+        "source_region",
+        "source_income",
+        "source_lending",
+        "source_g8g20",
+        "destination_code",
+        "destination_name",
+        "destination_region",
+        "destination_income",
+        "destination_lending",
+        "destination_g8g20",
+        "firm",
+        "firm_type",
+        "payment_instrument",
+        "access_point",
+        "speed_actual",
+        "cc1_lcu_amount",
+        "cc1_denomination_amount",
+        "cc1_lcu_code",
+        "cc1_lcu_fee",
+        "cc1_lcu_fx_rate",
+        "cc1_fx_margin",
+        "cc1_total_cost_pct",
+        "cc2_lcu_amount",
+        "cc2_denomination_amount",
+        "cc2_lcu_code",
+        "cc2_lcu_fee",
+        "cc2_lcu_fx_rate",
+        "cc2_fx_margin",
+        "cc2_total_cost_pct",
+        "inter_lcu_bank_fx",
+        "transparent",
+        "standard_note",
+        "note2",
+        "receiving_network_coverage",
+        "pickup_location",
+        "pickup_method",
+        "date",
+        "corridor"
+      ],
+      "matching_derived_fields": [
+        "period_start",
+        "corridor_label"
+      ],
+      "country": "LBN",
+      "period": "2019_1Q",
+      "provider": "Western Union",
+      "payment_instrument": "Cash",
+      "pickup_method": "Cash",
+      "collection_date": "2019-02-07 00:00:00",
+      "cc1_total_cost_pct": 6.0,
+      "cc2_total_cost_pct": 2.4
+    },
+    {
+      "ids": [
+        "625194601",
+        "625194602"
+      ],
+      "differing_fields": [
+        "id"
+      ],
+      "matching_published_fields": [
+        "period",
+        "source_code",
+        "source_name",
+        "source_region",
+        "source_income",
+        "source_lending",
+        "source_g8g20",
+        "destination_code",
+        "destination_name",
+        "destination_region",
+        "destination_income",
+        "destination_lending",
+        "destination_g8g20",
+        "firm",
+        "firm_type",
+        "payment_instrument",
+        "access_point",
+        "speed_actual",
+        "cc1_lcu_amount",
+        "cc1_denomination_amount",
+        "cc1_lcu_code",
+        "cc1_lcu_fee",
+        "cc1_lcu_fx_rate",
+        "cc1_fx_margin",
+        "cc1_total_cost_pct",
+        "cc2_lcu_amount",
+        "cc2_denomination_amount",
+        "cc2_lcu_code",
+        "cc2_lcu_fee",
+        "cc2_lcu_fx_rate",
+        "cc2_fx_margin",
+        "cc2_total_cost_pct",
+        "inter_lcu_bank_fx",
+        "transparent",
+        "standard_note",
+        "note2",
+        "receiving_network_coverage",
+        "pickup_location",
+        "pickup_method",
+        "date",
+        "corridor"
+      ],
+      "matching_derived_fields": [
+        "period_start",
+        "corridor_label"
+      ],
+      "country": "NIC",
+      "period": "2019_2Q",
+      "provider": "Western Union",
+      "payment_instrument": "Cash",
+      "pickup_method": "Cash",
+      "collection_date": "2019-05-08 00:00:00",
+      "cc1_total_cost_pct": 2.5,
+      "cc2_total_cost_pct": 1.0
+    },
+    {
+      "ids": [
+        "1022194512",
+        "1022194515"
+      ],
+      "differing_fields": [
+        "id"
+      ],
+      "matching_published_fields": [
+        "period",
+        "source_code",
+        "source_name",
+        "source_region",
+        "source_income",
+        "source_lending",
+        "source_g8g20",
+        "destination_code",
+        "destination_name",
+        "destination_region",
+        "destination_income",
+        "destination_lending",
+        "destination_g8g20",
+        "firm",
+        "firm_type",
+        "payment_instrument",
+        "access_point",
+        "speed_actual",
+        "cc1_lcu_amount",
+        "cc1_denomination_amount",
+        "cc1_lcu_code",
+        "cc1_lcu_fee",
+        "cc1_lcu_fx_rate",
+        "cc1_fx_margin",
+        "cc1_total_cost_pct",
+        "cc2_lcu_amount",
+        "cc2_denomination_amount",
+        "cc2_lcu_code",
+        "cc2_lcu_fee",
+        "cc2_lcu_fx_rate",
+        "cc2_fx_margin",
+        "cc2_total_cost_pct",
+        "inter_lcu_bank_fx",
+        "transparent",
+        "standard_note",
+        "note2",
+        "receiving_network_coverage",
+        "pickup_location",
+        "pickup_method",
+        "date",
+        "corridor"
+      ],
+      "matching_derived_fields": [
+        "period_start",
+        "corridor_label"
+      ],
+      "country": "ECU",
+      "period": "2019_3Q",
+      "provider": "Western Union",
+      "payment_instrument": "Cash",
+      "pickup_method": "Cash",
+      "collection_date": "2019-09-12 00:00:00",
+      "cc1_total_cost_pct": 3.5,
+      "cc2_total_cost_pct": 1.4
+    },
+    {
+      "ids": [
+        "1022194760",
+        "1022194762"
+      ],
+      "differing_fields": [
+        "id"
+      ],
+      "matching_published_fields": [
+        "period",
+        "source_code",
+        "source_name",
+        "source_region",
+        "source_income",
+        "source_lending",
+        "source_g8g20",
+        "destination_code",
+        "destination_name",
+        "destination_region",
+        "destination_income",
+        "destination_lending",
+        "destination_g8g20",
+        "firm",
+        "firm_type",
+        "payment_instrument",
+        "access_point",
+        "speed_actual",
+        "cc1_lcu_amount",
+        "cc1_denomination_amount",
+        "cc1_lcu_code",
+        "cc1_lcu_fee",
+        "cc1_lcu_fx_rate",
+        "cc1_fx_margin",
+        "cc1_total_cost_pct",
+        "cc2_lcu_amount",
+        "cc2_denomination_amount",
+        "cc2_lcu_code",
+        "cc2_lcu_fee",
+        "cc2_lcu_fx_rate",
+        "cc2_fx_margin",
+        "cc2_total_cost_pct",
+        "inter_lcu_bank_fx",
+        "transparent",
+        "standard_note",
+        "note2",
+        "receiving_network_coverage",
+        "pickup_location",
+        "pickup_method",
+        "date",
+        "corridor"
+      ],
+      "matching_derived_fields": [
+        "period_start",
+        "corridor_label"
+      ],
+      "country": "LBN",
+      "period": "2019_3Q",
+      "provider": "Western Union",
+      "payment_instrument": "Cash",
+      "pickup_method": "Cash",
+      "collection_date": "2019-09-13 00:00:00",
+      "cc1_total_cost_pct": 11.0,
+      "cc2_total_cost_pct": 8.599999999999998
+    },
+    {
+      "ids": [
+        "1220194506",
+        "1220194509"
+      ],
+      "differing_fields": [
+        "id"
+      ],
+      "matching_published_fields": [
+        "period",
+        "source_code",
+        "source_name",
+        "source_region",
+        "source_income",
+        "source_lending",
+        "source_g8g20",
+        "destination_code",
+        "destination_name",
+        "destination_region",
+        "destination_income",
+        "destination_lending",
+        "destination_g8g20",
+        "firm",
+        "firm_type",
+        "payment_instrument",
+        "access_point",
+        "speed_actual",
+        "cc1_lcu_amount",
+        "cc1_denomination_amount",
+        "cc1_lcu_code",
+        "cc1_lcu_fee",
+        "cc1_lcu_fx_rate",
+        "cc1_fx_margin",
+        "cc1_total_cost_pct",
+        "cc2_lcu_amount",
+        "cc2_denomination_amount",
+        "cc2_lcu_code",
+        "cc2_lcu_fee",
+        "cc2_lcu_fx_rate",
+        "cc2_fx_margin",
+        "cc2_total_cost_pct",
+        "inter_lcu_bank_fx",
+        "transparent",
+        "standard_note",
+        "note2",
+        "receiving_network_coverage",
+        "pickup_location",
+        "pickup_method",
+        "date",
+        "corridor"
+      ],
+      "matching_derived_fields": [
+        "period_start",
+        "corridor_label"
+      ],
+      "country": "ECU",
+      "period": "2019_4Q",
+      "provider": "Western Union",
+      "payment_instrument": "Cash",
+      "pickup_method": "Cash",
+      "collection_date": "2019-10-28 00:00:00",
+      "cc1_total_cost_pct": 3.5,
+      "cc2_total_cost_pct": 1.4
+    },
+    {
+      "ids": [
+        "1220194750",
+        "1220194752"
+      ],
+      "differing_fields": [
+        "id"
+      ],
+      "matching_published_fields": [
+        "period",
+        "source_code",
+        "source_name",
+        "source_region",
+        "source_income",
+        "source_lending",
+        "source_g8g20",
+        "destination_code",
+        "destination_name",
+        "destination_region",
+        "destination_income",
+        "destination_lending",
+        "destination_g8g20",
+        "firm",
+        "firm_type",
+        "payment_instrument",
+        "access_point",
+        "speed_actual",
+        "cc1_lcu_amount",
+        "cc1_denomination_amount",
+        "cc1_lcu_code",
+        "cc1_lcu_fee",
+        "cc1_lcu_fx_rate",
+        "cc1_fx_margin",
+        "cc1_total_cost_pct",
+        "cc2_lcu_amount",
+        "cc2_denomination_amount",
+        "cc2_lcu_code",
+        "cc2_lcu_fee",
+        "cc2_lcu_fx_rate",
+        "cc2_fx_margin",
+        "cc2_total_cost_pct",
+        "inter_lcu_bank_fx",
+        "transparent",
+        "standard_note",
+        "note2",
+        "receiving_network_coverage",
+        "pickup_location",
+        "pickup_method",
+        "date",
+        "corridor"
+      ],
+      "matching_derived_fields": [
+        "period_start",
+        "corridor_label"
+      ],
+      "country": "LBN",
+      "period": "2019_4Q",
+      "provider": "Western Union",
+      "payment_instrument": "Cash",
+      "pickup_method": "Cash",
+      "collection_date": "2019-10-29 00:00:00",
+      "cc1_total_cost_pct": 11.0,
+      "cc2_total_cost_pct": 8.599999999999998
+    },
+    {
+      "ids": [
+        "320204542",
+        "320204545"
+      ],
+      "differing_fields": [
+        "id"
+      ],
+      "matching_published_fields": [
+        "period",
+        "source_code",
+        "source_name",
+        "source_region",
+        "source_income",
+        "source_lending",
+        "source_g8g20",
+        "destination_code",
+        "destination_name",
+        "destination_region",
+        "destination_income",
+        "destination_lending",
+        "destination_g8g20",
+        "firm",
+        "firm_type",
+        "payment_instrument",
+        "access_point",
+        "speed_actual",
+        "cc1_lcu_amount",
+        "cc1_denomination_amount",
+        "cc1_lcu_code",
+        "cc1_lcu_fee",
+        "cc1_lcu_fx_rate",
+        "cc1_fx_margin",
+        "cc1_total_cost_pct",
+        "cc2_lcu_amount",
+        "cc2_denomination_amount",
+        "cc2_lcu_code",
+        "cc2_lcu_fee",
+        "cc2_lcu_fx_rate",
+        "cc2_fx_margin",
+        "cc2_total_cost_pct",
+        "inter_lcu_bank_fx",
+        "transparent",
+        "standard_note",
+        "note2",
+        "receiving_network_coverage",
+        "pickup_location",
+        "pickup_method",
+        "date",
+        "corridor"
+      ],
+      "matching_derived_fields": [
+        "period_start",
+        "corridor_label"
+      ],
+      "country": "ECU",
+      "period": "2020_1Q",
+      "provider": "Western Union",
+      "payment_instrument": "Cash",
+      "pickup_method": "Cash",
+      "collection_date": "2020-02-03 00:00:00",
+      "cc1_total_cost_pct": 3.5,
+      "cc2_total_cost_pct": 1.4
+    },
+    {
+      "ids": [
+        "320204777",
+        "320204779"
+      ],
+      "differing_fields": [
+        "id"
+      ],
+      "matching_published_fields": [
+        "period",
+        "source_code",
+        "source_name",
+        "source_region",
+        "source_income",
+        "source_lending",
+        "source_g8g20",
+        "destination_code",
+        "destination_name",
+        "destination_region",
+        "destination_income",
+        "destination_lending",
+        "destination_g8g20",
+        "firm",
+        "firm_type",
+        "payment_instrument",
+        "access_point",
+        "speed_actual",
+        "cc1_lcu_amount",
+        "cc1_denomination_amount",
+        "cc1_lcu_code",
+        "cc1_lcu_fee",
+        "cc1_lcu_fx_rate",
+        "cc1_fx_margin",
+        "cc1_total_cost_pct",
+        "cc2_lcu_amount",
+        "cc2_denomination_amount",
+        "cc2_lcu_code",
+        "cc2_lcu_fee",
+        "cc2_lcu_fx_rate",
+        "cc2_fx_margin",
+        "cc2_total_cost_pct",
+        "inter_lcu_bank_fx",
+        "transparent",
+        "standard_note",
+        "note2",
+        "receiving_network_coverage",
+        "pickup_location",
+        "pickup_method",
+        "date",
+        "corridor"
+      ],
+      "matching_derived_fields": [
+        "period_start",
+        "corridor_label"
+      ],
+      "country": "LBN",
+      "period": "2020_1Q",
+      "provider": "Western Union",
+      "payment_instrument": "Cash",
+      "pickup_method": "Cash",
+      "collection_date": "2020-02-05 00:00:00",
+      "cc1_total_cost_pct": 11.0,
+      "cc2_total_cost_pct": 8.599999999999998
+    },
+    {
+      "ids": [
+        "630204474",
+        "630204476"
+      ],
+      "differing_fields": [
+        "id"
+      ],
+      "matching_published_fields": [
+        "period",
+        "source_code",
+        "source_name",
+        "source_region",
+        "source_income",
+        "source_lending",
+        "source_g8g20",
+        "destination_code",
+        "destination_name",
+        "destination_region",
+        "destination_income",
+        "destination_lending",
+        "destination_g8g20",
+        "firm",
+        "firm_type",
+        "payment_instrument",
+        "access_point",
+        "speed_actual",
+        "cc1_lcu_amount",
+        "cc1_denomination_amount",
+        "cc1_lcu_code",
+        "cc1_lcu_fee",
+        "cc1_lcu_fx_rate",
+        "cc1_fx_margin",
+        "cc1_total_cost_pct",
+        "cc2_lcu_amount",
+        "cc2_denomination_amount",
+        "cc2_lcu_code",
+        "cc2_lcu_fee",
+        "cc2_lcu_fx_rate",
+        "cc2_fx_margin",
+        "cc2_total_cost_pct",
+        "inter_lcu_bank_fx",
+        "transparent",
+        "standard_note",
+        "note2",
+        "receiving_network_coverage",
+        "pickup_location",
+        "pickup_method",
+        "date",
+        "corridor"
+      ],
+      "matching_derived_fields": [
+        "period_start",
+        "corridor_label"
+      ],
+      "country": "LBN",
+      "period": "2020_2Q",
+      "provider": "Western Union",
+      "payment_instrument": "Cash",
+      "pickup_method": "Cash",
+      "collection_date": "2020-05-13 00:00:00",
+      "cc1_total_cost_pct": 11.0,
+      "cc2_total_cost_pct": 8.599999999999998
+    },
+    {
+      "ids": [
+        "1218204269",
+        "1218204272"
+      ],
+      "differing_fields": [
+        "id"
+      ],
+      "matching_published_fields": [
+        "period",
+        "source_code",
+        "source_name",
+        "source_region",
+        "source_income",
+        "source_lending",
+        "source_g8g20",
+        "destination_code",
+        "destination_name",
+        "destination_region",
+        "destination_income",
+        "destination_lending",
+        "destination_g8g20",
+        "firm",
+        "firm_type",
+        "payment_instrument",
+        "access_point",
+        "speed_actual",
+        "cc1_lcu_amount",
+        "cc1_denomination_amount",
+        "cc1_lcu_code",
+        "cc1_lcu_fee",
+        "cc1_lcu_fx_rate",
+        "cc1_fx_margin",
+        "cc1_total_cost_pct",
+        "cc2_lcu_amount",
+        "cc2_denomination_amount",
+        "cc2_lcu_code",
+        "cc2_lcu_fee",
+        "cc2_lcu_fx_rate",
+        "cc2_fx_margin",
+        "cc2_total_cost_pct",
+        "inter_lcu_bank_fx",
+        "transparent",
+        "standard_note",
+        "note2",
+        "receiving_network_coverage",
+        "pickup_location",
+        "pickup_method",
+        "date",
+        "corridor"
+      ],
+      "matching_derived_fields": [
+        "period_start",
+        "corridor_label"
+      ],
+      "country": "ECU",
+      "period": "2020_4Q",
+      "provider": "Western Union",
+      "payment_instrument": "Cash",
+      "pickup_method": "Cash",
+      "collection_date": "2020-10-26 00:00:00",
+      "cc1_total_cost_pct": 4.0,
+      "cc2_total_cost_pct": 1.6
+    },
+    {
+      "ids": [
+        "513214258",
+        "513214261"
+      ],
+      "differing_fields": [
+        "id"
+      ],
+      "matching_published_fields": [
+        "period",
+        "source_code",
+        "source_name",
+        "source_region",
+        "source_income",
+        "source_lending",
+        "source_g8g20",
+        "destination_code",
+        "destination_name",
+        "destination_region",
+        "destination_income",
+        "destination_lending",
+        "destination_g8g20",
+        "firm",
+        "firm_type",
+        "payment_instrument",
+        "access_point",
+        "speed_actual",
+        "cc1_lcu_amount",
+        "cc1_denomination_amount",
+        "cc1_lcu_code",
+        "cc1_lcu_fee",
+        "cc1_lcu_fx_rate",
+        "cc1_fx_margin",
+        "cc1_total_cost_pct",
+        "cc2_lcu_amount",
+        "cc2_denomination_amount",
+        "cc2_lcu_code",
+        "cc2_lcu_fee",
+        "cc2_lcu_fx_rate",
+        "cc2_fx_margin",
+        "cc2_total_cost_pct",
+        "inter_lcu_bank_fx",
+        "transparent",
+        "standard_note",
+        "note2",
+        "receiving_network_coverage",
+        "pickup_location",
+        "pickup_method",
+        "date",
+        "corridor"
+      ],
+      "matching_derived_fields": [
+        "period_start",
+        "corridor_label"
+      ],
+      "country": "ECU",
+      "period": "2021_1Q",
+      "provider": "Western Union",
+      "payment_instrument": "Cash",
+      "pickup_method": "Cash",
+      "collection_date": "2021-03-23 00:00:00",
+      "cc1_total_cost_pct": 4.0,
+      "cc2_total_cost_pct": 1.6
+    },
+    {
+      "ids": [
+        "513214469",
+        "513214471"
+      ],
+      "differing_fields": [
+        "id"
+      ],
+      "matching_published_fields": [
+        "period",
+        "source_code",
+        "source_name",
+        "source_region",
+        "source_income",
+        "source_lending",
+        "source_g8g20",
+        "destination_code",
+        "destination_name",
+        "destination_region",
+        "destination_income",
+        "destination_lending",
+        "destination_g8g20",
+        "firm",
+        "firm_type",
+        "payment_instrument",
+        "access_point",
+        "speed_actual",
+        "cc1_lcu_amount",
+        "cc1_denomination_amount",
+        "cc1_lcu_code",
+        "cc1_lcu_fee",
+        "cc1_lcu_fx_rate",
+        "cc1_fx_margin",
+        "cc1_total_cost_pct",
+        "cc2_lcu_amount",
+        "cc2_denomination_amount",
+        "cc2_lcu_code",
+        "cc2_lcu_fee",
+        "cc2_lcu_fx_rate",
+        "cc2_fx_margin",
+        "cc2_total_cost_pct",
+        "inter_lcu_bank_fx",
+        "transparent",
+        "standard_note",
+        "note2",
+        "receiving_network_coverage",
+        "pickup_location",
+        "pickup_method",
+        "date",
+        "corridor"
+      ],
+      "matching_derived_fields": [
+        "period_start",
+        "corridor_label"
+      ],
+      "country": "LBR",
+      "period": "2021_1Q",
+      "provider": "Western Union",
+      "payment_instrument": "Cash",
+      "pickup_method": "Cash",
+      "collection_date": "2021-03-22 00:00:00",
+      "cc1_total_cost_pct": 3.5,
+      "cc2_total_cost_pct": 1.4
+    },
+    {
+      "ids": [
+        "513214493",
+        "513214497"
+      ],
+      "differing_fields": [
+        "id"
+      ],
+      "matching_published_fields": [
+        "period",
+        "source_code",
+        "source_name",
+        "source_region",
+        "source_income",
+        "source_lending",
+        "source_g8g20",
+        "destination_code",
+        "destination_name",
+        "destination_region",
+        "destination_income",
+        "destination_lending",
+        "destination_g8g20",
+        "firm",
+        "firm_type",
+        "payment_instrument",
+        "access_point",
+        "speed_actual",
+        "cc1_lcu_amount",
+        "cc1_denomination_amount",
+        "cc1_lcu_code",
+        "cc1_lcu_fee",
+        "cc1_lcu_fx_rate",
+        "cc1_fx_margin",
+        "cc1_total_cost_pct",
+        "cc2_lcu_amount",
+        "cc2_denomination_amount",
+        "cc2_lcu_code",
+        "cc2_lcu_fee",
+        "cc2_lcu_fx_rate",
+        "cc2_fx_margin",
+        "cc2_total_cost_pct",
+        "inter_lcu_bank_fx",
+        "transparent",
+        "standard_note",
+        "note2",
+        "receiving_network_coverage",
+        "pickup_location",
+        "pickup_method",
+        "date",
+        "corridor"
+      ],
+      "matching_derived_fields": [
+        "period_start",
+        "corridor_label"
+      ],
+      "country": "MEX",
+      "period": "2021_1Q",
+      "provider": "Western Union",
+      "payment_instrument": "Cash",
+      "pickup_method": "Cash",
+      "collection_date": "2021-03-22 00:00:00",
+      "cc1_total_cost_pct": 3.51,
+      "cc2_total_cost_pct": 1.11
+    }
+  ],
+  "duplicate_main_result_sensitivities": [
+    {
+      "scope": "opening-ana",
+      "periods": [
+        "2025_3Q"
+      ],
+      "codes": [
+        "MEX"
+      ],
+      "amount": 200,
+      "all_six_frames_equal": true
+    },
+    {
+      "scope": "opening-ana",
+      "periods": [
+        "2025_3Q"
+      ],
+      "codes": [
+        "MEX"
+      ],
+      "amount": 500,
+      "all_six_frames_equal": true
+    },
+    {
+      "scope": "elena",
+      "periods": [
+        "2024_4Q",
+        "2025_1Q",
+        "2025_3Q"
+      ],
+      "codes": [
+        "MEX"
+      ],
+      "amount": 200,
+      "all_six_frames_equal": true
+    },
+    {
+      "scope": "elena",
+      "periods": [
+        "2024_4Q",
+        "2025_1Q",
+        "2025_3Q"
+      ],
+      "codes": [
+        "MEX"
+      ],
+      "amount": 500,
+      "all_six_frames_equal": true
+    },
+    {
+      "scope": "jiayi-all-latest",
+      "periods": [
+        "2025_3Q"
+      ],
+      "codes": [],
+      "amount": 200,
+      "all_six_frames_equal": true
+    },
+    {
+      "scope": "jiayi-all-latest",
+      "periods": [
+        "2025_3Q"
+      ],
+      "codes": [],
+      "amount": 500,
+      "all_six_frames_equal": true
+    },
+    {
+      "scope": "lea-latest",
+      "periods": [
+        "2025_3Q"
+      ],
+      "codes": [
+        "PHL"
+      ],
+      "amount": 200,
+      "all_six_frames_equal": true
+    },
+    {
+      "scope": "lea-latest",
+      "periods": [
+        "2025_3Q"
+      ],
+      "codes": [
+        "PHL"
+      ],
+      "amount": 500,
+      "all_six_frames_equal": true
+    }
+  ],
+  "broad_duplicate_sensitivity": {
+    "200": {
+      "changed_pooled_medians": 2,
+      "changed_pooled_scores": 40,
+      "before_reference": {
+        "scope": "All available USA-origin corridors",
+        "periods": [
+          "2016_2Q",
+          "2016_3Q",
+          "2016_4Q",
+          "2017_1Q",
+          "2017_2Q",
+          "2017_3Q",
+          "2017_4Q",
+          "2018_1Q",
+          "2018_2Q",
+          "2018_3Q",
+          "2018_4Q",
+          "2019_1Q",
+          "2019_2Q",
+          "2019_3Q",
+          "2019_4Q",
+          "2020_1Q",
+          "2020_2Q",
+          "2020_3Q",
+          "2020_4Q",
+          "2021_1Q",
+          "2021_2Q",
+          "2021_3Q",
+          "2021_4Q",
+          "2022_1Q",
+          "2022_2Q",
+          "2022_3Q",
+          "2022_4Q",
+          "2023_1Q",
+          "2023_2Q",
+          "2023_3Q",
+          "2023_4Q",
+          "2024_1Q",
+          "2024_2Q",
+          "2024_3Q",
+          "2024_4Q",
+          "2025_1Q",
+          "2025_3Q"
+        ],
+        "transfer_amount_usd": 200,
+        "valid_corridors": 42,
+        "minimum_pct": 3.215,
+        "maximum_pct": 10.92
+      },
+      "after_reference": {
+        "scope": "All available USA-origin corridors",
+        "periods": [
+          "2016_2Q",
+          "2016_3Q",
+          "2016_4Q",
+          "2017_1Q",
+          "2017_2Q",
+          "2017_3Q",
+          "2017_4Q",
+          "2018_1Q",
+          "2018_2Q",
+          "2018_3Q",
+          "2018_4Q",
+          "2019_1Q",
+          "2019_2Q",
+          "2019_3Q",
+          "2019_4Q",
+          "2020_1Q",
+          "2020_2Q",
+          "2020_3Q",
+          "2020_4Q",
+          "2021_1Q",
+          "2021_2Q",
+          "2021_3Q",
+          "2021_4Q",
+          "2022_1Q",
+          "2022_2Q",
+          "2022_3Q",
+          "2022_4Q",
+          "2023_1Q",
+          "2023_2Q",
+          "2023_3Q",
+          "2023_4Q",
+          "2024_1Q",
+          "2024_2Q",
+          "2024_3Q",
+          "2024_4Q",
+          "2025_1Q",
+          "2025_3Q"
+        ],
+        "transfer_amount_usd": 200,
+        "valid_corridors": 42,
+        "minimum_pct": 3.21,
+        "maximum_pct": 10.92
+      },
+      "before_order": [
+        "CUB",
+        "GUY",
+        "CPV",
+        "AFG",
+        "LBN",
+        "THA",
+        "ZAF",
+        "JAM",
+        "GHA",
+        "JOR",
+        "SOM",
+        "ARM",
+        "KEN",
+        "CRI",
+        "IDN",
+        "BRA",
+        "DOM",
+        "YEM",
+        "BGD",
+        "COL",
+        "ERI",
+        "CHN",
+        "ETH",
+        "EGY",
+        "LBR",
+        "HTI",
+        "UKR",
+        "NPL",
+        "MEX",
+        "VNM",
+        "PAK",
+        "GTM",
+        "PHL",
+        "NGA",
+        "SLV",
+        "NIC",
+        "PAN",
+        "PER",
+        "SSD",
+        "HND",
+        "ECU",
+        "IND"
+      ],
+      "after_order": [
+        "CUB",
+        "GUY",
+        "CPV",
+        "AFG",
+        "LBN",
+        "THA",
+        "ZAF",
+        "JAM",
+        "GHA",
+        "JOR",
+        "SOM",
+        "ARM",
+        "KEN",
+        "CRI",
+        "IDN",
+        "BRA",
+        "DOM",
+        "YEM",
+        "BGD",
+        "COL",
+        "ERI",
+        "CHN",
+        "ETH",
+        "EGY",
+        "LBR",
+        "HTI",
+        "UKR",
+        "NPL",
+        "MEX",
+        "VNM",
+        "PAK",
+        "GTM",
+        "PHL",
+        "NGA",
+        "SLV",
+        "NIC",
+        "PAN",
+        "PER",
+        "SSD",
+        "HND",
+        "ECU",
+        "IND"
+      ]
+    },
+    "500": {
+      "changed_pooled_medians": 0,
+      "changed_pooled_scores": 2,
+      "before_reference": {
+        "scope": "All available USA-origin corridors",
+        "periods": [
+          "2016_2Q",
+          "2016_3Q",
+          "2016_4Q",
+          "2017_1Q",
+          "2017_2Q",
+          "2017_3Q",
+          "2017_4Q",
+          "2018_1Q",
+          "2018_2Q",
+          "2018_3Q",
+          "2018_4Q",
+          "2019_1Q",
+          "2019_2Q",
+          "2019_3Q",
+          "2019_4Q",
+          "2020_1Q",
+          "2020_2Q",
+          "2020_3Q",
+          "2020_4Q",
+          "2021_1Q",
+          "2021_2Q",
+          "2021_3Q",
+          "2021_4Q",
+          "2022_1Q",
+          "2022_2Q",
+          "2022_3Q",
+          "2022_4Q",
+          "2023_1Q",
+          "2023_2Q",
+          "2023_3Q",
+          "2023_4Q",
+          "2024_1Q",
+          "2024_2Q",
+          "2024_3Q",
+          "2024_4Q",
+          "2025_1Q",
+          "2025_3Q"
+        ],
+        "transfer_amount_usd": 500,
+        "valid_corridors": 42,
+        "minimum_pct": 1.8,
+        "maximum_pct": 10.46
+      },
+      "after_reference": {
+        "scope": "All available USA-origin corridors",
+        "periods": [
+          "2016_2Q",
+          "2016_3Q",
+          "2016_4Q",
+          "2017_1Q",
+          "2017_2Q",
+          "2017_3Q",
+          "2017_4Q",
+          "2018_1Q",
+          "2018_2Q",
+          "2018_3Q",
+          "2018_4Q",
+          "2019_1Q",
+          "2019_2Q",
+          "2019_3Q",
+          "2019_4Q",
+          "2020_1Q",
+          "2020_2Q",
+          "2020_3Q",
+          "2020_4Q",
+          "2021_1Q",
+          "2021_2Q",
+          "2021_3Q",
+          "2021_4Q",
+          "2022_1Q",
+          "2022_2Q",
+          "2022_3Q",
+          "2022_4Q",
+          "2023_1Q",
+          "2023_2Q",
+          "2023_3Q",
+          "2023_4Q",
+          "2024_1Q",
+          "2024_2Q",
+          "2024_3Q",
+          "2024_4Q",
+          "2025_1Q",
+          "2025_3Q"
+        ],
+        "transfer_amount_usd": 500,
+        "valid_corridors": 42,
+        "minimum_pct": 1.8,
+        "maximum_pct": 10.46
+      },
+      "before_order": [
+        "CUB",
+        "GUY",
+        "CPV",
+        "LBN",
+        "SOM",
+        "AFG",
+        "THA",
+        "ZAF",
+        "GHA",
+        "JAM",
+        "KEN",
+        "BRA",
+        "IDN",
+        "DOM",
+        "CRI",
+        "ARM",
+        "COL",
+        "BGD",
+        "JOR",
+        "EGY",
+        "UKR",
+        "NPL",
+        "PAK",
+        "ERI",
+        "ETH",
+        "MEX",
+        "LBR",
+        "PHL",
+        "GTM",
+        "CHN",
+        "NGA",
+        "HTI",
+        "VNM",
+        "YEM",
+        "IND",
+        "ECU",
+        "HND",
+        "NIC",
+        "PAN",
+        "PER",
+        "SSD",
+        "SLV"
+      ],
+      "after_order": [
+        "CUB",
+        "GUY",
+        "CPV",
+        "LBN",
+        "SOM",
+        "AFG",
+        "THA",
+        "ZAF",
+        "GHA",
+        "JAM",
+        "KEN",
+        "BRA",
+        "IDN",
+        "DOM",
+        "CRI",
+        "ARM",
+        "COL",
+        "BGD",
+        "JOR",
+        "EGY",
+        "UKR",
+        "NPL",
+        "PAK",
+        "ERI",
+        "ETH",
+        "MEX",
+        "LBR",
+        "PHL",
+        "GTM",
+        "CHN",
+        "NGA",
+        "HTI",
+        "VNM",
+        "YEM",
+        "IND",
+        "ECU",
+        "HND",
+        "NIC",
+        "PAN",
+        "PER",
+        "SSD",
+        "SLV"
+      ]
+    }
+  },
+  "component_residual_analysis": [
+    {
+      "id": "1220163480",
+      "country": "Dominican Republic",
+      "period": "2016_4Q",
+      "firm": "MoneyGram",
+      "basket": 200,
+      "fee_currency": "USD",
+      "principal": "200",
+      "fee": "5",
+      "margin_pct": "2.8199999999999998",
+      "published_pct": "7.8200000000000003",
+      "reconstructed_pct": "5.3199999999999998",
+      "published_minus_components_pp": "2.5000000000000005",
+      "published_minus_components_usd": "5.0000000000000010",
+      "conditional_nearest_cent_bound_pp": "0.012500",
+      "outside_conditional_rounding_bound": true
+    },
+    {
+      "id": "1220174030",
+      "country": "El Salvador",
+      "period": "2017_4Q",
+      "firm": "Western Union",
+      "basket": 200,
+      "fee_currency": "USD",
+      "principal": "200",
+      "fee": "10",
+      "margin_pct": "0",
+      "published_pct": "5.5",
+      "reconstructed_pct": "5.00",
+      "published_minus_components_pp": "0.50",
+      "published_minus_components_usd": "1.00",
+      "conditional_nearest_cent_bound_pp": "0.012500",
+      "outside_conditional_rounding_bound": true
+    },
+    {
+      "id": "1220194555",
+      "country": "Ghana",
+      "period": "2019_4Q",
+      "firm": "MoneyGram",
+      "basket": 200,
+      "fee_currency": "USD",
+      "principal": "200",
+      "fee": "1.99",
+      "margin_pct": "6.4199999999999999",
+      "published_pct": "8.9199999999999999",
+      "reconstructed_pct": "7.4149999999999999",
+      "published_minus_components_pp": "1.5050000000000000",
+      "published_minus_components_usd": "3.0100000000000000",
+      "conditional_nearest_cent_bound_pp": "0.012500",
+      "outside_conditional_rounding_bound": true
+    },
+    {
+      "id": "1220194556",
+      "country": "Ghana",
+      "period": "2019_4Q",
+      "firm": "MoneyGram",
+      "basket": 200,
+      "fee_currency": "USD",
+      "principal": "200",
+      "fee": "0",
+      "margin_pct": "6.4199999999999999",
+      "published_pct": "7.4199999999999999",
+      "reconstructed_pct": "6.4199999999999999",
+      "published_minus_components_pp": "1.0000000000000000",
+      "published_minus_components_usd": "2.0000000000000000",
+      "conditional_nearest_cent_bound_pp": "0.012500",
+      "outside_conditional_rounding_bound": true
+    },
+    {
+      "id": "1220163480",
+      "country": "Dominican Republic",
+      "period": "2016_4Q",
+      "firm": "MoneyGram",
+      "basket": 500,
+      "fee_currency": "USD",
+      "principal": "500",
+      "fee": "5",
+      "margin_pct": "2.8199999999999998",
+      "published_pct": "4.8200000000000003",
+      "reconstructed_pct": "3.8199999999999998",
+      "published_minus_components_pp": "1.0000000000000005",
+      "published_minus_components_usd": "5.0000000000000025",
+      "conditional_nearest_cent_bound_pp": "0.01100",
+      "outside_conditional_rounding_bound": true
+    },
+    {
+      "id": "1220174030",
+      "country": "El Salvador",
+      "period": "2017_4Q",
+      "firm": "Western Union",
+      "basket": 500,
+      "fee_currency": "USD",
+      "principal": "500",
+      "fee": "10",
+      "margin_pct": "0",
+      "published_pct": "2.2000000000000002",
+      "reconstructed_pct": "2.00",
+      "published_minus_components_pp": "0.2000000000000002",
+      "published_minus_components_usd": "1.0000000000000010",
+      "conditional_nearest_cent_bound_pp": "0.01100",
+      "outside_conditional_rounding_bound": true
+    }
+  ],
+  "anomaly_source_notes": [
+    {
+      "id": "1220163480",
+      "standard_note": "",
+      "note2": "",
+      "payment_instrument": "Bank account transfer",
+      "access_point": "Internet",
+      "date": "2016-11-11"
+    },
+    {
+      "id": "1220174030",
+      "standard_note": "Card payment",
+      "note2": "",
+      "payment_instrument": "Debit/credit card",
+      "access_point": "Internet",
+      "date": "2017-11-09"
+    },
+    {
+      "id": "1220194555",
+      "standard_note": "Economy service",
+      "note2": "",
+      "payment_instrument": "Bank account transfer",
+      "access_point": "Internet",
+      "date": "2019-10-28"
+    },
+    {
+      "id": "1220194556",
+      "standard_note": "Economy service",
+      "note2": "",
+      "payment_instrument": "Bank account transfer",
+      "access_point": "Internet",
+      "date": "2019-10-28"
+    },
+    {
+      "id": "928234770",
+      "standard_note": "",
+      "note2": "",
+      "payment_instrument": "Cash",
+      "access_point": "Agent",
+      "date": "2023-05-11"
+    }
+  ],
+  "existing_boxplot_defaults": {
+    "function_signature": "(X, whis=1.5, bootstrap=None, labels=None, autorange=False)",
+    "rc_whiskers": 1.5
+  },
+  "r5_available": {
+    "commit": "34455962fc2230beee08af89244ee06cf0500d4c",
+    "branches": [
+      "origin/feature/mvp-change-requests"
+    ],
+    "provenance": {
+      "source_url": "https://datacatalogfiles.worldbank.org/ddh-published/0037898/DR0095523/rpw_dataset_2011_2025_q3.xlsx",
+      "filename": "rpw_dataset_2011_2025_q3.xlsx",
+      "bytes": 50780339,
+      "sha256": "f1d7265b1856d61812c158d3d03fae686dbff58735deabe016a6bfe23482d2a8",
+      "downloaded_at_utc": "2026-12-02T03:26:48+00:00",
+      "read_at_utc": "2026-12-02T03:38:49.367602+00:00",
+      "sheet": "Dataset (from Q2 2016)",
+      "published_columns": 42,
+      "modern_rows_read": 204469,
+      "usa_rows": 29542,
+      "original_modified": false
+    },
+    "recorded_comparisons": 20741,
+    "recorded_failures": 0,
+    "ledger_fields": [
+      "selection",
+      "metric",
+      "independent",
+      "app",
+      "result"
+    ],
+    "selection_labels": [
+      "ACS mapping",
+      "ACS source",
+      "ACS values",
+      "All USA corridors | Q3 2025 | USD 200 | Community + ACS",
+      "All USA corridors | Q3 2025 | USD 200 | Cost & disclosure",
+      "All USA corridors | Q3 2025 | USD 500 | Cost & disclosure",
+      "Calendar coverage",
+      "Calendar preset",
+      "Display-filter invariance",
+      "Elena case: supporting profile analysis",
+      "Lea case: supporting paired analysis",
+      "Mexico | Q1 2017 | USD 200 | exclusion check",
+      "Mexico | latest four calendar quarters | USD 200",
+      "No community evidence",
+      "Preserved live provider export"
+    ],
+    "id_metric_hits": {
+      "1022194512": 0,
+      "1022194760": 0,
+      "1218204269": 0,
+      "1220163480": 0,
+      "1220163617": 0,
+      "1220163751": 0,
+      "1220174030": 0,
+      "1220184243": 0,
+      "1220194506": 0,
+      "1220194555": 0,
+      "1220194556": 0,
+      "1220194750": 0,
+      "320204542": 0,
+      "320204777": 0,
+      "325194343": 0,
+      "513214258": 0,
+      "513214469": 0,
+      "513214493": 0,
+      "620163864": 0,
+      "625194601": 0,
+      "630204474": 0,
+      "920163598": 0,
+      "920163762": 0,
+      "928234770": 0
+    },
+    "scope": "Read committed evidence only; no independent rerun and no merge. ID metric absence is not proof no original row exists."
+  }
+}
