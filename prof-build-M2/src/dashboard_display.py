@@ -1,4 +1,4 @@
-"""Dashboard-only labels and formatting; stored numbers and exports stay exact."""
+"""Readable labels and formatting for analysis displays."""
 import math
 
 import pandas as pd
@@ -145,7 +145,7 @@ def readable_frame(data, positions, undisclosed=None):
 
 
 def comparison_display(results):
-    """Numeric dashboard comparison; HTML briefing retains its existing formatter."""
+    """Build the comparison view with numeric values ready for display formatting."""
     df = results.corridor_summary
     return pd.DataFrame({
         'Receiving country': df.receiving_country,

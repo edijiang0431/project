@@ -8,7 +8,12 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from .contracts import *
-from .dashboard_presentation import (COMMUNITY_MODE, COST_MODE, POOLING, DIRECTION, comparison_table, current_warnings, score_contributions, small_sample_messages, cost_axis_range)
+from .dashboard_display import comparison_display, readable_frame
+from .dashboard_presentation import (
+    COMMUNITY_MODE, COST_MODE, POOLING, DIRECTION, QUARTERLY_COST_SAMPLE_CAUTION,
+    cost_axis_range, cost_sample_messages, current_warnings, pricing_caveats,
+    quarterly_cost_sample_groups, score_contributions, small_sample_messages,
+)
 from .evidence_summaries import channel_cost_comparison, cost_coverage, key_findings, fee_distribution, service_cost_breakdown
 
 EXPLANATION = '''Scores support staff judgment; staff decide priorities. Relative cost uses all available USA-origin corridors for the selected periods and basket, before filtering displayed countries. Changing only displayed countries does not change that reference. Bounds may change with periods, basket or data version. At least two valid reference medians are required. Equal medians normalize to zero, not zero actual cost. Positive-weight components are required; a missing zero-weight component contributes zero without redistribution. Community evidence is a documented researcher rating or an optional ACS population-share proxy. The latter is not remittance participation or community need; its source, survey period, point estimates and margins of error appear in the applied evidence snapshot.'''
@@ -150,6 +155,13 @@ def header_html(results,export_time=None):
     diagnostics='<details open><summary>Preparation provenance and validation</summary><pre>'+escape(provenance)+'</pre><h3>Preparation validation summary</h3>'+bullet_list(p.validation_summary)+'<h3>Comparison with retained reference baseline</h3>'+bullet_list(p.change_summary)+'<h3>Preparation warnings</h3>'+bullet_list(p.preparation_warnings)+'</details><h3>Runtime validation warnings</h3>'+bullet_list(m.runtime_validation_warnings)
     return '<p class="eyebrow">CHIRLA • Campaign research • Local briefing</p><h1>RemitRight LA</h1><p>Know what you really pay. Compare historical U.S. remittance evidence to support a staff-selected outreach shortlist. Mexico is illustrative, not a recommendation.</p><p class="notice">Historical quotes. Check current prices and community relevance before publishing. No personal member records are used.</p><h2>Current analysis & provenance</h2><p>Survey quarters, actual collection dates, preparation timestamp and export timestamp are distinct. Community evidence may be a researcher rating or an ACS community-size proxy; consult its rationale and source.</p>'+table+diagnostics
 
+def caution_list(title, messages):
+    if not messages:
+        return ''
+    items = ''.join('<li>' + escape(message) + '</li>' for message in messages)
+    return '<div class="notice"><p>' + escape(title) + '</p><ul>' + items + '</ul></div>'
+
+
 def body_sections(results,preview=None):
     validate_results(results)
     m=results.metadata
@@ -165,10 +177,28 @@ def body_sections(results,preview=None):
         sections.append('<p>Community relevance is excluded from this score. Any supplied community evidence remains descriptive only. Relative cost uses the shared USA-corridor reference for the selected periods and basket.</p>')
     evidence = pd.DataFrame([vars(r) for r in m.validated_relevance_snapshot])
     sections.append('<details><summary>Applied community evidence snapshot</summary>' + (formatted_table(evidence, exact=True) if not evidence.empty else '<p>No community evidence was applied. Missing evidence is not inferred.</p>') + '</details>')
-    sections.extend('<p class="notice">'+escape(message)+'</p>' for message in current_warnings(results))
+    sections.extend('<p class="notice">'+escape(message)+'</p>' for message in
+                    (*current_warnings(results), *pricing_caveats(results)))
     if m.matching_row_count==0:
         return sections+['<h2>No matching quotes</h2><p>Showing 0 of 0 service rows</p><h2>Limitations & attribution</h2><p>'+escape(LIMITATIONS)+'</p><p>Remittance Prices Worldwide, World Bank Group · CC BY 4.0. Adaptation: cleaned USA quotes and derived summaries.</p>']
-    sections += ['<h2>Corridor comparison</h2><p>'+escape(EXPLANATION)+'</p>',formatted_table(comparison_table(results)), '<details><summary>Exact score components and calculated fields</summary>'+formatted_table(score_contributions(results), exact=True)+formatted_table(results.corridor_summary, exact=True)+'</details>','<h2>Fees & exchange-rate margins</h2><p>Fees: actual currency units. FX margins: percent, grouped separately by currency. Each metric has its own eligible observation count.</p>',formatted_table(results.fee_summary),formatted_table(results.fx_margin_summary),'<h2>Quarter-specific evidence</h2><p>Selected quarters with no usable value show gaps (No data). Rendering positions do not add analytical rows.</p>']
+    comparison = comparison_display(results)
+    sections += [
+        '<h2>Corridor comparison</h2><p>' + escape(EXPLANATION) + '</p>',
+        caution_list('Corridor median cautions', cost_sample_messages(results, 'ranking')),
+        formatted_table(readable_frame(comparison, range(len(comparison)))),
+        '<details><summary>Exact score components and calculated fields</summary>'
+        + formatted_table(score_contributions(results), exact=True)
+        + formatted_table(results.corridor_summary, exact=True) + '</details>',
+        '<h2>Fees & exchange-rate margins</h2><p>Fees: actual currency units. FX margins: percent, grouped separately by currency. Each metric has its own eligible observation count.</p>',
+        formatted_table(results.fee_summary),
+        formatted_table(results.fx_margin_summary),
+        '<h2>Quarter-specific evidence</h2><p>Selected quarters with no usable value show gaps (No data). Rendering positions do not add analytical rows.</p>',
+    ]
+    small_quarters, zero_quarters = quarterly_cost_sample_groups(results)
+    sections += [
+        caution_list(QUARTERLY_COST_SAMPLE_CAUTION, small_quarters),
+        caution_list('No eligible cost quotes; no median is available for', zero_quarters),
+    ]
     sections += [figure_html(f) for f in make_figures(results)]
     sections += ['<h3>Usable-cost coverage for the selected basket</h3><p>Eligible costs / total matching quotes. Transparent missing costs are distinct from non-transparent exclusions. Missing surveys and zero-quote selections have unavailable coverage.</p>', formatted_table(cost_coverage(results))]
     sections += ['<h3>Visible-fee distribution</h3><p>Transparent nonmissing fees only, separated by actual fee currency. Zero visible fee does not mean zero total remittance cost. Service quotes are not customer weights. Box plots show the median, quartiles, whiskers and outlying quotes.</p>', formatted_table(fee_distribution(results))]
