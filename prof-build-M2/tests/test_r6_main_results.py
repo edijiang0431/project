@@ -22,15 +22,11 @@ def prepared_records():
         return list(csv.DictReader(stream))
 
 
-def test_elena_profile_and_start_sensitivity_output(monkeypatch, capsys):
-    # Supply the same pinned prepared bytes through the script's I/O boundary.
-    # Actual median/profile/main functions run unchanged; no Git history needed
-    # by this test, and no claim to repair the script's R10 command is made.
+def test_elena_profile_and_start_sensitivity_output(capsys):
+    # Exercise the actual bundled-file read and unchanged fingerprint guard.
+    # R10 removed the Git I/O boundary; all R6 numerical oracles stay intact.
     script = ROOT / 'cases/elena/verification/verify_elena_trends.py'
     namespace = runpy.run_path(str(script))
-    module_globals = namespace['main'].__globals__
-    blob = (ROOT / 'prof-build-M2/data/rpw_usa_clean.csv.gz').read_bytes()
-    monkeypatch.setattr(module_globals['subprocess'], 'check_output', lambda *args, **kwargs: blob)
     namespace['main']()
     output = capsys.readouterr().out
     basic_count = int(output.split('Basic profiles common to all three: ')[1].splitlines()[0])

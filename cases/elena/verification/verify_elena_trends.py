@@ -1,9 +1,10 @@
 """Reconstructed independent verification of Elena's historical quote evidence.
 
 Reconstructs the earlier in-memory investigation; it is not an archived original.
-Uses only Python's standard library and reads pinned Git blobs without checkout.
+Uses only Python's standard library and fingerprint-checked bundled prepared data.
 Does not import application helpers, change files, or validate the Excel source.
-Run from cases/elena/: python verification/verify_elena_trends.py
+From prof-build-M2: uv run python ../cases/elena/verification/verify_elena_trends.py
+An absolute script path also works from any directory; Git is not required.
 """
 
 import csv
@@ -11,11 +12,10 @@ import gzip
 import hashlib
 import io
 from pathlib import Path
-import subprocess
 from decimal import Decimal
 
 
-COMMIT = '208b0375b0816cb4ea05c17f303a6096ddd3024d'
+CASE_BASELINE_COMMIT = '208b0375b0816cb4ea05c17f303a6096ddd3024d'  # Provenance only; never read from Git.
 DATA_PATH = 'prof-build-M2/data/rpw_usa_clean.csv.gz'
 EXPECTED_SHA256 = 'fe8d6f2921450494ca27ff9503e50e1d24f53934af1bc4bddb02566bac205910'
 PERIODS = ('2024_4Q', '2025_1Q', '2025_3Q')
@@ -63,12 +63,31 @@ def shown(value):
     return 'Unavailable' if value is None else format(value, '.3f')
 
 
-def main():
-    repo = Path(__file__).resolve().parents[3]
-    blob = subprocess.check_output(['git', 'show', COMMIT + ':' + DATA_PATH], cwd=repo)
+def load_prepared_input():
+    """Resolve the submission's file from this script and reject changed bytes."""
+    path = Path(__file__).resolve().parents[3] / DATA_PATH
+    try:
+        blob = path.read_bytes()
+    except OSError as exc:
+        raise ValueError(
+            f'Cannot read required prepared input: {path}. {exc}. '
+            f'Extract the complete submission ZIP, keeping {DATA_PATH} and '
+            'cases/elena/verification/verify_elena_trends.py in their original folders, then retry.'
+        ) from exc
     digest = hashlib.sha256(blob).hexdigest()
     if digest != EXPECTED_SHA256:
-        raise ValueError('Unexpected prepared data fingerprint: ' + digest)
+        raise ValueError(
+            f'Prepared input fingerprint mismatch: {path}. '
+            f'Expected SHA-256: {EXPECTED_SHA256}; observed SHA-256: {digest}. '
+            'Restore the matching prepared file from the case submission ZIP and retry. '
+            'Do not change the expected fingerprint or substitute a different dataset; '
+            'if no matching file is available, ask the team for the complete case submission.'
+        )
+    return blob, digest
+
+
+def main():
+    blob, digest = load_prepared_input()
     all_rows = list(csv.DictReader(io.StringIO(gzip.decompress(blob).decode('utf-8-sig'))))
     rows = [row for row in all_rows if row['source_code'] == 'USA' and row['destination_code'] == 'MEX']
     if len({row['id'] for row in rows}) != len(rows):
@@ -80,7 +99,8 @@ def main():
                 raise ValueError('Selected quote does not represent the specified USD 200 basket')
 
     print('RECONSTRUCTED CHECK; no application calculation helpers; prepared data only')
-    print('Commit:', COMMIT)
+    print('Prepared input (relative to submission root):', DATA_PATH)
+    print('Historical case baseline (provenance only):', CASE_BASELINE_COMMIT)
     print('Prepared SHA-256:', digest)
     print('Mexico records in full available history:', len(rows))
     print('\nQUARTERS: total eligible nontransparent transparent_missing median_pct')
@@ -139,4 +159,7 @@ def main():
 
 
 if __name__ == '__main__':
-    main()
+    try:
+        main()
+    except ValueError as exc:
+        raise SystemExit(str(exc)) from exc

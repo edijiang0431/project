@@ -735,3 +735,112 @@ Compared against9797b0f: no existing src calculation/presentation/export module,
 R9.1(a), (b) visible dashboard rounding, and (c) are implemented and verified locally as described, not certified on a deployed final app. After an authorized final deployment, repeat fresh-session startup, stale/update/export/download behavior, representative headings/numbers/payout/cautions, and refresh historical screenshots/video against that exact live commit. Recheck native CSV download there and assess assistive-technology precision if required. Historical images do not show this final local change. R5 remains in progress externally; branch and evidence pending. R10, export-warning extensions/pending scope decision and the reference-rate concern remain open. No shared-branch merge or deployment was performed.
 
 Final repository check: fetched origin again before staging; integration HEAD/origin remained0/0 at9797b0f with no concurrent remote integration commit. Reviewed the final app/test/helper diff and staged only the five scoped files above. `git diff --cached --check` passed. The local Streamlit test server was stopped after browser checks; interrupting its Windows connection emitted a pipe ConnectionResetError during shutdown, separate from the passing application tests. No deployment or shared-branch update occurred.
+
+## R10 — Elena prepared-data verification without Git history (2026-12-01)
+
+### State, input identity and scoped implementation
+
+Read AGENTS.md and current hardening notes through aa6daec; inspected local status/history and fetched origin. Working branch integration/module13-team was clean at aa6daec256ca9e30d8f76bf54571d4cad4295124, HEAD/origin ahead/behind 0/0. No concurrent local work was present to overwrite.
+
+Before changing the loader, compared (1) `git show 208b0375b0816cb4ea05c17f303a6096ddd3024d:prof-build-M2/data/rpw_usa_clean.csv.gz`, (2) `git show HEAD:prof-build-M2/data/rpw_usa_clean.csv.gz`, and (3) the working file. **All three are 923,613 bytes with SHA-256 `fe8d6f2921450494ca27ff9503e50e1d24f53934af1bc4bddb02566bac205910`**, identical to the script's existing recorded EXPECTED_SHA256. Git was used for this one-time authoring comparison, not by the repaired verifier. The expected fingerprint and source data were not changed.
+
+The verifier now resolves `Path(__file__).resolve().parents[3] / 'prof-build-M2/data/rpw_usa_clean.csv.gz'`, reads those bundled bytes, and verifies the original SHA-256 **before decompressing or calculating**. It uses only the standard library, without subprocess/Git calls or app calculation imports. Missing/unreadable input reports the resolved file and asks the user to extract the complete submission ZIP with the original directory structure. Mismatched input reports expected/observed SHA-256 and asks the user to restore the matching submitted prepared file or obtain the complete case submission; it explicitly says not to change the fingerprint/substitute data. CLI failures exit nonzero with the useful message and no plausible numerical output.
+
+The old commit constant is retained as CASE_BASELINE_COMMIT for historical provenance only, never used to load data. Output now prints the bundled repository-relative input and labels that historical commit as provenance only. The saved historical output file remains unmodified. This is independent arithmetic/profile verification of **prepared data**, not original-workbook verification or evidence of the live deployment's code version. R5 remains in progress externally; branch and evidence pending.
+
+Files changed: `cases/elena/verification/verify_elena_trends.py`; new `prof-build-M2/tests/test_elena_zip_verification.py`; the existing Elena test's obsolete Git-I/O fixture in `prof-build-M2/tests/test_r6_main_results.py`; this appended notes section. No application code/calculations/weights/data, report Markdown/PDF, screenshots, dependencies, other case scripts or prior R6 evidence files were changed.
+
+### Commands and focused regression results
+
+Project environment: existing prof-build-M2/.venv through uv; PYTHONUTF8=1, PYTHONDONTWRITEBYTECODE=1, UV_CACHE_DIR=task work/uv-cache, TEMP/TMP=task work. From prof-build-M2:
+
+```text
+uv run pytest -q -p no:cacheprovider tests/test_elena_zip_verification.py tests/test_r6_main_results.py::test_elena_profile_and_start_sensitivity_output --basetemp ../../pytest-r10-focused
+.....                                                                    [100%]
+5 passed in 2.17s
+
+uv run python ../cases/elena/verification/verify_elena_trends.py
+```
+
+Both commands exited 0. The existing documented uv command succeeds unchanged. The four new regression cases extract the actual distributed script/data/saved-output files from a newly made case ZIP; run the real script under an absolute interpreter with `-I -B`, PATH empty, no .git or app modules; exercise application-folder and unrelated working directories; compare every calculated evidence line; and require clear, nonzero missing/mismatched-input errors before output. Negative tests modify only disposable extracted test inputs. The separate R6 test now exercises the actual bundled-file read and hash guard instead of mocking subprocess.check_output; **all numerical/profile/sensitivity assertions are unchanged**.
+
+### Fresh complete tracked-source ZIP acceptance
+
+Also tested a complete candidate submission archive, independently of the focused fixture ZIP. Staged only the scoped script/test files, then ran `prof-build-M2/.venv/Scripts/python.exe -B ../r10_check.py` from the repository root. That scratch orchestrator ran these actual Git preparation commands (Git is needed to make this test archive, never to run the extracted verifier):
+
+```text
+git write-tree
+# returned 9dd929215fc19ada913af25195bb91fbaa3f43ce
+git archive --format=zip --output <task-work>/r10-check/submission.zip 9dd929215fc19ada913af25195bb91fbaa3f43ce
+```
+
+The 272-member archive had SHA-256 `e25ad0b0cb27cc5ee7f1360adc602ab483f0580e0a26ee9ff70f445b1732cba6`. It contains the actual staged script, tests and tracked prepared input, honors .gitattributes/export-ignore, and contains no .git path. Python zipfile extracted it once into the previously nonexistent task-work/r10-check/extracted directory, validating each extraction path. **No data file or other input was copied in after extraction.** The extracted input's SHA-256 is the original expected fingerprint above. Asserted script/data bytes equal the candidate checkout. This candidate tree precedes only this appended documentation; its script/test/data bytes are the final tested bytes.
+
+Using the absolute existing Python interpreter `C:/Users/nr_pr/Documents/Codex/2026-12-01/integrate-our-five-teammates-module-13/work/project/prof-build-M2/.venv/Scripts/python.exe`, each command below used `-I -B`, an empty PATH (so no Git executable can be found), and exited 0:
+
+| Check | Script argument | Working directory | Actual comparison |
+|---|---|---|---|
+| Checkout, other CWD | absolute work/project/cases/elena/verification/verify_elena_trends.py | task work/r10-check | 81 unchanged saved evidence lines |
+| Full extracted ZIP, application CWD | absolute work/r10-check/extracted/cases/elena/verification/verify_elena_trends.py | task work/r10-check/extracted/prof-build-M2 | 81 unchanged saved evidence lines |
+| Full extracted ZIP, other CWD | same extracted absolute script path | task work/r10-check | 81 unchanged saved evidence lines |
+
+The interpreter is an external test runtime, not an input copied into the submission; this command needs only Python's standard library. The archive intentionally contains no .venv, Git object database, app import path injection or separately supplied source data. Raw scratch run output/commands and summary are under task work/r10-check; the committed regression reproduces the no-Git execution/output/error assertions without that scratch orchestrator. This is a local candidate-ZIP acceptance result, not certification of an eventual separately packaged/uploaded final submission.
+
+### Output comparison and unchanged definitions
+
+Compared current stdout with `cases/elena/verification/elena-verification-output.txt`: the first RECONSTRUCTED CHECK line is unchanged; the former `Commit: 208b0375...` line is replaced by two explicit input/provenance lines. **All remaining 81 lines match exactly after newline normalization**, including the fingerprint, counts, profile keys/unmatched records, 37-quarter history, sensitivities and final caution. There is no numerical difference to explain or silently revise.
+
+Representative unchanged results: Mexico history 1,329 records; selected quarters 2024_4Q/2025_1Q/2025_3Q each 46 total/46 eligible, medians 4.620/4.715/4.485 percent; 2025_2Q absent globally and median Unavailable. Basic common profiles 43, medians 4.610/4.700/4.600 percent; strict common profiles 31, medians 4.610/4.590/4.370 percent. Endpoint-minus-start differences remain +0.185, -0.215, 0.000, -0.135 percentage points for the four documented starts. These profile comparisons remain case-only supporting analyses, not built-in app outputs or proof of identical products.
+
+An additional AST comparison against aa6daec asserted exact equality of all six calculation helper definitions (eligible, median, normalized, signature, profiles, shown), and every main calculation/report statement after loading, except the explicitly changed provenance-header prints. Actual output: `AST parity: all six calculation helpers and every main calculation/report statement unchanged, excluding input loading and provenance header.` Exit 0.
+
+### R6 refresh limited to the affected Elena boundary
+
+Because the R6 test's former subprocess fixture would reference a removed API, removed that fixture and refreshed only its four existing faults M20–M23, reusing their unchanged specifications from verification/r6/run_mutations.py. Did not rerun the quarterly mutation or the unrelated matrix. Each fault was introduced separately in the full extracted **isolated copy**, never in the working script. The exact-byte original was restored in a finally block after each fault and the same selected test passed again. Assertions and expected values were not weakened.
+
+For baseline, each mutant and each restoration, the actual command shape was the absolute existing Python interpreter followed by `-B -m pytest -q -p no:cacheprovider --tb=short --basetemp <task-work>/r10-check/pytest-<label> tests/test_r6_main_results.py::test_elena_profile_and_start_sensitivity_output`, with CWD task-work/r10-check/extracted/prof-build-M2. Correct baseline: `1 passed in 1.29s` (exit 0). Actual numerical failure excerpts:
+
+| Original R6 fault | Deliberate change, isolated only | Actual wrong-result assertion | Mutant / restored exit |
+|---|---|---|---|
+| M20-profile-uses-quote-id | Add id to the seven basic profile matching fields | `E   assert 0 == 43` | 1 / 0 |
+| M21-profile-mean | Replace `(values[(n - 1) // 2] + values[n // 2]) / 2 if n else None` with `sum(values) / n if n else None` | `At index 0 diff: ['2024_4Q', '43', '4.811'] != ['2024_4Q', '43', '4.610']` | 1 / 0 |
+| M22-strict-profile-rule | Replace `profiles(selected[period], STRICT_FIELDS)` with `profiles(selected[period], FIELDS)` | `E   assert 43 == 31` | 1 / 0 |
+| M23-start-difference-sign | Replace `shown(end - history[period])` with `shown(history[period] - end)` | `At index 0 diff: ['2023_4Q', '4.300', '-0.185'] != ['2023_4Q', '4.300', '0.185']` | 1 / 0 |
+
+All four failed for the intended numerical/profile error, not an import, syntax, KeyError, collection or environment error. The scratch orchestrator exited 0 and verified restored isolated script bytes equal the working script. Original9797b0f logs/hashes remain historical and unmodified; this refresh establishes their affected E2/E3 assertions still catch those errors with the new file-reading boundary. Remaining calculation modules, data, R6 test oracles and mutation definitions are unchanged.
+
+### Final correct-code suite
+
+After the last script/test edits, from prof-build-M2:
+
+```text
+uv run pytest -q --basetemp ../../pytest-r10-final-suite
+........................................................................ [ 40%]
+........................................................................ [ 81%]
+.................................                                        [100%]
+177 passed in 53.76s
+```
+
+Exit 0; the full suite ran once after final code/test changes. This includes the previous173 cases plus4 new ZIP/error regression cases. Scoped staged whitespace checks passed. No intentional error was staged or committed, and no application/data change was needed.
+
+### Deferred report wording — R10 documentation remains pending
+
+Inspected Markdown sources plus actual PDF text with the PDF skill/bundled pypdf, read-only; did not regenerate PDFs or claim a layout review. Required later edits are precise:
+
+1. **Case2.1, validation.md:163** and **validation.pdf physical page13** currently say: “Regardless of the checked-out branch, it reads the frozen prepared CSV stored at commit 208b0375 through git show” and “It does not read the working-folder CSV”. Those statements are now obsolete. The adjoining references to a SHA verified in supplied live screenshots must not imply screenshots establish the submitted input or final-live version.
+2. The same paragraph appears at **cases/elena/elena-remittance-trends.md:191**, **cases/elena/elena-remittance-trends-final.md:105**, and **cases/elena/elena-remittance-trends.pdf physical page10**. The standalone PDF also still prints obsolete `cases/verification/verify_elena_trends.py` and `cases/verification/elena-verification-output.txt` paths, including `uv run python ../cases/verification/verify_elena_trends.py`; those need the current cases/elena/verification paths in the later PDF task.
+3. **validation.md:161 / validation.pdf p12**, case Markdown:189/final Markdown:103 and standalone PDF p10 say “reads the exact committed prepared-data blob”. Clarify “reads the bundled prepared CSV and verifies its recorded SHA-256 before calculating”. Retain the explicit prepared-data-only/reconstruction qualification. The historical Data version paragraph identifying208b0375 and its fingerprint remains valid as provenance; clarify it is not a runtime Git lookup or evidence of the deployment commit.
+4. **cases/verification/README.md:16** says “Only location assumptions changed. The verifier still checks the frozen data at commit `208b0375` and its required SHA-256.” Replace with the current bundled-file/hash behavior. **verification/r6/README.md:55–57** describes the former Git-I/O mock and says the standalone invocation is unrepaired; update that explanation later to the real bundled-file test plus this R10/R6 refresh. Earlier hardening entries and the recorded output's old Commit line are historical evidence and should remain preserved/clearly contextualized, not rewritten as new runs.
+
+Proposed replacement paragraph for case2.1 and the related case documents (pending, **not applied**):
+
+> Run `uv run python ../cases/elena/verification/verify_elena_trends.py` from prof-build-M2, or invoke Python with the script's absolute path from another directory. The script reads the submitted `prof-build-M2/data/rpw_usa_clean.csv.gz` using a path relative to the script, verifies SHA-256 `fe8d6f2921450494ca27ff9503e50e1d24f53934af1bc4bddb02566bac205910` before calculating, and requires no Git history. Missing or mismatched input stops the check with recovery instructions. Commit208b0375 identifies the historical case baseline only. This is a reconstructed independent prepared-data check, not original-workbook verification or proof of the deployed code version; screenshots remain historical.
+
+**Status:** Elena's scoped R10 technical ZIP/runtime repair is verified locally. **R10 report wording remains pending** until the authorized final-document task updates the listed text/paths and includes the archive/input/output evidence; eventual final ZIP packaging must retain these tracked files together. The broader verification/check_mvp_numbers.py Git-metadata dependency noted in the prior audit is unchanged and this task does not certify that separate command as ZIP-compatible. R5 stays external; no original-workbook claim was added. No shared-branch merge/push, deployment, deletion of branches or other feedback implementation occurred.
+
+Additional replacement wording queued for the deferred documentation task:
+
+- cases/verification/README.md:16: “The verifier reads the bundled prepared CSV relative to its own script path and checks the recorded SHA-256 before calculating; Git history is not required. Commit208b0375 is historical baseline provenance only. The submitted PDF has not yet been regenerated with this updated behavior and current paths.”
+- verification/r6/README.md:55–57: “Elena tests call the script's main function through its real bundled-file reader and unchanged fingerprint guard. The numerical/profile/sensitivity oracles remain unchanged; the R10 refresh caught the original M20–M23 faults and every restored copy passed. The standalone prepared-data command also passed from a fresh tracked-source ZIP without Git metadata.”
+
+Final pre-commit check: a second origin fetch still showed HEAD/origin0/0 at aa6daec. Reviewed the staged script/test changes and notes; scoped `git diff --cached --check` passed. Confirmed no diff in app source/data, validation Markdown/PDF, Elena case Markdown/PDF, or existing verification/r6 files. Only the four requested script/test/evidence-note files are included.
