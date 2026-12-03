@@ -1,0 +1,32 @@
+{
+  "app_import_seconds": 2.65580259996932,
+  "timers": {
+    "load_preparation_metadata": {
+      "calls": 1,
+      "inclusive_seconds": 0.04888989997562021
+    },
+    "load_data": {
+      "calls": 1,
+      "inclusive_seconds": 1.0168870000634342
+    },
+    "session.analyze": {
+      "calls": 1,
+      "inclusive_seconds": 0.5000937000149861
+    },
+    "session.matches": {
+      "calls": 1,
+      "inclusive_seconds": 0.16145899996627122
+    },
+    "table": {
+      "calls": 16,
+      "inclusive_seconds": 0.5561946999514475
+    },
+    "show_results": {
+      "calls": 1,
+      "inclusive_seconds": 1.116247700061649
+    }
+  },
+  "main_seconds": 3.5067987999645993,
+  "apptest_wall_seconds": 6.626422299887054,
+  "notes": "One fresh process/session; inclusive nested timers must not be summed; OS caches not flushed."
+}

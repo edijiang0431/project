@@ -1602,3 +1602,200 @@ console output remain scratch only: all24,146 preliminary rows were checked
 byte-for-text identical to rows in the final24,149 ledger, with this preservation
 record in local/ledger-manifest.json. Commit only scoped evidence; no downloaded
 workbook/environment/archive included.
+
+## Approved R7 performance and data-caution repairs — 2026-12-02
+
+Started clean at 24984e4 on integration/module13-team. Read AGENTS.md, current
+notes, investigation-options.md and R5 closure evidence; fresh origin fetch
+confirmed 0/0. The user explicitly approved the method and reason: numeric
+large-grid transport because rendering dominates; isolated export controls to
+avoid rendering unchanged saved results; an eligible published cost >100% caution;
+and retention of published rows/values with specific duplicate/component
+disclosures. No new product approach, source correction or reference-rate warning.
+
+Parallel workers had non-overlapping ownership: performance changed the display
+helper/new numeric-transport tests; cautions changed the new data-caution helper/
+tests. They returned shared UI/export instructions without modifying shared
+files/notes, committing, pushing or deploying. Main integrated sequentially and
+owns these consolidated notes and commits. Their own attributed construction/test
+records remain in verification/r7/performance-worker.md and cautions-worker.md.
+Earlier R7 evidence and both contributors' notes remain untouched/historical.
+
+Implementation commit **339998f54c4f5754d382958177bf83af4966b082**. The
+[R7 repair evidence index](verification/r7/repairs-README.md) records detailed
+rules, commands, actual output, measured limits and remaining questions.
+
+### Changes and observed behavior
+
+- Tables over 262,144 cells use full numeric DataFrames and supported column
+  formatting; smaller tables retain the existing Styler. No row cap/truncation.
+  Labels, units, raw numeric/date sorting, identifiers, full CSV payloads and
+  accessible companions remain. Fixed formats preserve ordinary money/count/
+  percentage precision; tiny-value columns use general notation to avoid false
+  negative zero and long binary tails, sometimes omitting trailing zeros.
+  Blank/dash numeric cells have explicit unavailable/undisclosed explanations;
+  companions retain literal missing text. Original grid AX raw precision remains
+  a framework limitation with the existing readable companion alternative.
+- A no-argument Streamlit export fragment reads live widget state and hashes the
+  selected evidence each invocation, then rechecks session.matches. Session export
+  independently guards again. Pending/invalid selections clear/hide stale downloads.
+  Initial automatic analysis and later explicit Update behavior are preserved.
+- Saved-record diagnostics use the complete validated source and saved IDs, never
+  provider search or pending selections. Preparation/identity/prices must match
+  exactly; tests reject even a 1e-12 source mismatch. Cache holds only the report
+  for the exact saved result/source/preparation; new results replace it. A report
+  from another result is rejected. No calculation-result cache or formula change.
+- Dashboard/notebook-session exports receive complete diagnostic context. Legacy
+  direct snapshot exports still check >100% from saved providers and explicitly
+  label retained-profile/component checks unassessed without their source. No
+  invented hidden fields or false all-clear. The existing dashboard test double
+  now forwards the optional report argument; no assertion was weakened.
+
+| Caution/disclosure | Exact rule | Current examples |
+| --- | --- | --- |
+| Cost exceeds amount sent | Transparent known selected-basket published total cost strictly >100%; exactly 100 excluded; each basket independent | Nepal, 2023 Q2, Western Union, 928234770, USD 200: 100.33%, USD 200.66, one quote. Same selection USD 500 has no flag. Detector does not hardcode the ID |
+| Identical retained profiles | All prepared fields except ID equal, including both baskets, notes, dates and derived fields; missing matches missing | All history: 36 records in 18 groups. India 2016 Q3 IDs 920163598/920163603 are one example. All records retained |
+| Published/component discrepancy | Known disclosed USD fee/margin/total; recorded nominal USD amount equals selected basket; absolute published minus `(fee/nominal*100 + margin)` >0.05 percentage points | Four USD 200 and two USD 500 records, the same sets beyond the conditional nearest-cent envelopes .0125/.011pp. No additional current comparable rows were concealed |
+
+Messages identify count and country/quarter scope; extreme-cost messages include
+provider, ID, percentage and USD equivalent. Nearby app/HTML tables retain every
+flagged record and associated accessible cautions. Accuracy is not independently
+established; original quote/charges should be checked before citation. Matching
+retained fields does not prove distinct sampling units or invalid duplicates.
+The documented removal sensitivity changes some broad medians/scores, not every
+selection. Conditional rounding assumes independent nearest 0.01 rounding in
+each field's units; the publisher convention/cause remain unresolved. Nepal's
+components agree despite its extreme cost, so it is not falsely marked a residual.
+No deduplication, cap, replacement total, changed score, or invented correction.
+
+### End-to-end timings and preservation
+
+Same host/locked environment, 16 logical CPUs, Python 3.14.7, Streamlit 1.66.1,
+pandas 3.0.6, matplotlib 3.11.2, Plotly 7.1.0, PyArrow 26.0.0. Frozen baseline
+24984e4 versus final implementation. Exact workflow: defaults, explicitly load
+No community evidence, all 42 countries/all 37 periods, USD 500, Cost & disclosure,
+weights 2/3,1/3,0, blank provider search, most-recent order, companions closed,
+zero-inclusive chart, 29,542 rows. First call/new session is not an OS-cache flush.
+
+| Whole AppTest operation | Baseline seconds | Final seconds |
+| --- | ---: | ---: |
+| Cold/default startup | 3.454 | 12.078 |
+| First broad Update | 12.549 | 8.847 |
+| Warm broad Update | 12.245 | 9.020 |
+| First broad export, full script in AppTest | 19.082 | 17.471 |
+| Warm broad export, full script in AppTest | 19.924 | 17.896 |
+
+AppTest reruns the complete script for fragment widgets; its figures do not
+measure fragment isolation or client/network latency. Actual browser fragment
+events separately measured 12.186/11.652 seconds for first/warm broad exports:
+saved-render counter stayed 7 and no full-app/render event occurred. Nepal's
+31-row export took 1.052 seconds, counter stayed 15. Server-function timings
+exclude client/network; no unmeasured baseline browser speedup is claimed.
+
+Cold timing varied (initial integration 5.525 seconds; final 12.078), so no startup
+improvement is claimed or unsupported cause assigned. A justified paired fresh-
+process follow-up after the suite measured 6.626 baseline versus 7.158 final;
+main 3.507 versus 4.561 seconds, analysis .500 versus .537, new diagnostics .507
+and an additional input-match guard. The 12-second reading was not reproduced;
+this is a small noisy check, not proof of a universal latency bound. Large HTML
+construction remains material; no latency target/soak/peak-memory certification.
+The preliminary after-run is retained and labelled, with the final rerun justified
+by warning placement/duplicate-message cleanup. Prior investigation timings are
+historical and were not substituted as the fresh baseline.
+
+Exact parity: all six broad result frames and full metadata, scores/rank order,
+all 29,542 unique provider IDs/order, every prior exported provider cell/header/
+missing label/payout/numeric, and both embedded chart hashes match the baseline.
+Only new diagnostic text/tables are added. Prepared SHA-256 remains
+fe8d6f2921450494ca27ff9503e50e1d24f53934af1bc4bddb02566bac205910.
+Raw snapshots, generated 19MB HTML, downloaded data and server scratch logs are
+excluded from commits. Compact measurements/parity and reproducible probes are
+under verification/r7/repairs-* and linked in the new index.
+
+### Commands, checks and independent review
+
+Commands use the existing locked environment, UTF-8/no bytecode, from the root
+or prof-build-M2 as specified in the evidence index. Actual main commands:
+
+```text
+# Repository root; frozen baseline created by git archive 24984e4 and extraction:
+prof-build-M2/.venv/Scripts/python.exe -B verification/r7/benchmark_repairs.py --app-dir ../r7-repair-baseline/prof-build-M2 --output ../r7-repair-baseline-results.json --label baseline-24984e4
+prof-build-M2/.venv/Scripts/python.exe -B verification/r7/benchmark_repairs.py --app-dir prof-build-M2 --output ../r7-repair-final-results.json --label final-r7-repairs
+prof-build-M2/.venv/Scripts/python.exe -B verification/r7/probe_saved_cautions.py
+7 saved/HTML cases passed; all six frames and complete provider membership/order unchanged.
+
+# prof-build-M2:
+.venv/Scripts/python.exe -B -m pytest -q -p no:cacheprovider --basetemp ../../pytest-r7-integration-first2 tests/test_r7_data_cautions.py tests/test_r7_numeric_transport.py tests/test_dashboard.py tests/test_export_consistency.py
+30 passed in 62.14s
+.venv/Scripts/python.exe -B -m pytest -q -p no:cacheprovider --basetemp ../../pytest-r7-saved tests/test_r7_saved_presentation.py
+5 passed in 18.40s
+.venv/Scripts/python.exe -B -m pytest -q -p no:cacheprovider --basetemp ../../pytest-r7-final-suite
+220 passed in 235.96s (0:03:55)
+```
+
+Full suite ran once after final app/test changes. Its 220 passes include existing
+R5/R6/R10 regression coverage; no repeat of the 24,149 original-source comparisons,
+deliberate-error sweeps, original-workbook investigations or earlier R7 workflows.
+New focused export probes cover Nepal 200/500, Cuba, Brazil, Mexico, the India pair
+and Dominican residual; all preserve saved frames/complete membership. Cuba keeps
+4-quote pooled/quarterly cautions. Mexico keeps 2/46, -2.44% and search 3 versus
+briefing 46. Normal Brazil has no new anomaly disclosure. Worker-specific test
+construction corrections remain in their logs; main's initial command named a
+nonexistent test file and ran no tests, then the corrected 30-test command passed.
+
+Interactive local browser used the actual current app functions, wrapped only
+by the timing probe. Observed automatic Mexico defaults; stale old saved results
+and disabled export under pending controls; Nepal's complete 100.33%/USD200.66
+warning and generated 31-row briefing; broad 29,542-row results and report details.
+Visible grid showed 25.00/10.54/10.55/-0.01 without tails. Raw grid AX precision
+remains; companion actual cell text includes 4.485 and 0.20973198. Keyboard Space
+operated its checkbox; provider table has a caption and 18 `th scope=col` headers.
+Observed rows 1–25 and final 29,526–29,542, page 1,182/1,182, with 17 final rows.
+Did not manually inspect all pages; full-range/no-overlap, numeric sorting,
+missing-last and tiny/negative-value properties are protected by refreshed tests.
+Screenshots were viewed only in memory; none saved/overwritten. No screen reader.
+
+Native CSV and HTML Download controls were clicked, but no fresh files were
+observed in expected Downloads locations. No new physical-save success is claimed.
+Generated HTML exists and was parsed/compared; full-precision Arrow/CSV-payload
+tests and prior actual-file evidence remain. This file-capture/tool limitation
+does not prove a download defect; final target-browser saving remains to verify.
+Some browser locator waits expired while UI reruns completed; subsequent visible
+state and trace confirmed completion, so those are not claimed app failures.
+
+Fresh-context reviewer received only requirements, repository rules/diff and
+actual evidence, without implementation chat or worker conclusions. Initial
+code review and final evidence review found **no confirmed defect or overclaim**.
+Reviewer did not edit files or rerun tests. Implementation is committed separately
+from this consolidated evidence/notes record.
+
+### Remaining technical limits versus release/report work
+
+No confirmed functional blocker remains for these approved repairs. Broad HTML
+still takes about 12 seconds in the measured browser/server workflow; startup
+varies and an acceptance target has not been set. Optional grid companions remain
+necessary for readable AX numbers; fresh physical file saves need the target
+browser. These limits are recorded, not converted into fabricated fixes/passes.
+
+Unresolved source questions: quote accuracy/notes; original pre-normalization
+duplicate fields, sampling units/unretained distinctions and errata; included
+charges/nominal conventions/rounding for residuals; raw reference-rate units and
+comparability. They are unresolved questions, not proven errors or inherently
+unfixable limits. R5 technical coverage for the current 13-group inventory remains
+complete; these are not new original-source arithmetic gaps. No reference-rate
+warning, source edit, R5 implementation or changed scoring formula.
+
+Final-live code/data/results/download checks, historical screenshot refresh,
+decision video, final validation/response-letter reconciliation (including R7,
+R5 and R10 wording) remain deferred. R7 is not declared fully closed/handed in.
+Only integration/module13-team may be pushed; no shared-branch merge/deployment.
+
+Additional download-contract check: inspected installed Streamlit 1.66.1's
+DataFrame frontend bundle. Numeric `getCellValue` returns raw cell data; the CSV
+writer serializes that accessor, not formatted `displayData`, using UTF-8 with
+BOM and CSV quoting. Exact snippets and bundle hash are in
+verification/r7/repairs-download-contract.json. This supports the Arrow tests'
+raw numeric/copy/CSV contract without claiming a physical save. No app/framework
+source was patched. Final scoped diff checks pass; fresh origin still points to
+24984e4 (our implementation is one commit ahead), so no teammate commit is
+overwritten. Temporary browser tabs and both task-owned local servers were closed.

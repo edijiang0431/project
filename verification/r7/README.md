@@ -1,5 +1,10 @@
 # R7 technical evidence, 2026-12-02
 
+Later approved repairs and current verification are recorded in
+[R7 repairs and verification](repairs-README.md), implementation339998f.
+The original investigation/check record below retains its original scope and
+attribution; it is not rewritten as new evidence or final-live certification.
+
 This is an evidence index, **not the deferred final hardening report**. All new
 observations use integration code `25bad50be40326d8bc96e16acc900379a7e20c0e`.
 No app, tests, production data, case/report/PDF, screenshot or deployment changed.

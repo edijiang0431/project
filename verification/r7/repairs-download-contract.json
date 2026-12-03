@@ -1,0 +1,11 @@
+{
+  "streamlit_version": "1.66.1",
+  "installed_frontend_bundle": "DataFrame.PZArLJF-.js",
+  "bundle_sha256": "7ff04c3fea625497979d339c980d6830919438ba9477b5c0ee789c39860ad165",
+  "number_column_value_accessor": "getCellValue(e){return e.data??null}",
+  "csv_writer_cell_source": "r.push(e.getCellValue(t([n,a])))",
+  "csv_writer_encoding": "TextEncoder UTF-8 plus BOM, CSV quoting; serializes raw getCellValue, not NumberColumn displayData",
+  "interpretation": "Static installed-source contract plus Arrow regression; not proof a new physical file was saved",
+  "fresh_csv_save_observed": false,
+  "fresh_html_save_observed": false
+}

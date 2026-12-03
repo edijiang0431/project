@@ -1,0 +1,174 @@
+{
+  "label": "integrated-r7-repairs",
+  "app_dir": "C:\\Users\\nr_pr\\Documents\\Codex\\2026-12-01\\integrate-our-five-teammates-module-13\\work\\project\\prof-build-M2",
+  "python": "3.14.7 (main, Aug 14 2026, 15:39:58) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "logical_cpus": 16,
+  "versions": {
+    "streamlit": "1.66.1",
+    "pandas": "3.0.6",
+    "matplotlib": "3.11.2",
+    "plotly": "7.1.0",
+    "pyarrow": "26.0.0"
+  },
+  "prepared_sha256": "fe8d6f2921450494ca27ff9503e50e1d24f53934af1bc4bddb02566bac205910",
+  "settings": {
+    "destinations": "all42",
+    "periods": "all37",
+    "basket": 500,
+    "mode": "Cost & disclosure",
+    "weights": "2/3,1/3,0",
+    "evidence": "No community evidence",
+    "provider_search": "",
+    "companions": "closed",
+    "chart": "Start at zero"
+  },
+  "runs": [
+    {
+      "name": "cold-default-startup",
+      "seconds": 5.525427,
+      "rows": 46
+    },
+    {
+      "name": "load-no-evidence",
+      "seconds": 1.231393,
+      "rows": 46
+    },
+    {
+      "name": "first-broad-update",
+      "seconds": 8.023427,
+      "rows": 29542
+    },
+    {
+      "name": "warm-broad-update",
+      "seconds": 8.043772,
+      "rows": 29542
+    },
+    {
+      "name": "first-broad-export-apptest-full-script",
+      "seconds": 16.129009,
+      "rows": 29542,
+      "export_bytes": 19243872
+    },
+    {
+      "name": "warm-broad-export-apptest-full-script",
+      "seconds": 15.94696,
+      "rows": 29542,
+      "export_bytes": 19243872
+    }
+  ],
+  "frames": {
+    "corridor_summary": {
+      "rows": 42,
+      "columns": [
+        "source_code",
+        "destination_code",
+        "sending_country",
+        "receiving_country",
+        "median_total_cost",
+        "observations",
+        "total_quotes",
+        "non_transparent_quotes",
+        "non_transparent_quote_share",
+        "relevance_rating",
+        "relevance_rationale",
+        "relevance_evidence_source",
+        "relevance_evidence_date",
+        "cost_normalized",
+        "transparency_normalized",
+        "relevance_normalized",
+        "cost_weight",
+        "transparency_weight",
+        "relevance_weight",
+        "campaign_priority_score",
+        "unscored_reasons"
+      ],
+      "sha256": "27bda99ed025133fb9c809eda6e9b0e8b8ef78a7b966b599dfa5dc0d47267182"
+    },
+    "period_summary": {
+      "rows": 1554,
+      "columns": [
+        "source_code",
+        "destination_code",
+        "sending_country",
+        "receiving_country",
+        "reporting_period",
+        "period_start",
+        "median_total_cost",
+        "observations",
+        "total_quotes",
+        "non_transparent_quotes",
+        "non_transparent_quote_share"
+      ],
+      "sha256": "7f406b225e487be953685e52b858c4870f8e869a6210410342def7820008d4fa"
+    },
+    "channel_summary": {
+      "rows": 134,
+      "columns": [
+        "source_code",
+        "destination_code",
+        "sending_country",
+        "receiving_country",
+        "channel_category",
+        "median_total_cost",
+        "observations",
+        "total_quotes",
+        "non_transparent_quotes",
+        "non_transparent_quote_share"
+      ],
+      "sha256": "cb9a07843e1b70f7c21931cbdf36e56633ead5c9d33451fd5f7133d0eb2e9577"
+    },
+    "provider_details": {
+      "rows": 29542,
+      "columns": [
+        "source_code",
+        "destination_code",
+        "sending_country",
+        "receiving_country",
+        "service_id",
+        "provider",
+        "reporting_period",
+        "collection_date",
+        "access_point",
+        "channel_category",
+        "pickup_method",
+        "transparent",
+        "transfer_amount_usd",
+        "transfer_fee",
+        "fee_currency",
+        "exchange_rate_margin",
+        "total_cost_pct"
+      ],
+      "sha256": "163365c928eb80eb08392bb7456632d2fbc22c166369dbe8f76564052a28c281"
+    },
+    "fee_summary": {
+      "rows": 42,
+      "columns": [
+        "source_code",
+        "destination_code",
+        "sending_country",
+        "receiving_country",
+        "fee_currency",
+        "median_transfer_fee",
+        "fee_observations"
+      ],
+      "sha256": "5bd172ce9f22329e5e169abdce28c26ae7032cb8d4dd43bb71a5649fb3f255c8"
+    },
+    "fx_margin_summary": {
+      "rows": 42,
+      "columns": [
+        "source_code",
+        "destination_code",
+        "sending_country",
+        "receiving_country",
+        "fee_currency",
+        "median_exchange_margin",
+        "fx_margin_observations"
+      ],
+      "sha256": "8aea81fb774ea82896dc4b6e0d2981a8278345392c02de0acc809358c017cdff"
+    }
+  },
+  "exact_snapshot_scratch": "..\\r7-repair-after-results.frames.pkl",
+  "frames_unchanged_across_runs": true,
+  "limitations": "First calls in this process/session; no OS cache flush. AppTest executes full scripts even for fragment widgets; real browser fragment timings are separate. No browser/network latency inferred."
+}

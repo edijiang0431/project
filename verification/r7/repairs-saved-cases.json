@@ -1,0 +1,161 @@
+{
+  "prepared_sha256": "fe8d6f2921450494ca27ff9503e50e1d24f53934af1bc4bddb02566bac205910",
+  "cases": [
+    {
+      "country": "NPL",
+      "quarter": "2023_2Q",
+      "basket": 200,
+      "rows": 31,
+      "exceeds_count": 1,
+      "identical_profile_rows": 0,
+      "residual_count": 0,
+      "negative_warnings": [],
+      "caution_tables": [
+        {
+          "title": "Historical quoted cost exceeds the nominal amount sent: 1 selected quotes",
+          "headers": [
+            "Receiving country code",
+            "Receiving country",
+            "Survey quarter",
+            "Provider",
+            "Service ID",
+            "Transfer amount (USD)",
+            "Total cost (%)",
+            "Published total cost (USD)"
+          ],
+          "rows": 1
+        }
+      ],
+      "provider_membership_order_exact": true,
+      "all_six_frames_unchanged": true,
+      "html_sha256": "84df328a59ef2c0a2d077f112bb589e9a62d004f7d350a555b225e58a64788b0"
+    },
+    {
+      "country": "NPL",
+      "quarter": "2023_2Q",
+      "basket": 500,
+      "rows": 31,
+      "exceeds_count": 0,
+      "identical_profile_rows": 0,
+      "residual_count": 0,
+      "negative_warnings": [],
+      "caution_tables": [],
+      "provider_membership_order_exact": true,
+      "all_six_frames_unchanged": true,
+      "html_sha256": "aaf2ad84d0deb0e946fc846cd16e6d029b7e31602078ee6427c3c701cfea40b9"
+    },
+    {
+      "country": "CUB",
+      "quarter": "2025_3Q",
+      "basket": 200,
+      "rows": 4,
+      "exceeds_count": 0,
+      "identical_profile_rows": 0,
+      "residual_count": 0,
+      "negative_warnings": [],
+      "caution_tables": [],
+      "provider_membership_order_exact": true,
+      "all_six_frames_unchanged": true,
+      "html_sha256": "f5200594a352e692a5d518389e706970617f50b98c90153219da33e674ac4e02"
+    },
+    {
+      "country": "BRA",
+      "quarter": "2025_3Q",
+      "basket": 200,
+      "rows": 32,
+      "exceeds_count": 0,
+      "identical_profile_rows": 0,
+      "residual_count": 0,
+      "negative_warnings": [],
+      "caution_tables": [],
+      "provider_membership_order_exact": true,
+      "all_six_frames_unchanged": true,
+      "html_sha256": "3d86b9461dc2b1de445b9afddd652fcd2bd17e4411795be712d6b5e705592a00"
+    },
+    {
+      "country": "MEX",
+      "quarter": "2025_3Q",
+      "basket": 200,
+      "rows": 46,
+      "exceeds_count": 0,
+      "identical_profile_rows": 0,
+      "residual_count": 0,
+      "negative_warnings": [
+        "Mexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving."
+      ],
+      "caution_tables": [],
+      "provider_membership_order_exact": true,
+      "all_six_frames_unchanged": true,
+      "html_sha256": "283da210b02031f4b61abd273d280cf1a91aaaf30ca1ebc31e7c7469e6221b66"
+    },
+    {
+      "country": "IND",
+      "quarter": "2016_3Q",
+      "basket": 200,
+      "rows": 20,
+      "exceeds_count": 0,
+      "identical_profile_rows": 2,
+      "residual_count": 0,
+      "negative_warnings": [
+        "India: 1 of 20 selected historical quotes have a negative total cost. Lowest: -0.03% (service 920163611, 2016 Q3). Check the original quote and current terms before treating a negative value as an available saving."
+      ],
+      "caution_tables": [
+        {
+          "title": "Identical retained profiles: 2 selected records in 1 groups",
+          "headers": [
+            "Receiving country code",
+            "Receiving country",
+            "Survey quarter",
+            "Provider",
+            "Service ID",
+            "Transfer amount (USD)",
+            "Total cost (%)",
+            "Published total cost (USD)",
+            "Matching retained-profile group",
+            "Matching saved records (count)"
+          ],
+          "rows": 2
+        }
+      ],
+      "provider_membership_order_exact": true,
+      "all_six_frames_unchanged": true,
+      "html_sha256": "4565e499e122079faf48bc07163879e5373ec45400bc3e581d68a91694b42341"
+    },
+    {
+      "country": "DOM",
+      "quarter": "2016_4Q",
+      "basket": 200,
+      "rows": 23,
+      "exceeds_count": 0,
+      "identical_profile_rows": 0,
+      "residual_count": 1,
+      "negative_warnings": [],
+      "caution_tables": [
+        {
+          "title": "Published total differs from visible components: 1 selected quotes",
+          "headers": [
+            "Receiving country code",
+            "Receiving country",
+            "Survey quarter",
+            "Provider",
+            "Service ID",
+            "Transfer amount (USD)",
+            "Total cost (%)",
+            "Published total cost (USD)",
+            "Recorded transfer amount (USD)",
+            "Visible transfer fee (USD)",
+            "Exchange-rate margin (%)",
+            "Visible fee plus FX margin (%)",
+            "Published minus visible components (percentage points)",
+            "Published minus visible components (USD)",
+            "Conditional rounding envelope (percentage points)"
+          ],
+          "rows": 1
+        }
+      ],
+      "provider_membership_order_exact": true,
+      "all_six_frames_unchanged": true,
+      "html_sha256": "3001de3f35c3513ddff13deceeeb96457323326976e2a1867f5e5e9b4616cb0e"
+    }
+  ]
+}

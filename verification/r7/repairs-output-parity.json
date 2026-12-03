@@ -1,0 +1,51 @@
+{
+  "all_six_frames_exact": true,
+  "metadata_exact": true,
+  "provider_cells_headers_order_exact": true,
+  "complete_provider_rows": 29542,
+  "distinct_service_ids": 29542,
+  "saved_provider_order_exact": true,
+  "embedded_chart_hashes_exact": true,
+  "chart_count": 2,
+  "caution_tables": [
+    {
+      "title": "Identical retained profiles: 36 selected records in 18 groups",
+      "headers": [
+        "Receiving country code",
+        "Receiving country",
+        "Survey quarter",
+        "Provider",
+        "Service ID",
+        "Transfer amount (USD)",
+        "Total cost (%)",
+        "Published total cost (USD)",
+        "Matching retained-profile group",
+        "Matching saved records (count)"
+      ],
+      "rows": 36
+    },
+    {
+      "title": "Published total differs from visible components: 2 selected quotes",
+      "headers": [
+        "Receiving country code",
+        "Receiving country",
+        "Survey quarter",
+        "Provider",
+        "Service ID",
+        "Transfer amount (USD)",
+        "Total cost (%)",
+        "Published total cost (USD)",
+        "Recorded transfer amount (USD)",
+        "Visible transfer fee (USD)",
+        "Exchange-rate margin (%)",
+        "Visible fee plus FX margin (%)",
+        "Published minus visible components (percentage points)",
+        "Published minus visible components (USD)",
+        "Conditional rounding envelope (percentage points)"
+      ],
+      "rows": 2
+    }
+  ],
+  "before_html_sha256": "b517ddb6f7d71b4af80ee8233e5a3793df5a36ac5314954878aa13f62cfc84a7",
+  "after_html_sha256": "abbd63ab64780ce321ef2e2567bff5abf27d25b89dfd5cddec05774eb0ba99fa"
+}
