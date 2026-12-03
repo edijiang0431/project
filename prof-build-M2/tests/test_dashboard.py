@@ -93,7 +93,7 @@ def assert_clean(app):
 
 def test_ui_initial_results_and_blocks_stale_export(quotes, prep, tmp_path, monkeypatch):
     from src.export_briefing import export_briefing
-    monkeypatch.setattr('src.dashboard_workflow.export_briefing', lambda result, output_dir: export_briefing(result, tmp_path))
+    monkeypatch.setattr('src.dashboard_workflow.export_briefing', lambda result, output_dir, **kwargs: export_briefing(result, tmp_path, **kwargs))
     app = app_for(quotes, prep)
     assert_clean(app)
     assert not app.button(key='export').disabled

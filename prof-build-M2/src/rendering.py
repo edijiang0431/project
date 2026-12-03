@@ -8,7 +8,8 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from .contracts import *
-from .dashboard_display import comparison_display, readable_frame
+from .dashboard_display import comparison_display, readable_frame, number
+from .data_cautions import published_cost_exceeds_principal, EXCEEDS_EXPLANATION
 from .dashboard_presentation import (
     COMMUNITY_MODE, COST_MODE, POOLING, DIRECTION, QUARTERLY_COST_SAMPLE_CAUTION,
     cost_axis_range, cost_sample_messages, current_warnings, pricing_caveats,
@@ -162,7 +163,45 @@ def caution_list(title, messages):
     return '<div class="notice"><p>' + escape(title) + '</p><ul>' + items + '</ul></div>'
 
 
-def body_sections(results,preview=None):
+def record_caution_messages(report):
+    """Shared nearby summaries for saved app/HTML results with traceable scope."""
+    messages = []
+    for title, explanation, frame in report.sections():
+        if frame is report.exceeds_principal:
+            affected = '; '.join(
+                f'{r.receiving_country}, {quarter_label(r.reporting_period)}, {r.provider}, '
+                f'service {r.service_id}: {number(r.total_cost_pct)}% '
+                f'(USD {number(r.published_total_usd, 2, False)})'
+                for r in frame.itertuples())
+        else:
+            affected = '; '.join(f'{country}, {quarter_label(period)}'
+                for country, period in frame[['receiving_country', 'reporting_period']].drop_duplicates().itertuples(index=False, name=None))
+        messages.append(title + '. Affected saved evidence: ' + affected + '. ' + explanation)
+    return tuple(messages)
+
+
+def record_cautions_html(results, cautions):
+    if cautions is not None:
+        cautions.require_results(results)
+    if cautions is None:
+        exceeds = published_cost_exceeds_principal(results)
+        sections = (() if exceeds.empty else ((
+            f'Historical quoted cost exceeds the nominal amount sent: {len(exceeds)} selected quotes',
+            EXCEEDS_EXPLANATION, exceeds),))
+        prefix = '<p class="notice">Full retained-profile and source-component comparisons were not assessed for this standalone snapshot. Export through the dashboard or notebook session with its validated prepared source for those checks.</p>'
+    else:
+        sections = cautions.sections()
+        prefix = ''
+    for title, explanation, frame in sections:
+        display = frame.copy()
+        display['reporting_period'] = display.reporting_period.map(quarter_label)
+        markup = formatted_table(readable_frame(display, range(len(display))))
+        markup = markup.replace('<table ', '<table aria-label="' + escape(title, quote=True) + '" ', 1)
+        prefix += '<section><h3>' + escape(title) + '</h3><p class="notice">' + escape(explanation) + '</p>' + markup + '</section>'
+    return prefix
+
+
+def body_sections(results,preview=None, *, cautions=None):
     validate_results(results)
     m=results.metadata
     sections=[header_html(results)]
@@ -179,11 +218,15 @@ def body_sections(results,preview=None):
     sections.append('<details><summary>Applied community evidence snapshot</summary>' + (formatted_table(evidence, exact=True) if not evidence.empty else '<p>No community evidence was applied. Missing evidence is not inferred.</p>') + '</details>')
     sections.extend('<p class="notice">'+escape(message)+'</p>' for message in
                     (*current_warnings(results), *pricing_caveats(results)))
+    sections.append(record_cautions_html(results, cautions))
+    record_notices = caution_list('Historical-record cautions for these saved results',
+                                  record_caution_messages(cautions)) if cautions is not None else ''
     if m.matching_row_count==0:
         return sections+['<h2>No matching quotes</h2><p>Showing 0 of 0 service rows</p><h2>Limitations & attribution</h2><p>'+escape(LIMITATIONS)+'</p><p>Remittance Prices Worldwide, World Bank Group · CC BY 4.0. Adaptation: cleaned USA quotes and derived summaries.</p>']
     comparison = comparison_display(results)
     sections += [
         '<h2>Corridor comparison</h2><p>' + escape(EXPLANATION) + '</p>',
+        record_notices,
         caution_list('Corridor median cautions', cost_sample_messages(results, 'ranking')),
         formatted_table(readable_frame(comparison, range(len(comparison)))),
         '<details><summary>Exact score components and calculated fields</summary>'
@@ -193,6 +236,7 @@ def body_sections(results,preview=None):
         formatted_table(results.fee_summary),
         formatted_table(results.fx_margin_summary),
         '<h2>Quarter-specific evidence</h2><p>Selected quarters with no usable value show gaps (No data). Rendering positions do not add analytical rows.</p>',
+        record_notices,
     ]
     small_quarters, zero_quarters = quarterly_cost_sample_groups(results)
     sections += [
@@ -206,9 +250,13 @@ def body_sections(results,preview=None):
     sections.extend('<p class="notice">'+escape(message)+'</p>' for message in small_sample_messages(results))
     observed={(r.destination_code,r.channel_category) for r in results.channel_summary.itertuples()}
     absent=''.join('<li>'+escape(f'{d.destination_name} ({d.destination_code}): {category} — no observations')+'</li>' for d in m.resolved_destinations for category in CHANNELS if (d.destination_code,category) not in observed)
-    sections += [formatted_table(results.period_summary, exact=True),'<h2>Channel evidence</h2><p>Compare Internet-only and Counter-only side by side in the table. Mixed and Other/unknown remain separate. Four-category legend: '+', '.join(CHANNELS)+'. No median is fabricated for absent categories. Quotes are not customer-weighted and differences are not causal.</p>'+('<ul>'+absent+'</ul>' if absent else '<p>All four categories have observations for each resolved destination.</p>'), access_checklist_html(), formatted_table(results.channel_summary, exact=True),'<h2>Service-level provider evidence</h2>']
+    sections += [formatted_table(results.period_summary, exact=True),
+        '<h2>Channel evidence</h2><p>Compare Internet-only and Counter-only side by side in the table. Mixed and Other/unknown remain separate. Four-category legend: '+', '.join(CHANNELS)+'. No median is fabricated for absent categories. Quotes are not customer-weighted and differences are not causal.</p>'+('<ul>'+absent+'</ul>' if absent else '<p>All four categories have observations for each resolved destination.</p>'),
+        record_notices, access_checklist_html(), formatted_table(results.channel_summary, exact=True),
+        '<h2>Service-level provider evidence</h2>']
     sections.insert(-1, '<h3>Channel median difference in dollars</h3><p>Counter-only minus Internet-only, for the selected USD-equivalent basket. Positive means counter services have the higher median. Different historical quote groups are not guaranteed individual savings.</p>' + formatted_table(channel_cost_comparison(results)))
     n=m.matching_row_count if preview is None else min(preview,m.matching_row_count)
+    sections.append(record_notices)
     details = service_cost_breakdown(results.provider_details)
     sections += [f'<p>Showing {n} of {m.matching_row_count} service rows. The HTML export contains the complete table. Unknown—non-transparent means the rate was undisclosed, not free.</p>', '<p>' + escape(PAYOUT_NOTE) + '</p>', '<p>Service dollar breakdown: margin percentage times the selected USD-equivalent basket / 100, plus the fee only when its currency is USD. Component-derived and published totals remain separate; source rounding can explain small differences. Unknown or non-USD fee components are not converted or filled with zero.</p>', formatted_table(details if preview is None else details.iloc[:preview],provider=True,exact=True),'<h2>Limitations & attribution</h2><p>'+escape(LIMITATIONS)+'</p><p>Remittance Prices Worldwide, World Bank Group · <a href="https://datacatalog.worldbank.org/search/dataset/0037898/Remittance-Prices-Worldwide">Source</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Adaptation: cleaned USA quotes and derived summaries. Outputs stay local.</p>']
     return sections

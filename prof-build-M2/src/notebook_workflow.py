@@ -7,6 +7,7 @@ from .filter_data import filter_quotes
 from .load_relevance import validate_relevance
 from .present_results import present_results
 from .export_briefing import export_briefing
+from .data_cautions import data_cautions
 
 class NotebookSession:
     def __init__(self,quotes,preparation):
@@ -55,4 +56,5 @@ class NotebookSession:
             raise ValueError(message+' '+str(e)) from e
         if snapshot!=metadata_snapshot(self.last_successful_results.metadata):
             raise ValueError(message)
-        return export_briefing(self.last_successful_results,output_dir)
+        return export_briefing(self.last_successful_results,output_dir,
+            cautions=data_cautions(self.last_successful_results,self.quotes,self.preparation))

@@ -9,7 +9,7 @@ import streamlit as st
 from src.contracts import CHANNELS, RELEVANCE, ScoringWeights, period_key
 from src.dashboard_workflow import DashboardSession
 from src.accessible_tables import companion
-from src.dashboard_display import display_table, comparison_display, number
+from src.dashboard_display import display_table, numeric_grid, comparison_display, number
 from src.dashboard_presentation import (
     COMMUNITY_MODE, COST_MODE, MODES, POOLING, DIRECTION, default_weights,
     current_warnings, score_contributions, small_sample_messages,
@@ -21,7 +21,7 @@ from src.dashboard_presentation import (
 from src.load_data import load_data, load_preparation_metadata
 from src.load_relevance import load_relevance, validate_relevance
 from src.acs_evidence import ACS_SOURCE, SOURCE_URL, LIMITATION as ACS_LIMITATION, acs_relevance
-from src.rendering import LIMITATIONS, ACCESS_CHECKLIST, PAYOUT_NOTE, fee_distribution_figures
+from src.rendering import LIMITATIONS, ACCESS_CHECKLIST, PAYOUT_NOTE, fee_distribution_figures, record_caution_messages
 from src.evidence_summaries import channel_cost_comparison, cost_coverage, key_findings, fee_distribution, service_cost_breakdown
 import matplotlib.pyplot as plt
 from src.period_presets import latest_four_calendar_quarters
@@ -34,11 +34,16 @@ ACS_EVIDENCE = ROOT / 'inputs' / 'acs_b05006_la.csv'
 
 def table(data, name, undisclosed=None, scope="Saved analysis results; selections shown under Saved analysis apply.", cautions=()):
     """Only displayed text is rounded; numeric sorting and CSV retain precision."""
-    styled = display_table(data, undisclosed)
-    # All selected provider rows remain accessible, including large pooled views.
-    with pd.option_context('styler.render.max_elements', max(262144, data.size),
-                           'styler.render.max_rows', None, 'styler.render.max_columns', None):
-        st.dataframe(styled, hide_index=True, width='stretch')
+    # This threshold chooses transport, never limits rows or calculation inputs.
+    if data.size > 262144:
+        frame, config, explanation = numeric_grid(data, undisclosed)
+        st.caption(explanation)
+        st.dataframe(frame, column_config=config, hide_index=True, width='stretch')
+    else:
+        styled = display_table(data, undisclosed)
+        with pd.option_context('styler.render.max_elements', max(262144, data.size),
+                               'styler.render.max_rows', None, 'styler.render.max_columns', None):
+            st.dataframe(styled, hide_index=True, width='stretch')
     companion(data, name, scope, cautions, undisclosed)
 
 
@@ -162,9 +167,22 @@ def provider_table(rows, name, cautions=()):
         raw_table(rows, name + ' technical values', cautions=cautions, scope='The same current view-only provider rows, including stored identifiers and the transfer basket. Full saved briefings retain all rows.')
 
 
-def show_results(results):
+def show_results(results, record_cautions=None):
     m = results.metadata
     st.subheader('Saved analysis')
+    record_messages = ()
+    if record_cautions is not None:
+        record_cautions.require_results(results)
+        record_messages = record_caution_messages(record_cautions)
+        if record_messages:
+            with st.expander('Affected historical records: cost and source-data cautions'):
+                st.caption('Complete saved-result records, independent of provider search and pending controls. All published rows and values are retained.')
+                for title, explanation, records in record_cautions.sections():
+                    st.subheader(title)
+                    st.write(explanation)
+                    displayed = records.copy()
+                    displayed['reporting_period'] = displayed.reporting_period.map(quarter_label)
+                    table(displayed, title, cautions=(explanation,))
     names = [d.destination_name for d in m.resolved_destinations]
     country_summary = ', '.join(names) if len(names) <= 3 else f'{len(names)} receiving countries'
     st.write(f'USA to {country_summary} | USD {m.transfer_amount_usd} | {period_summary_text(results)}')
@@ -184,7 +202,7 @@ def show_results(results):
     counts[1].metric('Eligible cost quotes', f'{int(results.corridor_summary.observations.sum()):,}')
     counts[2].metric('Non-transparent quotes', f'{int(results.corridor_summary.non_transparent_quotes.sum()):,}')
     st.caption('Historical sampled services, not customers, transaction volumes, or market shares. Non-transparent and missing costs are excluded from cost medians, not from disclosure denominators.')
-    negative_cautions = tuple(pricing_caveats(results))
+    negative_cautions = (*pricing_caveats(results), *record_messages)
     pooled_cautions = (COST_SAMPLE_CAUTION, *cost_sample_messages(results, 'ranking'), *negative_cautions)
     channel_cautions = (COST_SAMPLE_CAUTION, *small_sample_messages(results), *negative_cautions)
     for message in negative_cautions:
@@ -366,6 +384,54 @@ def clear_calendar_window():
     st.session_state.calendar_window = ()
 
 
+def export_inputs():
+    """Read authoritative current controls/evidence on every fragment rerun."""
+    state = st.session_state
+    mode = state.scoring_mode
+    weights = ScoringWeights(state.cost_weight, state.transparency_weight,
+                             state.relevance_weight if mode == COMMUNITY_MODE else 0.0)
+    args = (state.periods, state.destinations, state.amount, weights, state.relevance)
+    source = state.evidence_source
+    try:
+        if source == ACS_SOURCE:
+            token = (source, sha256(ACS_EVIDENCE.read_bytes()).hexdigest())
+        elif source == 'Project CSV':
+            token = (source, sha256(EVIDENCE.read_bytes()).hexdigest() if EVIDENCE.exists() else 'missing')
+        elif source == 'No community evidence':
+            token = (source, sha256((','.join(RELEVANCE) + '\n').encode('utf-8')).hexdigest())
+        else:
+            upload = state.get('evidence_upload')
+            token = (source, sha256(upload.getvalue()).hexdigest()) if upload is not None else None
+    except OSError:
+        token = None
+    ready = (token is not None and token == state.get('evidence_token')
+             and not state.get('evidence_error'))
+    return args, mode, state.get('calendar_window', ()), ready
+
+
+@st.fragment
+def export_controls():
+    """Export events do not rerender unchanged grids/charts outside the fragment."""
+    session = st.session_state.analysis_session
+    args, mode, window, evidence_ready = export_inputs()
+    current = evidence_ready and session.matches(*args, scoring_mode=mode, calendar_window=window)
+    if not current:
+        st.session_state.pop('export_artifact', None)
+    st.subheader('Offline HTML briefing')
+    st.caption('Create and download the exact saved analysis, with mode, weights, applied evidence, complete provider rows and embedded static charts. View-only search, sort and chart scale do not change the export.')
+    if st.button('Create HTML briefing', key='export', disabled=not current):
+        try:
+            path = session.export(*args, output_dir=ROOT / 'exports', scoring_mode=mode, calendar_window=window)
+            st.session_state.export_artifact = (path.name, path.read_bytes())
+            st.success(f'Briefing created locally: {path.name}')
+        except (ValueError, OSError) as exc:
+            st.session_state.pop('export_artifact', None)
+            st.error(str(exc))
+    if current and 'export_artifact' in st.session_state:
+        name, content = st.session_state.export_artifact
+        st.download_button('Download HTML briefing', content, file_name=name, mime='text/html', key='download', on_click='ignore')
+
+
 def main():
     st.set_page_config(page_title='RemitRight LA', page_icon=':material/currency_exchange:', layout='wide')
     st.title('RemitRight LA')
@@ -431,22 +497,10 @@ def main():
     if session.last_successful_results is not None and session.current_run_valid:
         if not current:
             st.warning('Selected controls or evidence differ from the displayed results. Update analysis to apply them; export is blocked until the results match.')
-        show_results(session.last_successful_results)
+        show_results(session.last_successful_results, session.data_cautions())
     else:
         st.info('Choose settings, then click Update analysis to display results.')
-    st.subheader('Offline HTML briefing')
-    st.caption('Create and download the exact saved analysis, with mode, weights, applied evidence, complete provider rows and embedded static charts. View-only search, sort and chart scale do not change the export.')
-    if st.button('Create HTML briefing', key='export', disabled=not current):
-        try:
-            path = session.export(*args, output_dir=ROOT / 'exports', scoring_mode=mode, calendar_window=window)
-            st.session_state.export_artifact = (path.name, path.read_bytes())
-            st.success(f'Briefing created locally: {path.name}')
-        except (ValueError, OSError) as exc:
-            st.session_state.pop('export_artifact', None)
-            st.error(str(exc))
-    if current and 'export_artifact' in st.session_state:
-        name, content = st.session_state.export_artifact
-        st.download_button('Download HTML briefing', content, file_name=name, mime='text/html', key='download', on_click='ignore')
+    export_controls()
 
 
 if __name__ == '__main__':

@@ -6,6 +6,7 @@ from .calculate_summaries import calculate_summaries, input_snapshot, metadata_s
 from .filter_data import filter_quotes
 from .load_relevance import validate_relevance
 from .export_briefing import export_briefing
+from .data_cautions import data_cautions
 
 
 class DashboardSession:
@@ -15,6 +16,8 @@ class DashboardSession:
         self.preparation = preparation
         self.last_successful_results = None
         self.current_run_valid = False
+        self._caution_snapshot = None
+        self._caution_report = None
 
     def validate_inputs(self, periods, destinations, amount, weights, relevance, scoring_mode=COMMUNITY_MODE):
         validate_mode_weights(scoring_mode, weights)
@@ -52,7 +55,24 @@ class DashboardSession:
         except (ValueError, TypeError):
             return False
 
+    def data_cautions(self):
+        """Reuse presentation diagnostics only for this exact saved snapshot.
+
+        Quotes are the session's validated, immutable prepared input, never a
+        view-only search. A successful analysis creates a new result object.
+        """
+        results = self.last_successful_results
+        if results is None:
+            raise ValueError('Run an analysis before checking saved-record cautions')
+        snapshot = (results, self.quotes, self.preparation)
+        previous = self._caution_snapshot
+        if (previous is None or previous[0] is not results or previous[1] is not self.quotes
+                or previous[2] != self.preparation):
+            self._caution_report = data_cautions(results, self.quotes, self.preparation)
+            self._caution_snapshot = snapshot
+        return self._caution_report
+
     def export(self, periods, destinations, amount, weights, relevance, output_dir='exports', scoring_mode=COMMUNITY_MODE, calendar_window=()):
         if not self.matches(periods, destinations, amount, weights, relevance, scoring_mode, calendar_window):
             raise ValueError('Export blocked. Update analysis successfully with the current settings and community evidence.')
-        return export_briefing(self.last_successful_results, output_dir)
+        return export_briefing(self.last_successful_results, output_dir, cautions=self.data_cautions())

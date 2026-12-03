@@ -2,6 +2,7 @@
 import math
 
 import pandas as pd
+import streamlit as st
 
 
 LABELS = {
@@ -71,6 +72,22 @@ SCORES = {'campaign_priority_score', 'Score', 'cost_normalized', 'transparency_n
           'Component value', 'Weight', 'Contribution'}
 
 
+COUNTS.update({'profile_group', 'matching_record_count'})
+MONEY.update({'nominal_amount_usd', 'fee_usd', 'published_minus_components_usd'})
+LABELS.update({
+    'profile_group': 'Matching retained-profile group',
+    'matching_record_count': 'Matching saved records (count)',
+    'nominal_amount_usd': 'Recorded transfer amount (USD)',
+    'fee_usd': 'Visible transfer fee (USD)',
+    'margin_pct': 'Exchange-rate margin (%)',
+    'component_total_pct': 'Visible fee plus FX margin (%)',
+    'published_minus_components_pp': 'Published minus visible components (percentage points)',
+    'published_minus_components_usd': 'Published minus visible components (USD)',
+    'conditional_rounding_bound_pp': 'Conditional rounding envelope (percentage points)',
+})
+DISPLAY_DECIMALS = {'conditional_rounding_bound_pp': 4}
+
+
 def number(value, decimals=3, trim=True):
     """Readable finite numbers; retain the sign of tiny nonzero costs."""
     if pd.isna(value):
@@ -97,7 +114,7 @@ def _display_parts(data, undisclosed=None):
         if pd.api.types.is_datetime64_any_dtype(out[col]):
             out[col] = out[col].dt.strftime('%Y-%m-%d')
         if pd.api.types.is_numeric_dtype(out[col]):
-            decimals = 0 if col in COUNTS else 2 if col in MONEY else 3
+            decimals = DISPLAY_DECIMALS.get(col, 0 if col in COUNTS else 2 if col in MONEY else 3)
             if col in SCORES:
                 decimals = 9
                 distinct = out[col].dropna().unique()
@@ -130,6 +147,56 @@ def display_table(data, undisclosed=None):
     if len(indices) and columns:
         style.format(na_rep='Unknown: non-transparent', subset=pd.IndexSlice[indices, columns])
     return style
+
+
+def numeric_grid(data, undisclosed=None):
+    """Large-grid transport: numeric Arrow values and supported column formats.
+
+    NumberColumn cannot supply per-cell missing text. The returned explanation
+    must be displayed beside the grid; the unchanged companion supplies literal
+    missing/undisclosed cell text. No rows or numeric values are rounded here.
+    """
+    out, _, indices, unknown_columns = _display_parts(data, undisclosed)
+    missing = ('Blank or dash numeric cells mean Unavailable, never zero. '
+               'Show the accessible table below for explicit missing-value text.')
+    if unknown_columns and len(indices):
+        missing += (' For quotes without a disclosed exchange rate, blank Total cost (%) '
+                    'and Exchange-rate margin (%) mean Unknown: non-transparent; '
+                    'the exchange-rate disclosure column identifies these quotes.')
+    config = {}
+    for original in data:
+        label = column_label(original)
+        values = out[label]
+        if not pd.api.types.is_numeric_dtype(values) or pd.api.types.is_bool_dtype(values):
+            continue
+        decimals = DISPLAY_DECIMALS.get(original, 0 if original in COUNTS else 2 if original in MONEY else 3)
+        finite = values.dropna()
+        finite = finite[finite.map(math.isfinite)]
+        if original == 'non_transparent_quote_share':
+            # Named percent formatting scales the display, not the Arrow values.
+            config[label] = st.column_config.NumberColumn(
+                format='percent', step=0.00001, help=missing)
+            continue
+        if original in SCORES:
+            decimals = 9
+            distinct = finite.unique()
+            while decimals < 16 and len({number(v, decimals) for v in distinct}) < len(distinct):
+                decimals += 1
+        if original == 'service_id':
+            fmt = '%d'
+        elif original in COUNTS:
+            fmt = '%,d'
+        elif ((finite != 0) & (finite.abs() < 0.5 * 10 ** -decimals)).any():
+            # Fixed decimals would display a nonzero negative cost as -0.000.
+            # General notation retains its sign without exposing every ordinary
+            # value's binary tail through a column-wide increase in decimals.
+            largest = finite.abs().max()
+            integer_digits = max(1, math.floor(math.log10(largest)) + 1) if largest else 1
+            fmt = f'%.{min(16, max(3, integer_digits + decimals))}g'
+        else:
+            fmt = f'%,.{decimals}f'
+        config[label] = st.column_config.NumberColumn(format=fmt, help=missing)
+    return out, config, missing
 
 
 def readable_frame(data, positions, undisclosed=None):
