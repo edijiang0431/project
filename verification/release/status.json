@@ -1,0 +1,47 @@
+{
+  "evidence_recorded_at_utc": "2026-12-03T01:26:37.571823+00:00",
+  "status": "release_published_deployment_blocked_at_owner_sign_in",
+  "tested_candidate_sha": "57465d4a53038c5163b19d8eb3793c6b37fafac8",
+  "published_release_sha": "57465d4a53038c5163b19d8eb3793c6b37fafac8",
+  "prior_release_sha": "34455962fc2230beee08af89244ee06cf0500d4c",
+  "deployed_sha": null,
+  "observed_hosting_configuration": null,
+  "suspected_search_branch_confirmed": false,
+  "public_state_observed": "sleeping; no live workflows or downloads verified",
+  "desired_repository": "edijiang0431/project",
+  "desired_branch": "feature/mvp-change-requests",
+  "desired_entrypoint": "prof-build-M2/streamlit_app.py",
+  "python": "3.14.7 (main, Aug 14 2026, 15:39:58) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "versions": {
+    "streamlit": "1.66.1",
+    "pandas": "3.0.6",
+    "matplotlib": "3.11.2",
+    "plotly": "7.1.0",
+    "pyarrow": "26.0.0",
+    "openpyxl": "3.1.5"
+  },
+  "environment_check": "uv sync --locked --check --offline: would make no changes",
+  "full_suite": {
+    "passed": 220,
+    "seconds": 188.32
+  },
+  "independent_focused_suite": {
+    "passed": 48,
+    "seconds": 59.6
+  },
+  "independent_review_confirmed_defects": 0,
+  "source_hashes": {
+    "prof-build-M2\\streamlit_app.py": "fc853420500d7716a8b052f286481396da8ab5a21c022a3d79b078cca585b9e6",
+    "prof-build-M2\\data\\rpw_usa_clean.csv.gz": "fe8d6f2921450494ca27ff9503e50e1d24f53934af1bc4bddb02566bac205910",
+    "prof-build-M2\\pyproject.toml": "0320f0d814b5e34197782fa71e856b96645bd09199b09cb2df057c5d294af040",
+    "prof-build-M2\\uv.lock": "5a5730cc50355a1e72f18a18f88e0ce06ca0118ef674f9eb874f6a06ac7c7e80",
+    "requirements.txt": "d7d0622c0245680cae43ad6b722bb981d7b043d9f55ad78f102ace21ca207a2c"
+  },
+  "ready_for_final_screenshots_and_video": false,
+  "blocker": "Owner/collaborator authentication required at https://share.streamlit.io/; hosting source/runtime/logs/deployed SHA remain unavailable",
+  "final_live_checks": "pending",
+  "actual_live_csv_download": "pending",
+  "actual_live_html_download": "pending",
+  "report_pdf_screenshots_video_modified": false
+}

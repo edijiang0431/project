@@ -1799,3 +1799,114 @@ raw numeric/copy/CSV contract without claiming a physical save. No app/framework
 source was patched. Final scoped diff checks pass; fresh origin still points to
 24984e4 (our implementation is one commit ahead), so no teammate commit is
 overwritten. Temporary browser tabs and both task-owned local servers were closed.
+
+## Release candidate published; Streamlit owner access pending — 2026-12-02
+
+The user's new release request explicitly authorizes merging into/pushing
+feature/mvp-change-requests and configuring the existing deployment. This
+supersedes the earlier integration-only/no-deployment restriction for this task.
+The final validation report, response letter, PDFs, screenshots and video remain
+the teammate's work; none was rewritten/generated here.
+
+Read AGENTS.md/current notes first. Three parallel, non-overlapping readiness
+checks: repository/ancestry audit; fresh-context independent app review; read-only
+hosting inspection. Workers did not edit shared production/notes, commit, push or
+deploy. Main owns release and the new [release evidence/handoff](verification/release/README.md).
+
+### Repository, candidate and actual release
+
+Initial clean integration HEAD and fetched origin were
+57465d4a53038c5163b19d8eb3793c6b37fafac8. Remote release was
+34455962fc2230beee08af89244ee06cf0500d4c, an ancestor: 23 ahead/0 behind and no
+release-only/newer work to lose. Audit confirmed all intended R1/R2/R4/search/O4,
+R5/R6/R9/accessibility/R10/export/R7 contributions and preserved evidence. Source
+search/R1/R4 patches are equivalent where cherry-picked; R2 conflict integration
+retains authored tests and behavior; export-reference is an actual ancestor.
+Both notes sets/report content and archive exclusion remain preserved.
+
+Fresh fetch immediately before release again showed the same refs and a clean
+tree. Method/reason: fast-forward the release to the reviewed descendant so the
+exact tested tree, every contribution and attribution remain without an invented
+merge resolution. Created local tracking branch, ran `git merge --ff-only
+57465d4a53038c5163b19d8eb3793c6b37fafac8`, verified exact HEAD and zero tree diff,
+then normal-pushed only feature/mvp-change-requests. Actual remote advance:
+**3445596→57465d4**, HEAD/origin0/0. No force push, reset, branch deletion or main
+merge/update. Returned checkout to integration for scoped audit evidence so the
+release remains the exact tested candidate.
+
+Tested/published release SHA: **57465d4a53038c5163b19d8eb3793c6b37fafac8**.
+Whole prof-build-M2 tree432fbf804a0d4a67be39eaa8966b936545f33bd5;
+src cad3548851a3895b5fea9fcd28764982acff0f1c;
+data ad364f56f51e4304b984c006e6f3d522fe756851;
+tests6519f4d7417897b4c6cd263aa00eed8836bb89d4.
+Prepared SHA remains fe8d6f2921450494ca27ff9503e50e1d24f53934af1bc4bddb02566bac205910.
+The fast-forward carried already reviewed report/images exactly; it did not
+rewrite the teammate's documents. No app/calculation/data/test/dependency repair
+was needed. Subsequent evidence commit is integration-only and changes no tested
+content; do not infer a deployment from either Git push.
+
+### Fresh local release verification
+
+Python3.14.7; Streamlit1.66.1; pandas3.0.6; matplotlib3.11.2; Plotly7.1.0;
+PyArrow26.0.0; openpyxl3.1.5, existing locked environment. From prof-build-M2,
+UTF-8/no bytecode, workspace cache/temp directories:
+
+```text
+uv sync --locked --check --offline
+Resolved 126 packages in3ms; checked118 in1.06s; would make no changes.
+
+.venv/Scripts/python.exe -B -m pytest -q -p no:cacheprovider --basetemp ../../pytest-release-final-candidate
+220 passed in188.32s (0:03:08)
+```
+
+Full tracked suite ran once for this release on exact candidate57465d4. Full
+output is verification/release/candidate-57465d4-tests.txt. Independent fresh-
+context reviewer inspected actual candidate/release diff and raw repository
+evidence without implementation chat/another reviewer's conclusions. Focused
+command covered test_r7_saved_presentation, test_accessible_tables,
+test_recipient_payout, test_small_sample_cautions, test_part4_provider_search_sort,
+test_r7_data_cautions and test_r7_numeric_transport: **48passed59.60s**, no
+confirmed app defects. Independently reproduced Cuba4/Brazil32/Nepal31 rows,
+India2016Q3 two matching-profile records and Dominican2016Q4 residual disclosure.
+These are local checks, not live verification. R5's24,149 comparisons and R6
+mutations/R10 archive evidence remain valid; no expensive investigation replay.
+
+### Precise deployment blocker; no inferred source/deployment success
+
+Phase1 read-only hosting inspection, **before release push**, observed
+https://share.streamlit.io/ as "Sign in · Streamlit", heading "Streamlit Community
+Cloud", button "Continue to sign-in". The known public URL displayed "Zzzz" and
+"This app has gone to sleep due to inactivity", with a wake button. No login,
+wake, reboot or hosting settings change was performed in that phase. App source
+configuration/logs/runtime/deployed SHA were not exposed. The suspected
+feature/provider-evidence-search branch is **unconfirmed**; neither UI behavior
+nor README proves the branch. Public state after push has not yet been verified.
+
+Only deployment-dependent work is blocked: sign into the existing Streamlit
+Community Cloud account with owner/collaborator access, then return control.
+Do not paste credentials into chat. Main can then inspect/change the existing
+app's repository edijiang0431/project, branch feature/mvp-change-requests,
+entrypoint prof-build-M2/streamlit_app.py, runtime/dependencies and logs/SHA where
+exposed. No second deployment is authorized without the user's further approval.
+Desired settings are not recorded as observed settings. Deployed SHA remains
+unknown; a pushed release is not proof of a successful deployment.
+
+### Live/report handoff — all dependent checks remain pending
+
+Known URL: https://project-c2b8ykvnwmkqm8o59iqymy.streamlit.app/ . Not yet certified
+ready for final screenshots/video. After source/deployment verification, check
+fresh public access, automatic defaults, saved/pending Update/export behavior,
+Mexico/Q3/200 payout/2negative/−2.44% and MoneyGram search3, Cuba4-quote cautions,
+Nepal100.33% and applicable duplicate/component disclosures, normal selection,
+accessible sorting/pagination/unavailable values, and one broad latency workflow.
+Save actual live CSV/HTML and compare settings, complete versus filtered IDs,
+payouts/numerics/cautions to the tested/independent records. None is marked passed
+from local evidence. File-capture limitations must not be relabelled app defects.
+
+Report teammate owns final writing/captures/video. Handoff index lists exact
+released SHA/local results/evidence paths, R5 historical versus current counts,
+R6/R7/R9/R10 wording, stale Elena Git wording, historical screenshot status and
+R3/optional-item documentation that must not be invented or overclaimed. Source
+accuracy, sampling units, component charges/rounding and raw-rate questions remain
+unresolved. No whole-team submission/feedback completion claim or Brightspace
+submission. Next actionable dependency is owner sign-in, not another local test.
