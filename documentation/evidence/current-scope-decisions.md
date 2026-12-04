@@ -11,3 +11,8 @@ The team has now adopted all five outstanding optional dispositions. These are c
 | O9 | Document the verified UTF-8 execution instructions; explicit encoding repair remains unmade. The workaround is not a completed fix or a guarantee of portability/rubric compliance. |
 
 No optional-item decision remains pending. The authoritative report has now been reconstructed and revised, with report/letter page locators reconciled. Exact runtime identity and the stated unverified behaviors remain evidence qualifications, not reopened scope decisions.
+
+
+## Subsequent authorization: test encoding repair
+
+The user subsequently authorized implementation of the five explicit test reads. The earlier O9 unmade status above is historical and superseded only on this repair. Fresh cp1252/UTF-8 five-test passes and220full-suite passes are recorded in encoding-repair/. Other adopted deferrals are unchanged. Both PDFs are now deliberately stale relative to Markdown; see ../PDF-HANDOFF.md.

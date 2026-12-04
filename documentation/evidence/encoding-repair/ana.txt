@@ -1,0 +1,11 @@
+USA to Mexico | USD 200 | Q3 2025
+Channel | total quotes | eligible costs | median cost (%)
+Internet-only | 29 | 29 | 4.010
+Counter-only | 15 | 15 | 4.600
+Mixed | 0 | 0 | Unavailable
+Other/unknown | 2 | 2 | 4.730
+Counter minus Internet: 0.590 percentage points
+Dollar equivalent: $1.18
+All-quote median: 4.485%
+Excluded non-transparent or missing costs: 0
+Comparison with live medians and counts: MATCH

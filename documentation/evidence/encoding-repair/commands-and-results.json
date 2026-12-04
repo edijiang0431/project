@@ -1,0 +1,92 @@
+{
+  "tested_code_commit": "5c4543bdc11cc80377c315db71f5f327d80c5905",
+  "archive": {
+    "commit": "5c4543bdc11cc80377c315db71f5f327d80c5905",
+    "path": "C:\\Users\\nr_pr\\Documents\\Codex\\2026-12-01\\integrate-our-five-teammates-module-13\\work\\encoding-repair\\candidate",
+    "git_metadata": false,
+    "method": "git archive streamed as tar; no ZIP; project inputs only from this commit"
+  },
+  "commands": [
+    {
+      "command": "uv run python ../cases/ana/check_ana_channels.py",
+      "cwd": "candidate/prof-build-M2",
+      "PYTHONUTF8": "1",
+      "exit_code": 0,
+      "elapsed_wall_seconds": 0.273,
+      "log": "ana.txt"
+    },
+    {
+      "command": "uv run python -X utf8=0 -B -c \"import sys,locale,io; print(sys.version); print('utf8_mode=',sys.flags.utf8_mode,'locale=',locale.getencoding(),'default_file_reader=',io.TextIOWrapper(io.BytesIO()).encoding)\"",
+      "cwd": "candidate/prof-build-M2",
+      "PYTHONUTF8": "0",
+      "exit_code": 0,
+      "elapsed_wall_seconds": 0.35,
+      "log": "cp1252-environment.txt"
+    },
+    {
+      "command": "uv run python -X utf8=0 -B -m pytest -q --basetemp ../../cp1252-temp tests/test_integration.py::test_preview_export_complete_and_escaping tests/test_integration.py::test_large_preview_and_changes_do_not_limit_export tests/test_integration.py::test_selected_destination_empty_quarter_and_empty_result tests/test_acs_evidence.py::test_ui_requires_load_then_update_and_exports_provenance tests/test_mvp_requests.py::test_new_evidence_sections_export_and_dont_mutate_input",
+      "cwd": "candidate/prof-build-M2",
+      "PYTHONUTF8": "0",
+      "exit_code": 0,
+      "elapsed_wall_seconds": 16.963,
+      "log": "cp1252-five-tests.txt"
+    },
+    {
+      "command": "uv run python ../cases/elena/verification/verify_elena_trends.py",
+      "cwd": "candidate/prof-build-M2",
+      "PYTHONUTF8": "1",
+      "exit_code": 0,
+      "elapsed_wall_seconds": 0.386,
+      "log": "elena.txt"
+    },
+    {
+      "command": "uv run pytest -q --basetemp ../../pytest-temp",
+      "cwd": "candidate/prof-build-M2",
+      "PYTHONUTF8": "1",
+      "exit_code": 0,
+      "elapsed_wall_seconds": 95.239,
+      "log": "full-suite.txt"
+    },
+    {
+      "command": "uv run python -B -c \"import sys,locale,io; print(sys.version); print('utf8_mode=',sys.flags.utf8_mode,'locale=',locale.getencoding(),'default_file_reader=',io.TextIOWrapper(io.BytesIO()).encoding)\"",
+      "cwd": "candidate/prof-build-M2",
+      "PYTHONUTF8": "1",
+      "exit_code": 0,
+      "elapsed_wall_seconds": 0.136,
+      "log": "utf8-environment.txt"
+    },
+    {
+      "command": "uv run python -B -m pytest -q --basetemp ../../utf8-temp tests/test_integration.py::test_preview_export_complete_and_escaping tests/test_integration.py::test_large_preview_and_changes_do_not_limit_export tests/test_integration.py::test_selected_destination_empty_quarter_and_empty_result tests/test_acs_evidence.py::test_ui_requires_load_then_update_and_exports_provenance tests/test_mvp_requests.py::test_new_evidence_sections_export_and_dont_mutate_input",
+      "cwd": "candidate/prof-build-M2",
+      "PYTHONUTF8": "1",
+      "exit_code": 0,
+      "elapsed_wall_seconds": 14.278,
+      "log": "utf8-five-tests.txt"
+    }
+  ],
+  "environment": {
+    "cp1252-environment.txt": "3.14.7 (main, Aug 14 2026, 15:39:58) [MSC v.1944 64 bit (AMD64)]\nutf8_mode= 0 locale= cp1252 default_file_reader= cp1252\n",
+    "utf8-environment.txt": "3.14.7 (main, Aug 14 2026, 15:39:58) [MSC v.1944 64 bit (AMD64)]\nutf8_mode= 1 locale= cp1252 default_file_reader= utf-8\n"
+  },
+  "fresh_full_suite_runs": 1,
+  "full_suite_result": "220 passed in 92.36s",
+  "elena_other_working_directory_stdout_matches": true,
+  "local_startup": {
+    "pid": 48516,
+    "health_status": 200,
+    "command": "uv run streamlit run streamlit_app.py",
+    "cwd": "C:\\Users\\nr_pr\\Documents\\Codex\\2026-12-01\\integrate-our-five-teammates-module-13\\work\\encoding-repair\\candidate\\prof-build-M2",
+    "health_body": "ok",
+    "home_status": 200,
+    "port": 18739,
+    "headless": true
+  },
+  "local_browser_observation": "Fresh local Git-free session automatically showed Mexico/2025 Q3/USD200/Cost & disclosure,4.485%,46/46,zero disclosure flags,2negative/lowest−2.44%/1212256148. No Update click. This was the disposable localhost app, not public deployment.",
+  "local_server_cleanup": "Closed temporary browser tab, verified owned uv PID48516/executable/command and stopped only its child process tree. Public app untouched.",
+  "output_presentation": "Captured stdout is normalized to LF; no output values/exit codes changed. Initial other-cwd comparison was tripped by double-translated CRLF in the scratch log writer; after normalizing capture the case commands reran and matched. This was not a verifier result difference.",
+  "reused_source_check": "Prior committed original-download run24149comparisons/0failures; verification/cases/source inputs unchanged; no workbook borrowed/redownloaded.",
+  "pdfs_unchanged": {
+    "validation.pdf": "0848d3178e9b53292d99c5b92c903d6b0075d6d49fcffa667f1abb3fc2dcf921",
+    "response-letter.pdf": "8c5fbe2ada0c1e7a9ea4350c4df0eef5102027e9691c789feea7772687e60696"
+  }
+}

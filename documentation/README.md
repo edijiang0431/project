@@ -1,3 +1,7 @@
+# Current status: Markdown revised; PDFs deliberately pending
+
+See [PDF handoff](PDF-HANDOFF.md). The descriptions/build records below refer to the 00b1206 PDF snapshot. The authorized encoding repair updates Markdown only; do not treat the existing PDF/source parity record as current.
+
 # Editable submission documentation
 
 The root `validation.md` is reconstructed from the supplied authoritative 45-page PDF, not from the older 50-page repository report. It includes the approved revisions and produces the revised 48-page `validation.pdf`. The root `response-letter.md` and `README.md` are the current editable versions.

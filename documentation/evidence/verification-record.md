@@ -18,3 +18,8 @@ Fresh official workbook retrieval2026-12-04T17:06:37.674918+00:00,50,780,339byte
 Elena also passed by absolute script path from another working directory with identical output. Ana's independent channels check returned29/4.010%,15/4.600%,2/4.730%,pooled4.485%,gap0.590pp/USD1.18,excluded0; source-ledger comparison agrees. Its printed live-MATCH label is a fixed comparison assertion, not a new live observation.
 
 Historical R6 faults and R7 runs remain at their original paths/commits with attribution. No full suite, original-workbook run or mutation replay was repeated for the documentation reconstruction. The report also preserves distinct earlier220pass timing records, including235.96seconds and the supplied-report78.86-second record; they are not presented as the same execution or proof of deployed identity.
+
+
+## Test-only repair follow-up
+
+The preceding section describes the earlier7dbb343 run. Local test commit5c4543bdc11cc80377c315db71f5f327d80c5905 now explicitly decodes the five HTML test reads. Fresh Git-free cp1252 five-tests5passed13.75s; UTF-8five-tests5passed11.34s; one full run220passed92.36s. All assertions/expected values remain intact. See encoding-repair/ for commands/results. This is not an export-generation repair. Both PDF snapshots remain unchanged pending final Markdown rendering.

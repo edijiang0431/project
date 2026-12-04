@@ -1,0 +1,241 @@
+{
+  "checked_tree_before_this_manifest": "8d4143eb5d5ed0b812f88110537b7638e1334ab6",
+  "tested_code_commit": "5c4543bdc11cc80377c315db71f5f327d80c5905",
+  "tested_prof_build_M2_tree": "eba9beb499ef0f4ecb0135579205c3c1293c14d8",
+  "export_method": "Only git archive of candidate index; tar stream, no ZIP",
+  "git_metadata": false,
+  "borrowed_project_files": false,
+  "runtime_data_dependencies_cases_verifiers_unchanged_from_baseline": "7dbb3432b7faeff3dd6fd1c89057fd39c1e3a491",
+  "only_baseline_application_tree_changes": [
+    "prof-build-M2/tests/test_acs_evidence.py",
+    "prof-build-M2/tests/test_integration.py",
+    "prof-build-M2/tests/test_mvp_requests.py"
+  ],
+  "executable_app_and_test_tree_identical_to_tested_commit": true,
+  "README_fenced_commands_identical_to_executed_candidate": true,
+  "required_files_checked": [
+    "README.md",
+    "validation.md",
+    "validation.pdf",
+    "response-letter.md",
+    "response-letter.pdf",
+    "demo.mp4",
+    "prof-build-M2/pyproject.toml",
+    "prof-build-M2/uv.lock",
+    "prof-build-M2/streamlit_app.py",
+    "prof-build-M2/data/rpw_usa_clean.csv.gz",
+    "prof-build-M2/inputs/acs_b05006_la_source.json",
+    "prof-build-M2/inputs/acs_b05006_la.csv",
+    "prof-build-M2/inputs/community_relevance.csv",
+    "cases/elena/verification/verify_elena_trends.py",
+    "cases/ana/check_ana_channels.py",
+    "verification/check_original_workbook.py",
+    "verification/r5_original_source.py",
+    "verification/r5_case_coverage.py",
+    "documentation/evidence/r5-run/original-number-comparisons.csv",
+    "documentation/evidence/r5-run/source-provenance.json"
+  ],
+  "local_links_exact_case_and_existence": [
+    {
+      "from": "README.md",
+      "target": "validation.pdf"
+    },
+    {
+      "from": "README.md",
+      "target": "validation.md"
+    },
+    {
+      "from": "README.md",
+      "target": "response-letter.pdf"
+    },
+    {
+      "from": "README.md",
+      "target": "response-letter.md"
+    },
+    {
+      "from": "README.md",
+      "target": "demo.mp4"
+    },
+    {
+      "from": "README.md",
+      "target": "documentation/README.md"
+    },
+    {
+      "from": "README.md",
+      "target": "documentation/evidence/current-scope-decisions.md"
+    },
+    {
+      "from": "README.md",
+      "target": "hardening-notes.md"
+    },
+    {
+      "from": "README.md",
+      "target": "documentation/evidence/encoding-repair/README.md"
+    },
+    {
+      "from": "validation.md",
+      "target": "report-assets/original-page-07.jpeg"
+    },
+    {
+      "from": "validation.md",
+      "target": "report-assets/original-page-08.jpeg"
+    },
+    {
+      "from": "validation.md",
+      "target": "report-assets/live-quarterly-values-complete.jpg"
+    },
+    {
+      "from": "validation.md",
+      "target": "report-assets/original-page-13.jpeg"
+    },
+    {
+      "from": "validation.md",
+      "target": "report-assets/original-page-17.jpeg"
+    },
+    {
+      "from": "validation.md",
+      "target": "report-assets/original-page-20.jpeg"
+    },
+    {
+      "from": "validation.md",
+      "target": "report-assets/original-page-21.jpeg"
+    },
+    {
+      "from": "validation.md",
+      "target": "report-assets/live-ranking-complete.jpg"
+    },
+    {
+      "from": "validation.md",
+      "target": "report-assets/original-page-28.jpeg"
+    },
+    {
+      "from": "validation.md",
+      "target": "documentation/evidence/encoding-repair/README.md"
+    },
+    {
+      "from": "response-letter.md",
+      "target": "validation.pdf#page=19"
+    },
+    {
+      "from": "response-letter.md",
+      "target": "validation.pdf#page=42"
+    },
+    {
+      "from": "response-letter.md",
+      "target": "validation.pdf#page=4"
+    },
+    {
+      "from": "response-letter.md",
+      "target": "validation.pdf#page=4"
+    },
+    {
+      "from": "response-letter.md",
+      "target": "validation.pdf#page=6"
+    },
+    {
+      "from": "response-letter.md",
+      "target": "validation.pdf#page=35"
+    },
+    {
+      "from": "response-letter.md",
+      "target": "validation.pdf#page=39"
+    },
+    {
+      "from": "response-letter.md",
+      "target": "validation.pdf#page=42"
+    },
+    {
+      "from": "response-letter.md",
+      "target": "validation.pdf#page=44"
+    },
+    {
+      "from": "response-letter.md",
+      "target": "validation.pdf#page=43"
+    },
+    {
+      "from": "response-letter.md",
+      "target": "validation.pdf#page=12"
+    },
+    {
+      "from": "response-letter.md",
+      "target": "validation.pdf#page=5"
+    },
+    {
+      "from": "response-letter.md",
+      "target": "validation.pdf#page=5"
+    },
+    {
+      "from": "response-letter.md",
+      "target": "validation.pdf#page=5"
+    },
+    {
+      "from": "response-letter.md",
+      "target": "validation.pdf#page=42"
+    },
+    {
+      "from": "response-letter.md",
+      "target": "validation.pdf#page=5"
+    },
+    {
+      "from": "response-letter.md",
+      "target": "validation.pdf#page=2"
+    },
+    {
+      "from": "response-letter.md",
+      "target": "validation.pdf#page=5"
+    },
+    {
+      "from": "response-letter.md",
+      "target": "validation.pdf#page=45"
+    },
+    {
+      "from": "response-letter.md",
+      "target": "validation.pdf#page=45"
+    },
+    {
+      "from": "documentation/README.md",
+      "target": "PDF-HANDOFF.md"
+    },
+    {
+      "from": "documentation/reconstruction/validation-before-revisions.md",
+      "target": "../../report-assets/original-page-07.jpeg"
+    },
+    {
+      "from": "documentation/reconstruction/validation-before-revisions.md",
+      "target": "../../report-assets/original-page-08.jpeg"
+    },
+    {
+      "from": "documentation/reconstruction/validation-before-revisions.md",
+      "target": "../../report-assets/original-page-13.jpeg"
+    },
+    {
+      "from": "documentation/reconstruction/validation-before-revisions.md",
+      "target": "../../report-assets/original-page-17.jpeg"
+    },
+    {
+      "from": "documentation/reconstruction/validation-before-revisions.md",
+      "target": "../../report-assets/original-page-20.jpeg"
+    },
+    {
+      "from": "documentation/reconstruction/validation-before-revisions.md",
+      "target": "../../report-assets/original-page-21.jpeg"
+    },
+    {
+      "from": "documentation/reconstruction/validation-before-revisions.md",
+      "target": "../../report-assets/original-page-25.jpeg"
+    },
+    {
+      "from": "documentation/reconstruction/validation-before-revisions.md",
+      "target": "../../report-assets/original-page-28.jpeg"
+    }
+  ],
+  "pdf_hashes_unchanged": {
+    "validation.pdf": "0848d3178e9b53292d99c5b92c903d6b0075d6d49fcffa667f1abb3fc2dcf921",
+    "response-letter.pdf": "8c5fbe2ada0c1e7a9ea4350c4df0eef5102027e9691c789feea7772687e60696"
+  },
+  "demo_unchanged": true,
+  "prepared_sha256_valid": true,
+  "PDF_status": "Deliberately stale; no source/render parity check or generation performed. Prior page links address old snapshots only.",
+  "R5_workbook": "External official download explicitly documented; unchanged previous fresh-download24149/zero evidence reused, no untracked workbook supplied.",
+  "fresh_setup_test_and_case_evidence": "commands-and-results.json, uv-sync.txt,full-suite.txt,elena.txt,ana.txt"
+}

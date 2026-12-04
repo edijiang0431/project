@@ -1,0 +1,23 @@
+[
+  {
+    "file": "prof-build-M2/tests/test_integration.py",
+    "modified_reads": 3,
+    "assertions_and_remaining_AST_unchanged": true,
+    "before_sha256": "a9cc634d35db16990b8415131e7a6fb694bc0d088cc14608d7a6cd548ade5968",
+    "after_sha256": "692837409e60c606a8de3b4a5b5b5eec7f6d434249ee27323d489d79e9d22e43"
+  },
+  {
+    "file": "prof-build-M2/tests/test_acs_evidence.py",
+    "modified_reads": 1,
+    "assertions_and_remaining_AST_unchanged": true,
+    "before_sha256": "2b7ac8450d448932a436b1d6b54601ef7bb1a8c77dec470e0649477b5aa7a164",
+    "after_sha256": "06723e01394886b1b7eafd39bbaafe27229467994fe5e5035ec789007bfdd707"
+  },
+  {
+    "file": "prof-build-M2/tests/test_mvp_requests.py",
+    "modified_reads": 1,
+    "assertions_and_remaining_AST_unchanged": true,
+    "before_sha256": "88b8eee2fadf11dc02e55cc535f74274e5d1bb689a02df22ed311cb427f4370c",
+    "after_sha256": "69d842ecb24d16f10ff88a7ba0d05ff99e6841444523ac14311e0190e8a21b9b"
+  }
+]

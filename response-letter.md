@@ -1,8 +1,10 @@
 # Response to the professor’s RemitRight LA feedback
 
-December 4, 2026. This letter refers to the revised 48-page validation.pdf, reconstructed from the supplied authoritative 45-page report and updated with the agreed documentation revisions. It preserves the cases’ attribution and correct evidence. Page references below address the revised report. The older 50-page repository report was not used as replacement prose.
+**Working Markdown — PDFs pending.** This source includes the authorized test-only encoding repair. The root validation.pdf and response-letter.pdf remain the unchanged 00b1206 snapshots and are temporarily out of sync. Existing page locators refer to those snapshots and must be reconciled after the final Markdown is rendered. Regenerate both PDFs and visually check every page before submission. This package is not submission-ready.
 
-The responses distinguish implemented behavior, numerical verification, recorded live observations and remaining limitations. The application source snapshot is 7dbb3432b7faeff3dd6fd1c89057fd39c1e3a491; its only application change from 57465d4 is startup commit logging. Calculations, data, dependencies and tests are unchanged. The original report identified that later revision as deployed, but attributable runtime-log evidence remains unavailable; the exact running SHA is not independently established. No deployment/application change is claimed by this documentation revision. Current optional scope decisions are not presented as historical team decisions.
+December 4, 2026. This letter refers to the revised 48-page validation.pdf, reconstructed from the supplied authoritative 45-page report and updated with the agreed documentation revisions. It preserves the cases’ attribution and correct evidence. Page references below still address the unchanged 00b1206 report snapshot and are provisional until regeneration. The older 50-page repository report was not used as replacement prose.
+
+The responses distinguish implemented behavior, numerical verification, recorded live observations and remaining limitations. The application source snapshot is 7dbb3432b7faeff3dd6fd1c89057fd39c1e3a491; its only application change from 57465d4 is startup commit logging. Runtime calculations, data and dependencies are unchanged; this branch separately repairs five test text-read encodings without changing assertions or expected values. The original report identified that later revision as deployed, but attributable runtime-log evidence remains unavailable; the exact running SHA is not independently established. No deployment/application change is claimed by this documentation revision. Current optional scope decisions are not presented as historical team decisions.
 
 ## R1.1 — Show how each quote is paid out
 
@@ -64,7 +66,7 @@ This verifies audited calculations, not the factual accuracy of every publisher 
 
 **Implemented and supported by recorded deliberate failures.** The R6 mapping covers 13 main-result groups and 38 deliberate faults: 37 assertion failures and one production selection-guard rejection, followed by restored passing checks. Separate quarterly mean-for-median evidence includes wrong results 3.6667 instead of 1 and 30 instead of 15. Other recorded failures include a channel mean of 4.381724137931035 instead of the expected 4.01 and incorrect dollar scaling.
 
-Evidence: `verification/r6/README.md`, raw mutation/restoration logs and tests. The correct-code suite recorded **220 passes in 91.30 seconds** on the Git-free `7dbb343` snapshot. This baseline pass is separate from the historical fault injections, which were not needlessly repeated after documentation-only changes. The evidence is bounded to the demonstrated mechanisms, not universal protection against every possible error.
+Evidence: `verification/r6/README.md`, raw mutation/restoration logs and tests. The correct-code suite recorded **220 passes in 91.30 seconds** on the Git-free `7dbb343` snapshot. This baseline pass is separate from the historical fault injections, which were not needlessly repeated after documentation-only changes. The fresh test-only repair candidate separately passed all 220 tests in 92.36 seconds; calculation assertions and mutation targets remain unchanged. The evidence is bounded to the demonstrated mechanisms, not universal protection against every possible error.
 
 [Report pp. 39–41, 48](validation.pdf#page=39) <!-- report-source-pages: 36,37,38,45 -->
 
@@ -171,14 +173,14 @@ Evidence: component/default-weight implementation; `documentation/evidence/combi
 
 ## O9 — Encoding and video length
 
-**Current decision: document the verified UTF-8 execution instructions; the encoding repair remains unmade.** Five exported-HTML test reads still omit explicit encoding. The recorded successful test run set `PYTHONUTF8=1` and used a writable temporary directory. From `prof-build-M2`:
+**Authorized test-only encoding repair implemented.** Five exported-HTML reads in three test files now explicitly specify UTF-8, matching the unchanged writer. Assertions and expected values are unchanged. Fresh candidate `5c4543b`: five affected tests pass under cp1252 (13.75 seconds) and UTF-8 (11.34 seconds); the full suite passed 220 tests in 92.36 seconds. This repairs test decoding, not export generation. Exact commands/evidence are in `documentation/evidence/encoding-repair/`. Keep the documented setup. From `prof-build-M2`:
 
 ```powershell
 $env:PYTHONUTF8 = "1"
 uv run pytest -q --basetemp ../../pytest-temp
 ```
 
-For a POSIX shell, set `export PYTHONUTF8=1` before the same pytest command. The recorded 220-pass run was on Windows; a fresh POSIX run is not claimed. These instructions reproduce the tested UTF-8 setup. They are **not an explicit-encoding code repair**, not proof that non-UTF-8 execution is correct, and not a guarantee of rubric compliance. No tests were changed to obtain a pass.
+For a POSIX shell, set `export PYTHONUTF8=1` before the same pytest command. The new full-suite run and both encoding-mode checks were on Windows; a fresh POSIX or genuine GBK-default host run is not claimed. The explicit arguments now repair the five reads themselves; the environment setting is retained for consistency. No export-generation fix, universal portability guarantee or rubric-compliance guarantee is implied. The prior 220-pass/91.30-second run remains a separate pre-repair record.
 
 The original approximately 4:44 recording addresses the earlier duration issue; supplied narration-review evidence and independent frame observations are described separately under R8. The video bytes remain unchanged.
 
@@ -186,6 +188,9 @@ The original approximately 4:44 recording addresses the earlier duration issue; 
 
 ## Remaining qualifications
 
-All optional dispositions are recorded, and report pages and sections are reconciled. The latest-quarter score’s one-varying-input rubric risk remains; documentation does not guarantee compliance. Exact hosted SHA still needs attributable existing runtime evidence. The supplied video review identifies the stated key decision passages but its summary alone does not enumerate every narrated action. Typed-weight behavior remains unverified, and the explicit-encoding repair remains unmade. Source accuracy, sampling identities, rate units and component conventions remain unresolved where recorded.
+All optional dispositions are recorded; report page locators remain provisional until both PDFs are regenerated from the final Markdown. The latest-quarter score’s one-varying-input rubric risk remains; documentation does not guarantee compliance. Exact hosted SHA still needs attributable existing runtime evidence. The supplied video review identifies the stated key decision passages but its summary alone does not enumerate every narrated action. Typed-weight behavior remains unverified. The explicit test-only encoding repair is implemented and verified as described under O9; the PDFs have not yet incorporated it. Source accuracy, sampling identities, rate units and component conventions remain unresolved where recorded.
 
-The report’s historical 828-field physical CSV/HTML comparison is retained as a supplied record; those two named artifacts were not available to reopen in this documentation pass. Original-source ledgers and the separate recorded verification outputs remain distinguishable from that record. Neither passing tests, historical screenshots nor this letter establishes full feedback completion. Completed fixes and already reconciled optional items are not reopened for confirmation.
+The report’s historical 828-field physical CSV/HTML comparison is retained explicitly as a supplied record; the exact two named artifacts remain unlocated and their pairwise equality is not independently re-established. A different available 46×18 CSV and the three historical HTMLs support the audited saved values/payouts/cautions in their own stated scopes, not recovery of that pair. Original-source ledgers and the separate recorded verification outputs remain distinguishable from that record. Neither passing tests, historical screenshots nor this letter establishes full feedback completion. Completed fixes and already reconciled optional items are not reopened for confirmation.
+
+
+No independent audio listening was available for any portion of the approximately 4:44 recording. The supplied review covers the stated key passages; a full action log for 0:22–3:49, 3:57–4:03 and 4:11–4:44 is not available, and none of those intervals is declared defective. Exact running SHA remains unverified without an attributable existing hosted log. The latest-quarter one-varying-input rubric risk is unchanged. Both PDFs must be regenerated and visually inspected after the Markdown is final.

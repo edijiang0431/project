@@ -1,13 +1,15 @@
 # RemitRight LA
 
+**Working Markdown — PDFs pending.** This source includes the authorized test-only encoding repair. The root validation.pdf and response-letter.pdf remain the unchanged 00b1206 snapshots and are temporarily out of sync. Existing page locators refer to those snapshots and must be reconciled after the final Markdown is rendered. Regenerate both PDFs and visually check every page before submission. This package is not submission-ready.
+
 Historical U.S.-origin remittance-price evidence for outreach researchers and consumer educators. Define a historical question, inspect quoted costs and coverage, inspect the underlying services, and save a traceable briefing. These are sampled historical quotes, not current offers, transaction volumes, market shares or proof of switching savings. Optional ACS population context is not remittance participation or validated campaign need.
 
 Public app: https://project-c2b8ykvnwmkqm8o59iqymy.streamlit.app/
 
 ## Documents
 
-- [Validation report](validation.pdf) and its [editable Markdown source](validation.md): revised from the supplied authoritative 45-page PDF, with attribution, figures and citations preserved. The revised report has 48 pages.
-- [Response letter](response-letter.pdf) and its [editable Markdown source](response-letter.md), with all 11 numbered required points, their lettered checks and O1–O9 in order. Report page references are reconciled.
+- [Validation report](validation.pdf) and its [editable Markdown source](validation.md): revised from the supplied authoritative 45-page PDF, with attribution, figures and citations preserved. The existing PDF has 48 pages; its updated Markdown is pending regeneration.
+- [Response letter](response-letter.pdf) and its [editable Markdown source](response-letter.md), with all 11 numbered required points, their lettered checks and O1–O9 in order. Existing page references target the 00b1206 PDF snapshot; final reconciliation is pending.
 - [Original demo](demo.mp4): approximately 4:44, unchanged.
 - [Documentation build and reconstruction record](documentation/README.md), including source provenance, page mapping and visual verification.
 - [Current scope decisions](documentation/evidence/current-scope-decisions.md) and [hardening/evidence notes](hardening-notes.md).
@@ -16,7 +18,7 @@ The original authoritative PDF is retained as a reference outside the submission
 
 ## Application version
 
-Application source snapshot: `7dbb3432b7faeff3dd6fd1c89057fd39c1e3a491`. Its only application change from `57465d4a53038c5163b19d8eb3793c6b37fafac8` is startup commit logging; calculations, data, dependencies and tests are unchanged. The original report identifies the later SHA as deployed, but the attributable runtime log is not available here. Exact running SHA is therefore not independently established. The source link or matching visible features alone does not prove it.
+Application source snapshot: `7dbb3432b7faeff3dd6fd1c89057fd39c1e3a491`. Its only application change from `57465d4a53038c5163b19d8eb3793c6b37fafac8` is startup commit logging; runtime calculations, data and dependencies are unchanged. This branch separately repairs five encoding arguments in three test files; it does not change runtime application code. The original report identifies the later SHA as deployed, but the attributable runtime log is not available here. Exact running SHA is therefore not independently established. The source link or matching visible features alone does not prove it.
 
 Documentation is maintained on the separate `docs/final-submission-7db` branch. Its Git commit identifies the documentation revision; the application source/content baseline above remains distinct. No deployment, branch setting or public app was changed by this documentation work. The protection record under `documentation/` identifies the preserved application tree and video fingerprint. Pushing this branch requires confirmation that it is not connected to deployment; local documentation completion is not proof of safe deployment linkage.
 
@@ -34,7 +36,7 @@ uv run streamlit run streamlit_app.py
 
 Open the local URL printed by Streamlit. The app uses bundled prepared data and can start without the original Excel workbook or Git history. Startup SHA logging may be unavailable without Git metadata; calculations do not depend on it. The isolated extracted-source check created a fresh environment using an existing package cache; the local server health/HTTP smoke check passed. No empty-cache operating-system bootstrap is claimed.
 
-## Tested test execution and encoding limitation
+## Tested test execution and explicit encoding repair
 
 From `prof-build-M2`, use the verified Windows PowerShell setup:
 
@@ -43,11 +45,11 @@ $env:PYTHONUTF8 = "1"
 uv run pytest -q --basetemp ../../pytest-temp
 ```
 
-The recorded Git-free `7dbb343` run passed **220 tests in 91.30 seconds**. A dedicated writable temporary path was needed on the checked host because its default Windows temporary directory was restricted. Use an empty path dedicated to pytest scratch files. No tests were changed to obtain the pass.
+The recorded Git-free `7dbb343` run passed **220 tests in 91.30 seconds**. A dedicated writable temporary path was needed on the checked host because its default Windows temporary directory was restricted. Use an empty path dedicated to pytest scratch files. That historical pass predates the repair; its assertions and expected values were not changed.
 
 For a POSIX shell, the corresponding environment setting is `export PYTHONUTF8=1` before the same pytest command. A fresh POSIX run is not claimed; the recorded verification was on Windows.
 
-**The explicit encoding repair remains unmade.** Five exported-HTML test reads still omit an explicit encoding. UTF-8 mode reproduces the recorded successful environment; it is not a completed code fix, does not establish correctness with a non-UTF-8 default, and does not guarantee portability or rubric compliance. See the hardening notes and document evidence record for the original environment-error results and exact verification commands.
+The fresh Git-free test-only repair candidate `5c4543b` passed all five affected tests under a confirmed cp1252 default (**5 passed in 13.75 seconds**) and UTF-8 mode (**5 passed in 11.34 seconds**). The full suite then ran once with the README command: **220 passed in 92.36 seconds**. Assertions and expected values are unchanged; only five exported-HTML test reads now specify `encoding='utf-8'`, matching the existing writer. This fixes test decoding, not export generation. Exact commands, environment probes and logs are in [the repair evidence](documentation/evidence/encoding-repair/README.md). The subsequent Markdown/evidence revision preserves the tested application/test tree. The retained UTF-8 command remains a consistent documented environment; the explicit arguments now fix the five reads themselves. A fresh POSIX or genuine GBK-default operating-system run is not claimed, and no portability or rubric guarantee is implied.
 
 ## Independent verification
 
@@ -92,10 +94,13 @@ The team’s **current**, not retroactively attributed, scope decisions are:
 - **O2:** Defer payout-currency classification pending defensible source mapping. Do not infer currency from country, cash/bank payout method or rate=1 alone.
 - **O6:** Explain the constant-component limitation and defer additional scenario/ceiling UI. The browser’s response to typing an out-of-range weight such as 1.5 remains explicitly unverified, not fixed or reproduced.
 - **O8:** Retain the documented Korea/Iran/Taiwan RPW-coverage limitation and defer the app notice. ACS population cannot fill missing price surveys or establish remittance need.
-- **O9:** Document the verified UTF-8 instructions above; the encoding repair remains unmade. The workaround is not a completed fix or a guarantee of rubric compliance.
+- **O9:** The subsequently authorized test-only repair is implemented and checked under cp1252 and UTF-8; retain the documented UTF-8 instructions. This supersedes the earlier unmade status, not the historical record. No export-generation repair or rubric guarantee is claimed.
 
 Previously reconciled composition analysis, negative-total cautions/open reference-rate concern, provider-name evidence and paired-basket case analysis retain their recorded scope. CR-11/12/14 remain open rather than being relabeled implemented or rejected. No optional item is automatically converted into a new mandatory feature.
 
 Survey composition varies. Missing 2025 Q2 remains a gap. Non-transparent and missing costs are excluded from cost medians, not disclosure denominators. One-to-five cautions do not establish reliability above five. Above-100% costs, retained-profile duplicates and component residuals are disclosed without altering published records. Sampling units, source accuracy, rate meanings and publisher rounding remain unresolved source questions. Current prices and recipient suitability require current provider evidence and human judgment.
 
 The separately supplied narration-and-screen review identifies the video’s user/alternatives, chosen option at approximately 3:49–3:57 and next action at 4:03–4:11. It is distinct from independent frame inspection; the original video bytes are unchanged. Full narrated-action coverage and exact deployed identity are not established solely by these timestamps.
+
+
+The prior audit re-opened a different historical 46-row/18-column CSV and three saved HTMLs successfully. The separately named December 3 02:12 CSV/02:10:35 HTML pair in the report remains unlocated; its claimed 828-cell pairwise agreement is a supplied historical record, not newly re-established evidence. See the repair handoff for precise names and scope.
