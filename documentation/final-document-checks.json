@@ -2,7 +2,7 @@
   "pdfs": {
     "validation.pdf": {
       "pages": 53,
-      "sha256": "1f56aa403198336c644fb959ae79a97856d178a37e15c146d146ce14f920ae12",
+      "sha256": "721b7370fb3819c4d3ab2b2196ccc80a5f213155fa3a489c31dd9046e887b5a7",
       "source_render_alphanumeric_characters_exact": true,
       "numbering_correct": true,
       "out_of_horizontal_bounds": [],
@@ -33,7 +33,7 @@
     },
     "response-letter.pdf": {
       "pages": 7,
-      "sha256": "cabb2d42bd011e29449867c07737d75363d1943e58dd022fdf1e5647113c8d4c",
+      "sha256": "b81375ecff27cdd2c445be1145760ba338d3b9c311788fb9b357ed83d289bf90",
       "source_render_alphanumeric_characters_exact": true,
       "numbering_correct": true,
       "out_of_horizontal_bounds": [],
@@ -119,11 +119,11 @@
         },
         {
           "file": "validation.pdf",
-          "page": 49
+          "page": 48
         },
         {
           "file": "validation.pdf",
-          "page": 49
+          "page": 48
         },
         {
           "file": "documentation/evidence/deployment-e09b2d0/README.md"
@@ -203,11 +203,6 @@
     {
       "source": "README.md",
       "target": "documentation/evidence/final-review/video-checklist.md",
-      "exact_case_and_exists": true
-    },
-    {
-      "source": "README.md",
-      "target": "documentation/FINAL-LIVE-HANDOFF.md",
       "exact_case_and_exists": true
     },
     {
@@ -407,12 +402,12 @@
     },
     {
       "source": "response-letter.md",
-      "target": "validation.pdf#page=49",
+      "target": "validation.pdf#page=48",
       "exact_case_and_exists": true
     },
     {
       "source": "response-letter.md",
-      "target": "validation.pdf#page=49",
+      "target": "validation.pdf#page=48",
       "exact_case_and_exists": true
     },
     {
@@ -438,6 +433,31 @@
     {
       "source": "documentation\\FINAL-LIVE-HANDOFF.md",
       "target": "../README.md",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "documentation\\FINAL-LIVE-HANDOFF.md",
+      "target": "../response-letter.md",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "documentation\\FINAL-LIVE-HANDOFF.md",
+      "target": "../response-letter.pdf",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "documentation\\FINAL-LIVE-HANDOFF.md",
+      "target": "../README.md",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "documentation\\FINAL-LIVE-HANDOFF.md",
+      "target": "../validation.md",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "documentation\\FINAL-LIVE-HANDOFF.md",
+      "target": "../validation.pdf",
       "exact_case_and_exists": true
     },
     {
@@ -502,17 +522,27 @@
     },
     {
       "source": "documentation\\README.md",
-      "target": "PRESENTATION-REMEDIES-HANDOFF.md",
+      "target": "../validation.pdf",
       "exact_case_and_exists": true
     },
     {
       "source": "documentation\\README.md",
-      "target": "PDF-HANDOFF.md",
+      "target": "../response-letter.pdf",
       "exact_case_and_exists": true
     },
     {
       "source": "documentation\\README.md",
-      "target": "evidence/deployment-2026-12-04/README.md",
+      "target": "FINAL-LIVE-HANDOFF.md",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "documentation\\README.md",
+      "target": "final-build-verification.json",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "documentation\\README.md",
+      "target": "evidence/deployment-e09b2d0/README.md",
       "exact_case_and_exists": true
     },
     {
@@ -712,6 +742,6 @@
   ],
   "all_original_citation_targets_retained": true,
   "report_locators": 20,
-  "demo_sha256": "650f8347f95a9fad671514c8dacc7d5b3d5c5e318f8b4a865b174a6050f65179",
+  "demo_sha256": "5adbd3f89caffe3a5286b5c00d670e23d43a96488c6aa37258be12cd919b8490",
   "root_required_files_present": true
 }

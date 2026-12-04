@@ -79,8 +79,8 @@ def main():
     for name in ['README.md','validation.md','response-letter.md']:
         source=(root/name).read_text(encoding='utf8');assert not re.search(r'\bTODO\b|final pages pending|awaits author incorporation|previous response-letter PDF draft',source,re.I),name
     result['required_sections']=required;result['optional_sections']=optional;result['report_locators']=len(re.findall(r'<!-- report-source-pages:',letter));assert result['report_locators']==20
-    result['demo_sha256']=hashlib.sha256((root/'demo.mp4').read_bytes()).hexdigest();assert result['demo_sha256']=='650f8347f95a9fad671514c8dacc7d5b3d5c5e318f8b4a865b174a6050f65179'
+    result['demo_sha256']=hashlib.sha256((root/'demo.mp4').read_bytes()).hexdigest();assert result['demo_sha256']=='5adbd3f89caffe3a5286b5c00d670e23d43a96488c6aa37258be12cd919b8490'
     result['root_required_files_present']=all((root/n).is_file() for n in ['README.md','validation.md','validation.pdf','response-letter.md','response-letter.pdf','demo.mp4'])
     (root/'documentation/final-document-checks.json').write_text(json.dumps(result,indent=2,ensure_ascii=False)+'\n',encoding='utf8')
-    print(json.dumps({'pdfs':result['pdfs'],'local_links_checked':len(result['local_links']),'required':len(required),'optional':len(optional),'report_locators':result['report_locators'],'all_original_citations':True,'demo_unchanged':True},indent=2))
+    print(json.dumps({'pdfs':result['pdfs'],'local_links_checked':len(result['local_links']),'required':len(required),'optional':len(optional),'report_locators':result['report_locators'],'all_original_citations':True,'demo_matches_replacement':True},indent=2))
 if __name__=='__main__':main()

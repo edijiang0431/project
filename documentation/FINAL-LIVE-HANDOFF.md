@@ -18,7 +18,7 @@ Tracked runtime, tests (including the five authorized UTF-8 reads), calculations
 
 ## Austin records; Edison reviews, integrates and submits
 
-**The existing root [demo.mp4](../demo.mp4) is historical and MUST BE REPLACED before submission.** It remains unchanged here (SHA-256650f8347f95a9fad671514c8dacc7d5b3d5c5e318f8b4a865b174a6050f65179). Austin should supply the replacement under a separate filename first. Edison should preserve the old file as historical evidence outside the final submission root, then place the reviewed replacement at repository-root `demo.mp4`; do not place it only under outputs or a case folder.
+**Replacement uploaded.** Repository-root [demo.mp4](../demo.mp4) was replaced in commit aeacc9d. It runs approximately 4:44 and contains an audio track. SHA-256: 5adbd3f89caffe3a5286b5c00d670e23d43a96488c6aa37258be12cd919b8490. The previous recording remains in repository history at 78c4e74. The checklist below describes the remaining narration-to-screen review.
 
 Review the complete exported replacement WITH SOUND, beginning to end. Record reviewer/date, actual duration, full-file SHA-256 and observed timestamps. Check:
 
@@ -31,7 +31,7 @@ Review the complete exported replacement WITH SOUND, beginning to end. Record re
 
 ## Video-dependent statements to confirm or revise
 
-README’s opening/Documents/video-review paragraphs, validation Introduction/§4.4.1/R8 row/O9 note/AppendixB video qualification, and response-letter opening/R8/O9/remaining qualifications currently say Austin’s replacement and Edison’s final playback are PENDING. After actual review, replace only those statuses with evidenced final-file facts. The historical original-video timestamp table is explicitly historical: either retain it as clearly labeled history or replace it with the actual final-video checklist. Never relabel old timestamps as new. The app/results/Ana case need no change unless the recording reveals a real discrepancy. No new final duration is currently asserted.
+README, validation and the response letter identify the replacement. Original-video timestamps remain historical. Continuous narration-to-screen review of the replacement is not independently documented here.
 
 ## Final save and packaging order
 
