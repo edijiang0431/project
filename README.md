@@ -1,6 +1,6 @@
 # RemitRight LA
 
-**Verified live application; final video pending.** This documentation describes recorded deployed release `e09b2d02bf877b47b347573e9a5191694d59f307` and its checked public behavior. Austin is recording the replacement demo; Edison will cross-check, integrate and submit it. The existing root demo.mp4 is historical and must be replaced before submission. No new recording, duration, timestamps or completed playback review are claimed.
+**Verified live application and updated demo.** This documentation describes deployed release `e09b2d02bf877b47b347573e9a5191694d59f307` and its checked public behavior. The replacement demo is included at repository-root demo.mp4 (4:44, with an audio track). The team identified it as the updated recording. Full narration-to-screen review is not independently documented here.
 
 Historical U.S.-origin remittance-price evidence for outreach researchers and consumer educators. Define a historical question, inspect quoted costs and coverage, inspect the underlying services, and save a traceable briefing. These are sampled historical quotes, not current offers, transaction volumes, market shares or proof of switching savings. Optional ACS population context is not remittance participation or validated campaign need.
 
@@ -12,7 +12,7 @@ Final assembly: [Edison/video/PDF handoff](documentation/FINAL-LIVE-HANDOFF.md).
 
 - [Validation report](validation.pdf) and its [editable Markdown source](validation.md): revised from the supplied authoritative 45-page PDF, with attribution, figures and citations preserved. The current PDF is rebuilt from this editable source using the verified live figures; the current report has **53 pages**.
 - [Response letter](response-letter.pdf), **seven pages**, and its [editable Markdown source](response-letter.md), with all 11 numbered required points, their lettered checks and O1–O9 in order. Report page references are reconciled to the current validation PDF.
-- [Demo](demo.mp4): the current root file is the preserved historical recording. Austin’s final-live replacement and Edison’s full playback/cross-check are pending; replace this file before submission. No final duration or timestamps are asserted.
+- [Demo](demo.mp4): updated recording, approximately 4:44, with an audio track.
 - [Documentation build and reconstruction record](documentation/README.md), including source provenance, page mapping and visual verification.
 - [Current scope decisions](documentation/evidence/current-scope-decisions.md) and [hardening/evidence notes](hardening-notes.md).
 
@@ -102,13 +102,13 @@ Previously reconciled composition analysis, negative-total cautions/open referen
 
 Survey composition varies. Missing 2025 Q2 remains a gap. Non-transparent and missing costs are excluded from cost medians, not disclosure denominators. One-to-five cautions do not establish reliability above five. Above-100% costs, retained-profile duplicates and component residuals are disclosed without altering published records. Sampling units, source accuracy, rate meanings and publisher rounding remain unresolved source questions. Current prices and recipient suitability require current provider evidence and human judgment.
 
-The separately supplied narration-and-screen review identifies the video’s user/alternatives, chosen option at approximately 3:49–3:57 and next action at 4:03–4:11. It is distinct from independent frame inspection; the original video bytes are unchanged. Full narrated-action coverage is not established solely by these timestamps; recorded deployment identity is supported separately by the supplied host evidence.
+The separately supplied narration-and-screen review identifies the video’s user/alternatives, chosen option at approximately 3:49–3:57 and next action at 4:03–4:11. It is distinct from independent frame inspection; these timestamps refer to the historical recording in repository history. Full narrated-action coverage is not established solely by these timestamps; recorded deployment identity is supported separately by the supplied host evidence.
 
 
 Export consistency relies on the recovered historical 46-row/18-column Mexico CSV, three-row MoneyGram CSV and complete Mexico/Nepal/Cuba HTML checks against saved results. Their file hashes were rechecked without rerunning calculations; the historical checks retain their dates and scope. An unlocated, separately named CSV/HTML pair is not used to claim pairwise agreement. See [export provenance](documentation/evidence/final-review/export-evidence.json).
 
 
-The [historical video checklist](documentation/evidence/final-review/video-checklist.md) separates supplied narration review from frame observations. Austin is preparing the final live recording and Edison will independently cross-check it; neither recording completion nor continuous sound-and-action review is claimed here. See [final media/PDF handoff](documentation/FINAL-LIVE-HANDOFF.md).
+The [historical video checklist](documentation/evidence/final-review/video-checklist.md) applies to the earlier recording. The replacement demo is included at repository-root demo.mp4 (4:44, with an audio track). The team identified it as the updated recording. Full narration-to-screen review is not independently documented here.
 
 
 ## Deployed presentation remedies and verification status
@@ -119,7 +119,7 @@ All affected result tables now use semantic headers and explicitly formatted cel
 
 **Verified public release:** `e09b2d02bf877b47b347573e9a5191694d59f307`. Fresh default Mexico / 2025 Q3 / USD 200 results appear automatically (4.485%, 46 eligible of 46). Standard semantic cell text, numeric sorting, provider pagination 25 + 21 without overlap, “MoneyGram 2025 Q3” search 3/46, stale-setting export blocking and Update recovery to USD 500 (3.040%, 45/46) were observed. Mexico negative-cost, Cuba four-quote and Nepal 100.33% cautions remain. All-corridor 2017 Q1 retains combined-score publication with varying disclosure. Actual CSVs contain 46 original-order, 46 sorted and 3 filtered rows; complete HTMLs contain 46 Mexico, 4 Cuba, 31 Nepal and 496 all-2017-Q1 rows despite view-only search. Saved-ID/order/cost/payout comparisons report zero failures. See [live evidence](documentation/evidence/deployment-e09b2d0/README.md). This is accessibility-tree/keyboard inspection, not actual screen-reader testing or new original-workbook verification.
 
-Existing R5 source-number, R6 deliberate-error and R10 Git-free verification remain applicable to unchanged numerical logic and inputs. New presentation behavior has separate regressions and live evidence. Austin’s final recording and Edison’s continuous audio/action review remain pending; original video bytes are unchanged. If integration changes any video-dependent document statement, update its editable source and rebuild/reconcile/check the affected PDFs before packaging.
+Existing R5 source-number, R6 deliberate-error and R10 Git-free verification remain applicable to unchanged numerical logic and inputs. New presentation behavior has separate regressions and live evidence. The replacement demo is included at repository-root demo.mp4 (4:44, with an audio track). The team identified it as the updated recording. Full narration-to-screen review is not independently documented here.
 
 
 Approved candidate final correct-code test result: **247 passed in 87.33 seconds**, after the recorded quarterly-warning duplication correction. The prior 220-pass encoding/release records are historical, not this run. No original-workbook or numerical mutation replay was needed for unchanged calculations.

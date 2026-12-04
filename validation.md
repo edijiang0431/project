@@ -6,7 +6,7 @@
 
 # RemitRight LA Validation
 
-> **Verified live application; final video pending.** This documentation describes recorded deployed release `e09b2d02bf877b47b347573e9a5191694d59f307` and its checked public behavior. Austin is recording the replacement demo; Edison will cross-check, integrate and submit it. The existing root demo.mp4 is historical and must be replaced before submission. No new recording, duration, timestamps or completed playback review are claimed.
+> **Verified live application and updated demo.** This documentation describes deployed release `e09b2d02bf877b47b347573e9a5191694d59f307` and its checked public behavior. The replacement demo is included at repository-root demo.mp4 (4:44, with an audio track). The team identified it as the updated recording. Full narration-to-screen review is not independently documented here.
 
 ## Introduction
 
@@ -1037,7 +1037,7 @@ The physical pair originally named in the supplied report was not recovered from
 
 ### 4.4.1 Demo evidence checklist
 
-Austin is preparing the final live recording; Edison will cross-check and integrate it; no new recording or review is claimed complete. The following checklist covers only the preserved historical original, approximately 4:44.47. The table distinguishes separately supplied narration/screen-review evidence from re-inspection of saved frames attributed to that recording. It is not a new continuous playback or independent audio transcript.
+The replacement demo is included at repository-root demo.mp4 (4:44, with an audio track). The team identified it as the updated recording. Full narration-to-screen review is not independently documented here. The following checklist covers the preserved historical recording only.
 
 | Time (approx.) | Check and supported evidence | Remaining qualification |
 |---|---|---|
@@ -1067,7 +1067,7 @@ Twenty-eight saved frames at 5 + 10n seconds (n = 0…27) were re-inspected. No 
 | R5 Original workbook | Recorded 24,149 comparisons passed across the audited groups. Part 3 shows the original source, reproduction command, outputs and side-by-side results. The committed ledger independently reconciled in the extracted release. The original-workbook computation is the recorded R5 archive run. |
 | R6 Fault detection | Part 4 maps deliberate calculation failures to the 13 result groups, including the separate quarterly median test. The historical focused run recorded 47 passes. The historical release suite recorded 220 passes; the current presentation candidate recorded 247 passes in 87.33 seconds. |
 | R7 Hardening | All five categories have recorded local evidence in Part 4. Part 4 includes measured repair evidence, unresolved publisher limitations and hosted CSV/HTML parity. |
-| R8 Decision video | Austin’s final public-release recording and Edison’s complete audio/action review remain pending. The original approximately 4:44 recording is preserved as historical evidence. A supplied narration/screen review identifies the user and alternatives, chosen option at 3:49–3:57 and next action at 4:03–4:11. Independent visual inspection is distinct from supplied audio/transcript review; a summary of key passages alone does not enumerate every narrated action. The earlier 6:36 recording is historical. |
+| R8 Decision video | Updated recording included as demo.mp4. The historical narration and action timestamps in Section 4.4.1 apply to the earlier recording. Full narration-to-screen review of the replacement is not independently documented here. |
 | R9 Opening readability | Automatic startup and readable headers remain. The deployed release replaces affected numeric grids with standard semantic tables and explicit full-precision current-view CSVs. Public accessibility-tree checks confirm formatted cells; actual screen-reader testing is not claimed. See the local test record, current public evidence and final-live handoff. |
 | R10 ZIP portability | Elena’s script ran successfully again from the release archive and verified the bundled prepared input. Part 2 gives the bundled-file command. |
 
@@ -1090,7 +1090,7 @@ Twenty-eight saved frames at 5 + 10n seconds (n = 0…27) were re-inspected. No 
 | O8 Unsurveyed LA communities | Current decision: retain the documented coverage limitation and defer the app notice. The ACS labels include Korea, Iran and Taiwan, but RPW U.S.-origin coverage excludes those corridors. ACS population cannot fill missing price surveys or establish remittance activity or need. No app notice is claimed implemented. |
 | O9 Text encoding and video | Subsequently authorized test-only repair: five reads in test_integration.py (three), test_acs_evidence.py (one) and test_mvp_requests.py (one) now explicitly decode UTF-8, matching the unchanged export writer. Fresh candidate 5c4543b: cp1252 5/5, UTF-8 5/5; full suite 220 passed in 92.36 seconds. Assertions/expected values unchanged. Earlier UTF-8-only results remain historical; this is not an export-generation repair or a portability/rubric guarantee. |
 
-The Introduction cites the fresh owner log and separate e09b2d0 public checks. The original approximately4:44 video remains historical and unchanged; Austin’s final live replacement and Edison’s continuous audio/action review are pending. The supplied original-video review remains separately credited, not relabeled as review of a new recording.
+The Introduction cites the fresh owner log and separate e09b2d0 public checks. The replacement demo is included at repository-root demo.mp4 (4:44, with an audio track). The team identified it as the updated recording. Full narration-to-screen review is not independently documented here. The original-video review remains historical.
 
 **Verified execution instructions (Windows PowerShell).** From `prof-build-M2`:
 
@@ -1411,7 +1411,7 @@ Six representative selections preserve all six internal result frames exactly, i
 
 The first full suite found duplicated quarterly caution lists after the table-route change (246 passed, one failed). The implementation was corrected to keep the full grouped caution once beside the chart, retain separate zero-eligible information, and associate all quarterly tables through an explicit reference. The original small-sample regression was preserved. The existing accessibility-table test now additionally asserts the single grouped warning, absence of zero IDs in warnings, separate zero information and explicit table association. The verification record gives actual final results and all commands.
 
-Appendix A numerical score values remain internal formula checks where publication is withheld; the latest-quarter shortlist is a sampled-cost order. All source claims, unresolved publisher conventions and current-price limits remain. Final-live identity and affected screenshot replacements are complete. Austin’s final video and Edison’s cross-check/integration remain pending. Report/letter page references are reconciled to this documentation build. No universal rubric-compliance guarantee is made.
+Appendix A numerical score values remain internal formula checks where publication is withheld; the latest-quarter shortlist is a sampled-cost order. All source claims, unresolved publisher conventions and current-price limits remain. Final-live identity and affected screenshot replacements are complete. The replacement demo is included at repository-root demo.mp4 (4:44, with an audio track). The team identified it as the updated recording. Full narration-to-screen review is not independently documented here. Report/letter page references are reconciled to this documentation build. No universal rubric-compliance guarantee is made.
 
 
 Approved candidate final correct-code test result: **247 passed in 87.33 seconds**, after the recorded quarterly-warning duplication correction. The prior 220-pass encoding/release records are historical, not this run. No original-workbook or numerical mutation replay was needed for unchanged calculations.
