@@ -1,0 +1,358 @@
+{
+  "pdfs": {
+    "validation.pdf": {
+      "pages": 48,
+      "sha256": "0848d3178e9b53292d99c5b92c903d6b0075d6d49fcffa667f1abb3fc2dcf921",
+      "source_render_alphanumeric_characters_exact": true,
+      "numbering_correct": true,
+      "out_of_horizontal_bounds": [],
+      "uri_annotations": 123,
+      "file_links": []
+    },
+    "response-letter.pdf": {
+      "pages": 6,
+      "sha256": "8c5fbe2ada0c1e7a9ea4350c4df0eef5102027e9691c789feea7772687e60696",
+      "source_render_alphanumeric_characters_exact": true,
+      "numbering_correct": true,
+      "out_of_horizontal_bounds": [],
+      "uri_annotations": 0,
+      "file_links": [
+        {
+          "file": "validation.pdf",
+          "page": 19
+        },
+        {
+          "file": "validation.pdf",
+          "page": 42
+        },
+        {
+          "file": "validation.pdf",
+          "page": 4
+        },
+        {
+          "file": "validation.pdf",
+          "page": 4
+        },
+        {
+          "file": "validation.pdf",
+          "page": 6
+        },
+        {
+          "file": "validation.pdf",
+          "page": 35
+        },
+        {
+          "file": "validation.pdf",
+          "page": 39
+        },
+        {
+          "file": "validation.pdf",
+          "page": 42
+        },
+        {
+          "file": "validation.pdf",
+          "page": 44
+        },
+        {
+          "file": "validation.pdf",
+          "page": 43
+        },
+        {
+          "file": "validation.pdf",
+          "page": 12
+        },
+        {
+          "file": "validation.pdf",
+          "page": 5
+        },
+        {
+          "file": "validation.pdf",
+          "page": 5
+        },
+        {
+          "file": "validation.pdf",
+          "page": 5
+        },
+        {
+          "file": "validation.pdf",
+          "page": 42
+        },
+        {
+          "file": "validation.pdf",
+          "page": 5
+        },
+        {
+          "file": "validation.pdf",
+          "page": 2
+        },
+        {
+          "file": "validation.pdf",
+          "page": 5
+        },
+        {
+          "file": "validation.pdf",
+          "page": 45
+        },
+        {
+          "file": "validation.pdf",
+          "page": 45
+        }
+      ]
+    }
+  },
+  "local_links": [
+    {
+      "source": "README.md",
+      "target": "validation.pdf",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "validation.md",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "response-letter.pdf",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "response-letter.md",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "demo.mp4",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "documentation/README.md",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "documentation/evidence/current-scope-decisions.md",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "hardening-notes.md",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "validation.md",
+      "target": "report-assets/original-page-07.jpeg",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "validation.md",
+      "target": "report-assets/original-page-08.jpeg",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "validation.md",
+      "target": "report-assets/live-quarterly-values-complete.jpg",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "validation.md",
+      "target": "report-assets/original-page-13.jpeg",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "validation.md",
+      "target": "report-assets/original-page-17.jpeg",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "validation.md",
+      "target": "report-assets/original-page-20.jpeg",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "validation.md",
+      "target": "report-assets/original-page-21.jpeg",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "validation.md",
+      "target": "report-assets/live-ranking-complete.jpg",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "validation.md",
+      "target": "report-assets/original-page-28.jpeg",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=19",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=42",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=4",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=4",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=6",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=35",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=39",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=42",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=44",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=43",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=12",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=5",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=5",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=5",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=42",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=5",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=2",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=5",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=45",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=45",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "documentation\\reconstruction\\validation-before-revisions.md",
+      "target": "../../report-assets/original-page-07.jpeg",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "documentation\\reconstruction\\validation-before-revisions.md",
+      "target": "../../report-assets/original-page-08.jpeg",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "documentation\\reconstruction\\validation-before-revisions.md",
+      "target": "../../report-assets/original-page-13.jpeg",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "documentation\\reconstruction\\validation-before-revisions.md",
+      "target": "../../report-assets/original-page-17.jpeg",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "documentation\\reconstruction\\validation-before-revisions.md",
+      "target": "../../report-assets/original-page-20.jpeg",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "documentation\\reconstruction\\validation-before-revisions.md",
+      "target": "../../report-assets/original-page-21.jpeg",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "documentation\\reconstruction\\validation-before-revisions.md",
+      "target": "../../report-assets/original-page-25.jpeg",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "documentation\\reconstruction\\validation-before-revisions.md",
+      "target": "../../report-assets/original-page-28.jpeg",
+      "exact_case_and_exists": true
+    }
+  ],
+  "required_sections": [
+    "R1.1",
+    "R2.1",
+    "R3.1",
+    "R3.2",
+    "R4.1",
+    "R5.1",
+    "R6.1",
+    "R7.1",
+    "R8.1",
+    "R9.1",
+    "R10.1"
+  ],
+  "optional_sections": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "O6",
+    "O7",
+    "O8",
+    "O9"
+  ],
+  "all_original_citation_targets_retained": true,
+  "report_locators": 20,
+  "demo_sha256": "650f8347f95a9fad671514c8dacc7d5b3d5c5e318f8b4a865b174a6050f65179",
+  "root_required_files_present": true
+}

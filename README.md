@@ -1,66 +1,101 @@
 # RemitRight LA
 
-An interactive Streamlit dashboard for CHIRLA campaign researchers comparing historical U.S.-origin remittance services. It helps staff assess quoted costs, pricing non-disclosure and supporting evidence when considering a “know what you really pay” outreach campaign. Staff decide priorities; the dashboard does not recommend a provider or infer community needs.
+Historical U.S.-origin remittance-price evidence for outreach researchers and consumer educators. Define a historical question, inspect quoted costs and coverage, inspect the underlying services, and save a traceable briefing. These are sampled historical quotes, not current offers, transaction volumes, market shares or proof of switching savings. Optional ACS population context is not remittance participation or validated campaign need.
 
-## Dashboard and deployment status
+Public app: https://project-c2b8ykvnwmkqm8o59iqymy.streamlit.app/
 
-The complete tested version is on `feature/mvp-change-requests`, with entrypoint `prof-build-M2/streamlit_app.py`. Cost & disclosure is the default; documented community-informed scoring is optional. No community ratings are invented.
+## Documents
 
-[Open the live RemitRight LA dashboard](https://project-c2b8ykvnwmkqm8o59iqymy.streamlit.app/).
+- [Validation report](validation.pdf) and its [editable Markdown source](validation.md): revised from the supplied authoritative 45-page PDF, with attribution, figures and citations preserved. The revised report has 48 pages.
+- [Response letter](response-letter.pdf) and its [editable Markdown source](response-letter.md), with all 11 numbered required points, their lettered checks and O1–O9 in order. Report page references are reconciled.
+- [Original demo](demo.mp4): approximately 4:44, unchanged.
+- [Documentation build and reconstruction record](documentation/README.md), including source provenance, page mapping and visual verification.
+- [Current scope decisions](documentation/evidence/current-scope-decisions.md) and [hardening/evidence notes](hardening-notes.md).
 
-[Watch the team MVP demo](https://youtu.be/x__LZbNajSw).
+The original authoritative PDF is retained as a reference outside the submission root. The report and letter explicitly retain unresolved evidence/interpretation limits; these documents do not certify full rubric compliance. No final submission ZIP was built for this documentation revision.
 
-[Download the team MVP validation report](validation.pdf).
+## Application version
 
-## Run on a laptop
+Application source snapshot: `7dbb3432b7faeff3dd6fd1c89057fd39c1e3a491`. Its only application change from `57465d4a53038c5163b19d8eb3793c6b37fafac8` is startup commit logging; calculations, data, dependencies and tests are unchanged. The original report identifies the later SHA as deployed, but the attributable runtime log is not available here. Exact running SHA is therefore not independently established. The source link or matching visible features alone does not prove it.
 
-Use Python 3.14 to match the tested environment. From the repository root:
+Documentation is maintained on the separate `docs/final-submission-7db` branch. Its Git commit identifies the documentation revision; the application source/content baseline above remains distinct. No deployment, branch setting or public app was changed by this documentation work. The protection record under `documentation/` identifies the preserved application tree and video fingerprint. Pushing this branch requires confirmation that it is not connected to deployment; local documentation completion is not proof of safe deployment linkage.
 
-```bash
-cd prof-build-M2
-uv sync --locked
-uv run streamlit run streamlit_app.py --server.address 127.0.0.1 --browser.gatherUsageStats false
-```
+## Install and start from an extracted ZIP
 
-Open the local URL shown by Streamlit. No Jupyter server or notebook execution is required. Run `uv run pytest -q` from the same build folder to execute the tests.
+Extract the complete repository/submission structure. Python and uv must already be installed or acquired from their official distributions. Package installation may need internet. The recorded check used CPython 3.14.7 on Windows and the committed lock file.
 
-## Data scope
-
-The app reads the committed prepared CSV and validation report under `prof-build-M2/data/`: 29,542 modern U.S.-origin service quotes across 37 available survey periods and 42 destination corridors. The source is the World Bank Remittance Prices Worldwide Q3 2025 release. The older sheet and non-U.S. origins are excluded. Results therefore describe these U.S.-origin surveyed services; they are not global estimates, customer counts or live prices.
-
-The complete prepared subset loads at startup. Raw workbook downloads and the separate dataset repository are not needed on the host. The researcher-rating CSV remains header-only until staff supply documented evidence. An optional, separate ACS community-size proxy is now bundled; descriptive analysis and Cost & disclosure do not require either source.
-
-### Optional ACS community-size evidence
-
-In **Community evidence**, choose **ACS community-size proxy**, click **Load community evidence**, select **Community campaign priority**, then **Update analysis**. Cost & disclosure remains the default. Nothing is downloaded during dashboard startup.
-
-The source is the Census Bureau's [2020–2024 ACS 5-year Table B05006 for Los Angeles County](https://data.census.gov/table/ACSDT5Y2024.B05006?g=050XX00US06037). The app shows country-of-birth estimates, 90% margins of error, the county denominator and exact matched categories. This is potential audience-size evidence, not actual remittance participation, CHIRLA membership or assessed campaign need. It does not establish that ACS is the best evidence for every campaign decision.
-
-The transparent scoring rule is `rating = 5 × country-born population estimate / all county foreign-born residents`. Existing scoring divides the rating by 5, recovering the population share. The fixed county denominator avoids changes when countries are filtered. This linear rule is a project design choice, not a Census rating; it does not propagate uncertainty into composite scores. Missing matches stay unavailable. China uses the separately published category excluding Hong Kong and Taiwan. South Sudan has no separate category and is not replaced by Sudan. Period/geographic differences from national quarterly remittance prices remain limitations.
-
-Preparation is separate from loading: from `prof-build-M2`, run `uv run python -m src.prepare_acs` to rebuild deterministically from the saved official source row and labels. Add `--refresh` to download them again. The source row, retrieval date and official URLs are saved in `inputs/acs_b05006_la_source.json`; derived evidence is `inputs/acs_b05006_la.csv`. The official summary file is streamed only until the county row is found, avoiding the Census API's key requirement. The applied evidence snapshot carries the source, survey period, estimates, margins of error and formula into exports.
-
-Credit: Remittance Prices Worldwide, World Bank Group, CC BY 4.0. Adaptation includes whitespace normalization, typed fields, USA filtering and derived summaries.
-
-## Streamlit Community Cloud settings
-
-- Repository: `edijiang0431/project`.
-- Branch: `feature/mvp-change-requests`.
-- Main file: `prof-build-M2/streamlit_app.py`.
-- Python: 3.14.
-- Dependencies: the host recognizes `prof-build-M2/uv.lock` beside the entrypoint. Root `requirements.txt` is exported from that same frozen lockfile for reproducibility and course packaging.
-- Viewing access must allow anyone with the link without signing in; the repository can remain private.
-
-See [implementation notes](MVP_CHANGE_REQUESTS.md), [change requests](change-requests.md) and [detailed app instructions](prof-build-M2/README.md).
-
-## Final-project original-data verification (R5)
-
-After the setup above, run from `prof-build-M2`:
+From the extracted root:
 
 ```text
-uv run python ../verification/check_original_workbook.py --download
+cd prof-build-M2
+uv sync --locked
+uv run streamlit run streamlit_app.py
 ```
 
-This downloads the pinned original World Bank Q3 2025 workbook only if absent, preserves it unchanged in `data/raw/`, computes independent expectations from original rows, and compares them with the app. An existing original can be supplied with `--workbook PATH`. It works from an extracted ZIP without Git history and exits nonzero on disagreement. The source provenance, full side-by-side comparison ledger and output are saved in `verification/r5-output/`; validation Section 3.9 describes the scope. This is a verification command, not a prerequisite for dashboard startup.
+Open the local URL printed by Streamlit. The app uses bundled prepared data and can start without the original Excel workbook or Git history. Startup SHA logging may be unavailable without Git metadata; calculations do not depend on it. The isolated extracted-source check created a fresh environment using an existing package cache; the local server health/HTTP smoke check passed. No empty-cache operating-system bootstrap is claimed.
 
-The preserved Section 3.9 output records the teammate's MVP-branch run (20,741 comparisons). The integration run passed 23,935 comparisons, including recipient-payout checks. See the [R5 integration evidence and remaining coverage gaps](verification/r5-output/integration-e0ac14a/README.md). Passing comparisons do not establish complete coverage of every final main result or resolve the source-data anomalies. Use a separate `--output-dir` when preserving historical run evidence.
+## Tested test execution and encoding limitation
+
+From `prof-build-M2`, use the verified Windows PowerShell setup:
+
+```powershell
+$env:PYTHONUTF8 = "1"
+uv run pytest -q --basetemp ../../pytest-temp
+```
+
+The recorded Git-free `7dbb343` run passed **220 tests in 91.30 seconds**. A dedicated writable temporary path was needed on the checked host because its default Windows temporary directory was restricted. Use an empty path dedicated to pytest scratch files. No tests were changed to obtain the pass.
+
+For a POSIX shell, the corresponding environment setting is `export PYTHONUTF8=1` before the same pytest command. A fresh POSIX run is not claimed; the recorded verification was on Windows.
+
+**The explicit encoding repair remains unmade.** Five exported-HTML test reads still omit an explicit encoding. UTF-8 mode reproduces the recorded successful environment; it is not a completed code fix, does not establish correctness with a non-UTF-8 default, and does not guarantee portability or rubric compliance. See the hardening notes and document evidence record for the original environment-error results and exact verification commands.
+
+## Independent verification
+
+From `prof-build-M2`, run the prepared-data case checks without Git:
+
+```text
+uv run python ../cases/elena/verification/verify_elena_trends.py
+uv run python ../cases/ana/check_ana_channels.py
+```
+
+Elena’s script resolves its bundled input relative to the script and checks the prepared SHA-256 before independent calculations. The documented relative command and an absolute-script invocation from another working directory produced matching output in the extracted-source check. This is prepared-data case verification, not original-workbook verification.
+
+R5 original-source verification requires an untouched publisher workbook, approximately 50.8 MB, not bundled in the submission ZIP:
+
+```text
+uv run python ../verification/check_original_workbook.py --download --output-dir ../verification/r5-output/submission-rerun
+```
+
+This command downloads the original input itself and requires network access on the first run. Publisher URL: https://datacatalogfiles.worldbank.org/ddh-published/0037898/DR0095523/rpw_dataset_2011_2025_q3.xlsx . Required filename `rpw_dataset_2011_2025_q3.xlsx`, 50,780,339 bytes, SHA-256 `f1d7265b1856d61812c158d3d03fae686dbff58735deabe016a6bfe23482d2a8`.
+
+Alternatively supply an existing untouched copy:
+
+```text
+uv run python ../verification/check_original_workbook.py --workbook PATH_TO_UNTOUCHED_WORKBOOK --output-dir ../verification/r5-output/submission-rerun
+```
+
+The December 4 Git-free extraction completed the official download workflow and **24,149 comparisons with zero failures**. Its copy retrieval timestamp is `2026-12-04T17:06:37.674918+00:00`; this is not the publisher release date or the historical project-copy retrieval date. An unaccompanied older copy’s retrieval date remains unknown. A changed/withdrawn publisher file must not be silently substituted or its expected fingerprint changed to force a pass. Use an evidenced pinned copy and retain its provenance.
+
+Expected answers are calculated independently from original publisher rows; app/case functions supply observations for comparison. This verifies audited calculations, not every quote’s factual accuracy or all possible future results. See `verification/r5-output/closure-6019e2a/README.md`, `documentation/evidence/r5-run/` and `documentation/evidence/verification-record.md` for definitions, selections, differences and reproduction records.
+
+## Data, score interpretation and current scope
+
+Bundled prepared input: `prof-build-M2/data/rpw_usa_clean.csv.gz`, SHA-256 `fe8d6f2921450494ca27ff9503e50e1d24f53934af1bc4bddb02566bac205910`. The modern original sheet has 204,469 rows; the app’s defined population retains 29,542 unique USA-origin service IDs, 37 observed survey periods and 42 corridors. Older/non-USA rows are outside this population. Optional ACS B05006 context is supplied through bundled evidence files; acquiring a fresh official source copy can require internet. It is not required for the opening Cost & disclosure mode.
+
+Cost & disclosure uses two-thirds normalized cost and one-third non-transparent quote share. **In 2025 Q3 all 1,010 quotes across the 42 corridors are transparent**, so disclosure contributes zero and combined-score order is exactly cost order. Arithmetic is correct, but the combined score supplies no second ranking signal for that selection.
+
+Disclosure varies in other supported historical selections. Read-only prepared-data checks for 2017 Q1 and 2021 Q1 show differing disclosure shares and combined orders that differ from cost-only orders with the cost reference held fixed. The original-source ledger separately corroborates Mexico’s 2017 Q1 share of 1/26. The diagnostic ranking checks are not a new original-workbook verification or a priority recommendation. This explanation **does not eliminate the latest-quarter rubric risk**, validate the nominal weights or justify changing a user’s period to obtain a more favorable example.
+
+The team’s **current**, not retroactively attributed, scope decisions are:
+
+- **O1:** Defer the additional payment/rates/proceeds view. It needs defensible mapping of payment fields, currency/rate units, basket and quoted charges; prospective recipient amounts also require current terms. Existing payout/cost components remain available.
+- **O2:** Defer payout-currency classification pending defensible source mapping. Do not infer currency from country, cash/bank payout method or rate=1 alone.
+- **O6:** Explain the constant-component limitation and defer additional scenario/ceiling UI. The browser’s response to typing an out-of-range weight such as 1.5 remains explicitly unverified, not fixed or reproduced.
+- **O8:** Retain the documented Korea/Iran/Taiwan RPW-coverage limitation and defer the app notice. ACS population cannot fill missing price surveys or establish remittance need.
+- **O9:** Document the verified UTF-8 instructions above; the encoding repair remains unmade. The workaround is not a completed fix or a guarantee of rubric compliance.
+
+Previously reconciled composition analysis, negative-total cautions/open reference-rate concern, provider-name evidence and paired-basket case analysis retain their recorded scope. CR-11/12/14 remain open rather than being relabeled implemented or rejected. No optional item is automatically converted into a new mandatory feature.
+
+Survey composition varies. Missing 2025 Q2 remains a gap. Non-transparent and missing costs are excluded from cost medians, not disclosure denominators. One-to-five cautions do not establish reliability above five. Above-100% costs, retained-profile duplicates and component residuals are disclosed without altering published records. Sampling units, source accuracy, rate meanings and publisher rounding remain unresolved source questions. Current prices and recipient suitability require current provider evidence and human judgment.
+
+The separately supplied narration-and-screen review identifies the video’s user/alternatives, chosen option at approximately 3:49–3:57 and next action at 4:03–4:11. It is distinct from independent frame inspection; the original video bytes are unchanged. Full narrated-action coverage and exact deployed identity are not established solely by these timestamps.

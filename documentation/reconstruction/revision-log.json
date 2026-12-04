@@ -1,0 +1,122 @@
+{
+  "changed_original_pages": [
+    {
+      "original_page": 1,
+      "before_sha256": "0dc35720794bd9211941601befb4eb0db4684d26076dfcc5dc92ce9dc6f2707b",
+      "after_sha256": "c6a07f5ab5fb37ae3d85c6b2f44292e1f028e8067290bebf1aa689ed8c65b433"
+    },
+    {
+      "original_page": 2,
+      "before_sha256": "a9dfdfd79d2808a31b3a13c6280d9d58afad431423bc78509f775097c17e5830",
+      "after_sha256": "2d6b6189b491aab11d89039d9dfaea69da383f74cf2af9d2f221fe2cd0646a43"
+    },
+    {
+      "original_page": 3,
+      "before_sha256": "f3fb9f78cd1c14126e3411ac1d3311b1d48ece6fb8aa3193c31b05df6af8fdf1",
+      "after_sha256": "3b65342514b2bd63850020f2a9adb0b79ee19c99f71944a1db68f3a89c19ee0d"
+    },
+    {
+      "original_page": 5,
+      "before_sha256": "603709590d770543b8541776df9716cfc33e0c4f702f3d25f29c8cf7e097cfff",
+      "after_sha256": "990d25473ea3a9f24d7fe9226c93d7288b8a0ed3041a9308fde6ea4175637be3"
+    },
+    {
+      "original_page": 8,
+      "before_sha256": "2dba044e4609d78fcc9c5ec8062e789e206e2209f4c6404d1f466a8abcf48fb8",
+      "after_sha256": "57a18ff2d8f08602cac11a99ff96a8fb85da97cbfd33ac40f54062e56a279738"
+    },
+    {
+      "original_page": 14,
+      "before_sha256": "5047cad65efc8925289e8669885a4dc670f7803c108d989f885df9bc39eb21cd",
+      "after_sha256": "15051be4107e528b584ba3b69eac26b04989cdd8226ffee9d344327bb8f16591"
+    },
+    {
+      "original_page": 23,
+      "before_sha256": "f8da06190ed2bc69816510fc60dc48bc77892cd7ea79af1a4182a2b128ecd4d5",
+      "after_sha256": "81a47b429651a4ecfe4ee95c5c2a3ee7e0f21ab368c8c15bc76a0d63635896db"
+    },
+    {
+      "original_page": 24,
+      "before_sha256": "9db7f1a317348f96874ec11879d1f6113b45fed5e0582a08253aec0be2c911d2",
+      "after_sha256": "d07bc4f1e980c499441d4caf7420dc10e34c5f88a0f1537c02ad96d44d93bbcb"
+    },
+    {
+      "original_page": 25,
+      "before_sha256": "a76b496e2061d061c9571d2a0f2bbbd6cb8b0525731455af10977c06591db31b",
+      "after_sha256": "bb41c4f74dbbe702d0bbad47730ac477fb98dea3ed306ec49bb6cfcbe76fcaac"
+    },
+    {
+      "original_page": 39,
+      "before_sha256": "4d29659d639c203cf01d75207e8d2ca30ffe059186ce1e14629b5264ff874719",
+      "after_sha256": "4b3eeeff3af31ea26352114f38d08504924bd6fc71459c69ce8d6f173d50319f"
+    },
+    {
+      "original_page": 40,
+      "before_sha256": "91b0b8837352100b66874ce4d105747bc78f35c6c136360ec832c099564cefc0",
+      "after_sha256": "f9c40a8dc00d15ed7ceb233b9a77e1448641f80e4eb50837b71e8f53458b9ed8"
+    },
+    {
+      "original_page": 41,
+      "before_sha256": "491daba673496b88f6d7199acb3e9d83d2077efdbe2ec6f4f287e48a83123354",
+      "after_sha256": "1ec962d561349612fb55b392340462830919790444f03125a03825856695f934"
+    },
+    {
+      "original_page": 42,
+      "before_sha256": "ce5da6f5f72d1083cb35919a181726bc5620ba26adf49695776d88f4dfc44d27",
+      "after_sha256": "5cdf4f8513a9b6a4f0addfd2afba08ef3d6572cbe6b52a44de7f4897d20799f3"
+    },
+    {
+      "original_page": 45,
+      "before_sha256": "9a0f96d9aee05e60ded649e85f44647e89936108d5759d9a7cc5371b3caf0594",
+      "after_sha256": "08ca2a772b763601c65cbab0c6a6e0bfbcf4ead0d429cdaee9f8f23bb06d5ea2"
+    }
+  ],
+  "unchanged_original_pages": [
+    4,
+    6,
+    7,
+    9,
+    10,
+    11,
+    12,
+    13,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    43,
+    44
+  ],
+  "baseline_checked_before_changes": true,
+  "all_original_screenshot_assets_retained": true,
+  "formatting_restorations": [
+    {
+      "original_page": 33,
+      "cell": "Mexico USD200 independent score",
+      "original_soft_wrapped_text": "0.20973198022378350247202706\\n22",
+      "joined_value": "0.2097319802237835024720270622",
+      "corroboration": "Existing original-number-comparisons.csv, latest USD200, MEX.score, identical independent value, PASS. No calculation or numerical value changed."
+    },
+    {
+      "source_page": 15,
+      "change": "flow marker joins the continued code appendix; text unchanged"
+    }
+  ]
+}

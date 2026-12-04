@@ -1,0 +1,191 @@
+# Response to the professor’s RemitRight LA feedback
+
+December 4, 2026. This letter refers to the revised 48-page validation.pdf, reconstructed from the supplied authoritative 45-page report and updated with the agreed documentation revisions. It preserves the cases’ attribution and correct evidence. Page references below address the revised report. The older 50-page repository report was not used as replacement prose.
+
+The responses distinguish implemented behavior, numerical verification, recorded live observations and remaining limitations. The application source snapshot is 7dbb3432b7faeff3dd6fd1c89057fd39c1e3a491; its only application change from 57465d4 is startup commit logging. Calculations, data, dependencies and tests are unchanged. The original report identified that later revision as deployed, but attributable runtime-log evidence remains unavailable; the exact running SHA is not independently established. No deployment/application change is claimed by this documentation revision. Current optional scope decisions are not presented as historical team decisions.
+
+## R1.1 — Show how each quote is paid out
+
+**Implemented.** The provider table and complete HTML briefing expose the published recipient payout method. Recorded Mexico, 2025 Q3, USD 200 evidence contains 46 service IDs, with 31 Cash, 14 Bank account and one Own/partner Bank account payout. The cash-pickup case uses this historical evidence while still requiring current provider eligibility, location, identification and timing checks. Sender access and recipient payout are distinct.
+
+Evidence: `prof-build-M2/tests/test_recipient_payout.py`; provider schema and HTML rendering; recorded complete exports.
+
+[Report pp. 19–21, 43–44](validation.pdf#page=19) <!-- report-source-pages: 16,17,18,40,41 -->
+
+## R2.1 — Flag results resting on few quotes
+
+**Implemented, including both lettered checks.**
+
+- **a) Rankings:** A nearby caution accompanies corridor medians based on 1–5 eligible cost quotes.
+- **b) Quarterly results:** Cautions use each corridor-quarter’s eligible count and retain the complete grouped warning lists; a large pooled count does not suppress thin quarterly results.
+
+Zero eligible costs have a separate unavailable-median explanation; six is outside the caution rule, not certified reliable. Tests cover 0, 1, 5 and 6, pooled versus quarterly groups, and unchanged calculations. Recorded public examples include Cuba (4) and Somalia (5); relevant cautions also appear in saved HTML. The threshold is descriptive, not statistical validation.
+
+Evidence: `test_small_sample_cautions.py`, quarterly regression coverage and saved-briefing tests under `prof-build-M2/tests/`.
+
+[Report pp. 42, 44–45](validation.pdf#page=42) <!-- report-source-pages: 39,41,42 -->
+
+## R3.1 — Compare a named current tool for the same decision
+
+**Same-decision comparison documented.** Part 1 compares the World Bank RPW U.S.–Mexico corridor page with a CHIRLA educator’s historical workshop question. Source records provide service terms; the app brings together the same-quarter/basket channel counts, 29 Internet-only and 15 Counter-only observations, their 0.590-percentage-point difference, underlying records and saved settings. The educator preparing that qualified explanation is the user who benefits from the combined inspection/briefing workflow. This is a reasoned task assessment, not measured adoption or time savings. Current provider quotes remain necessary for today’s transfer.
+
+[Report pp. 4, 15–18](validation.pdf#page=4) <!-- report-source-pages: 3,12,13,14,15 -->
+
+## R3.2 — Give supported reasons for unbuilt features
+
+**Current scope rationale documented; historical attribution kept bounded.** National annual flow estimates do not directly identify Los Angeles workshop audiences or their channel use; a useful join requires defensible geographic/time alignment and coverage mapping, rather than being impossible. A common researcher-rating rubric requires staff-defined criteria and evidence of consistent use. The app already offers optional real ACS population context and a documented-rating template; population is not remittance participation, CHIRLA membership or validated campaign need.
+
+Fixed-profile, paired-basket and company-weighted analyses need appropriate populations or mappings. Current transaction suitability needs current provider evidence. These are supported reasons for the bounded workflow, not invented retrospective design research. Section 1.6 now distinguishes present supported rationale from a retrospective account of every original design decision.
+
+[Report pp. 4–5](validation.pdf#page=4) <!-- report-source-pages: 3,4 -->
+
+## R4.1 — Show selections in every case screenshot
+
+**Applied-selection captures are present in the supplied report.** The case figures record the December 2 public session, including both Lea baskets. Their date is retained rather than relabeled as captures after the reported later logging update. A new unedited December 4 image for the IFAD case shows the all-destination selector, quarter, basket, scoring mode, ranking headers, Afghanistan’s row and both relevant small-sample cautions together.
+
+Evidence: `report-assets/live-ranking-complete.jpg`, existing case figures and screenshot evidence records.
+
+[Report pp. 6–28](validation.pdf#page=6) <!-- report-source-pages: 5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,quarter-values-table,quarter-values-figure -->
+
+## R5.1 — Check main results from the original publisher workbook
+
+**Implemented, with both lettered checks supported.**
+
+- **a) Independent repository verification:** `verification/check_original_workbook.py` and its original-source reader calculate expectations from the pinned untouched publisher workbook using independent grouping and Decimal arithmetic. Application/case code supplies observed comparison outputs, not the expected answers. Git history is unnecessary.
+- **b) Report evidence:** §3.9 and the main-results crosswalk identify the input, command, 13 audited result groups, independent-versus-observed values and explained differences. The revised report gives the detailed side-by-side evidence.
+
+The original file is `rpw_dataset_2011_2025_q3.xlsx`, 50,780,339 bytes, SHA-256 `f1d7265b1856d61812c158d3d03fae686dbff58735deabe016a6bfe23482d2a8`. The December 4 Git-free extraction also completed a fresh official `--download` run: **24,149 comparisons, zero failures**, with copy retrieval recorded at `2026-12-04T17:06:37.674918+00:00`. Historical totals 20,741 and 23,935 remain distinct from the expanded count. Tiny floating-point representation differences do not change results within the recorded tolerance; counts, labels, membership and ordering compare exactly.
+
+This verifies audited calculations, not the factual accuracy of every publisher quote, sampling units or unresolved rate/component conventions. Evidence: `verification/r5-output/closure-6019e2a/` and `documentation/evidence/r5-run/`.
+
+[Report pp. 35–38, 46–48](validation.pdf#page=35) <!-- report-source-pages: 32,33,34,35,43,44,45 -->
+
+## R6.1 — Show tests catching wrong main results
+
+**Implemented and supported by recorded deliberate failures.** The R6 mapping covers 13 main-result groups and 38 deliberate faults: 37 assertion failures and one production selection-guard rejection, followed by restored passing checks. Separate quarterly mean-for-median evidence includes wrong results 3.6667 instead of 1 and 30 instead of 15. Other recorded failures include a channel mean of 4.381724137931035 instead of the expected 4.01 and incorrect dollar scaling.
+
+Evidence: `verification/r6/README.md`, raw mutation/restoration logs and tests. The correct-code suite recorded **220 passes in 91.30 seconds** on the Git-free `7dbb343` snapshot. This baseline pass is separate from the historical fault injections, which were not needlessly repeated after documentation-only changes. The evidence is bounded to the demonstrated mechanisms, not universal protection against every possible error.
+
+[Report pp. 39–41, 48](validation.pdf#page=39) <!-- report-source-pages: 36,37,38,45 -->
+
+## R7.1 — Hardening in all five categories
+
+**All five categories have recorded evidence; their scopes remain explicit.**
+
+- **a) Heavy everyday use:** Repeated updates/exports cover 29,542 quotes. Recorded paired local broad-update timings changed from 12.549/12.245 seconds to 8.847/9.020; isolated server-fragment exports took 12.186/11.652 seconds. These do not establish concurrent or long-duration capacity, or end-to-end network latency.
+- **b) Unusual selections:** Checks cover empty/explicit-all selections, malformed or invalid evidence, invalid weights and contradictory bounds. Pending analytical settings retain saved results and block stale briefing creation. This covers the recorded recovery paths, not every possible interaction.
+- **c) Tiny groups:** Tests cover 0/1/5/6; public observations and HTML checks cover actual thin groups. Missing results remain unavailable rather than zero; counts above five are not certified representative.
+- **d) Data problems:** Scope-specific cautions disclose above-100% historical costs, identical retained profiles and component discrepancies. The Nepal 100.33% example, 18 retained-profile groups and four USD 200/two USD 500 diagnostic component residuals are recorded. Published values/rows are retained. Sampling identities, source accuracy, actual rounding and rate meanings remain unresolved source questions, not silently repaired or universally declared inherent.
+- **e) Consistency:** Broad-export checks preserve six result frames, 29,542 provider IDs in order, provider cells and embedded charts. Recorded selected CSV/HTML checks compare the 46 Mexico records and shared fields. View-only search does not truncate the complete briefing.
+
+Evidence: `verification/r7/` and hardening notes.
+
+[Report pp. 42–43](validation.pdf#page=42) <!-- report-source-pages: 39,40 -->
+
+## R8.1 — Final-live decision video
+
+**Original final recording retained, approximately 4:44.**
+
+- **a) Narration/actions:** Independent frame inspection observes readable channel values, the 0.59-percentage-point/USD 1.18 comparison, provider inspection and HTML creation. The supplied narration/screen-review summary identifies key decision passages; it does not itself enumerate every narrated action. Complete action-to-screen coverage is not claimed from that summary alone.
+- **b) User decision and next step:** A separately supplied review of transcribed narration and screen content identifies the user and alternatives, the chosen option at approximately **3:49–3:57**, and the next action at **4:03–4:11**. This is supplied review evidence, distinct from independent visual inspection; no independent coordinator audio review or invented transcript quotation is claimed.
+
+Evidence: original `demo.mp4`; `documentation/evidence/supplied-video-review.md`.
+
+[Report pp. 44–45](validation.pdf#page=44) <!-- report-source-pages: 41,42 -->
+
+## R9.1 — Opening readability
+
+**Implemented, with a qualified display limitation.**
+
+- **a) Startup:** A fresh session automatically shows the default Mexico results, with 46 eligible quotes and median 4.485%, without requiring Update.
+- **b) Numbers:** Costs/dollars use readable presentation while stored values, numeric sorting and machine-readable exports retain precision. Existing interactive grid accessibility text and some large-grid score displays can retain precision tails; optional semantic companions provide explicitly formatted text. No claim that every representation is free of tails or that an actual screen reader was tested.
+- **c) Headers:** Result tables use meaningful labels and units in place of code-derived headers.
+
+Evidence: startup/display/accessibility tests and recorded public observations.
+
+[Report pp. 43–44](validation.pdf#page=43) <!-- report-source-pages: 40,41 -->
+
+## R10.1 — Reproducible Elena verification in the hand-in
+
+**Implemented and verified without Git history.** Elena’s reconstructed independent script reads the bundled prepared input using a script-relative path and validates its fingerprint. It imports no application calculation helpers. Both the documented relative command and execution by absolute script path from another working directory passed with matching output in the extracted release.
+
+From `prof-build-M2`: `uv run python ../cases/elena/verification/verify_elena_trends.py`.
+
+This is prepared-data case verification, separate from R5 original-workbook verification. The extracted review package preserved the tested application bytes and contains no Git metadata.
+
+[Report pp. 12–13, 44](validation.pdf#page=12) <!-- report-source-pages: 9,10,41 -->
+
+## O1 — Sender payment, rates and recipient amount
+
+**Current decision: defer the additional payment/rates/proceeds view.** Existing payout and historical cost components remain available. An additional view needs defensible mapping of sender-payment fields, source currency/rate units, selected basket and quoted charges to the amount actually received. A prospective transaction also needs current terms. Existing source fields are not assumed absent, but they must not be conflated or used to invent a recipient amount. This is the team’s current scope decision, not a claim about its original rationale. No new cash-tax calculation or current tax advice is added to historical quotes.
+
+[Report pp. 5, 19–21, 44](validation.pdf#page=5) <!-- report-source-pages: 4,16,17,18,41 -->
+
+## O2 — U.S.-dollar payouts and currency mix
+
+**Current decision: defer payout-currency classification pending defensible source mapping.** Recorded cash/bank payout method does not itself identify currency. Country or a rate of one is not sufficient on its own to classify payout currency. Source fields, definitions and units need an evidenced mapping before a currency split is asserted. The source question remains open; no classification or source correction is claimed implemented.
+
+[Report pp. 5, 45](validation.pdf#page=5) <!-- report-source-pages: 4,42 -->
+
+## O3 — Composition changes and pooled reversals
+
+**Existing qualified case analysis retained; built-in diagnostic absent.** Elena’s profile matching and start-period sensitivity are supporting analyses. Pooled dashboard medians describe combined quote rows, not unchanged products. The report’s documented scope distinguishes the matching population from dashboard summaries; CR-11 remains open. No built-in composition/reversal diagnostic, future implementation promise or historical rejection is claimed.
+
+[Report pp. 5, 12–14, 45](validation.pdf#page=5) <!-- report-source-pages: 4,9,10,11,42 -->
+
+## O4 — Negative costs and unusual reference rates
+
+**Negative-total cautions adopted; reference-rate concern remains open.** Saved app results and HTML retain the count, lowest cost, service ID and quarter while preserving published values. A general rate-outlier or negative-margin-only annotation is not claimed implemented. The earlier reference-rate warning was deliberately removed; investigation is not a verified source correction or complete resolution of O4.
+
+[Report pp. 42–43, 45](validation.pdf#page=42) <!-- report-source-pages: 39,40,42 -->
+
+## O5 — Firm breadth and concentration
+
+**Raw-name evidence retained; app enhancement absent.** Provider inspection and the IFAD case expose recorded provider names and supporting counts. The app does not consolidate parent companies/brand aliases or add a largest-firm-share panel. A company-weighted result needs an ownership map and a justified weighting rule; sample composition is not market share. CR-14 remains open.
+
+[Report pp. 5, 26–27, 45](validation.pdf#page=5) <!-- report-source-pages: 4,23,24,42 -->
+
+## O6 — Score interpretation
+
+**Current decision: explain the constant-component limitation and defer additional scenario/ceiling UI.** The stated arithmetic is correct: S = (2/3) relative cost + (1/3) non-transparent quote share. In 2025 Q3 all 1,010 quotes across 42 corridors are transparent. The disclosure term is therefore zero, and the combined-score order is exactly cost order; it supplies no second ranking signal for that selection.
+
+Disclosure is not constant throughout the supported data. Read-only prepared-data calculations for all corridors, USD 200 and the same weights in 2017 Q1 and 2021 Q1 found varying disclosure shares and combined orders different from cost-only orders, with the cost reference held fixed. The existing original-workbook ledger separately corroborates Mexico’s 2017 Q1 share of 1/26. The newer diagnostic ranking comparisons are prepared-data checks, not a new original-source verification or new priority recommendation.
+
+This bounds the finding; it does **not eliminate the rubric risk** for the latest-quarter combined score or establish validated weights. No formula, default period or data was changed to find a more favorable example. Additional scenario/ceiling interfaces are deferred. **Browser behavior after typing an out-of-range weight such as 1.5 remains explicitly unverified**; it is not claimed repaired or reproduced.
+
+Evidence: component/default-weight implementation; `documentation/evidence/combined-score-evidence.json`; existing original-source ledger.
+
+[Report pp. 2–4, 26, 33, 45](validation.pdf#page=2) <!-- report-source-pages: 2,3,23,30,42 -->
+
+## O7 — Same-quote baskets
+
+**Existing paired case analysis retained; built-in paired panel absent.** Lea compares 57 matched records: 50 favor two larger transfers, six tie, one favors five smaller transfers, with a median paired advantage of USD 13.10 under historical repeated-price assumptions. Separate pooled medians use different eligible populations and give USD 11.00. These are distinct results, not interchangeable switching savings. The report documents that population/assumption difference; CR-12 remains open.
+
+[Report pp. 5, 22–25, 34, 45, 47](validation.pdf#page=5) <!-- report-source-pages: 4,19,20,21,22,31,42,44 -->
+
+## O8 — Large Los Angeles communities outside RPW coverage
+
+**Current decision: retain the documented coverage limitation and defer the app notice.** The ACS context includes Korea, Iran and Taiwan, while the prepared RPW U.S.-origin corridor coverage does not. ACS population cannot supply the missing price observations or establish remittance participation, low need or low cost. No integrated app notice or inferred price for these corridors is claimed.
+
+[Report pp. 45](validation.pdf#page=45) <!-- report-source-pages: 42 -->
+
+## O9 — Encoding and video length
+
+**Current decision: document the verified UTF-8 execution instructions; the encoding repair remains unmade.** Five exported-HTML test reads still omit explicit encoding. The recorded successful test run set `PYTHONUTF8=1` and used a writable temporary directory. From `prof-build-M2`:
+
+```powershell
+$env:PYTHONUTF8 = "1"
+uv run pytest -q --basetemp ../../pytest-temp
+```
+
+For a POSIX shell, set `export PYTHONUTF8=1` before the same pytest command. The recorded 220-pass run was on Windows; a fresh POSIX run is not claimed. These instructions reproduce the tested UTF-8 setup. They are **not an explicit-encoding code repair**, not proof that non-UTF-8 execution is correct, and not a guarantee of rubric compliance. No tests were changed to obtain a pass.
+
+The original approximately 4:44 recording addresses the earlier duration issue; supplied narration-review evidence and independent frame observations are described separately under R8. The video bytes remain unchanged.
+
+[Report pp. 45, 48](validation.pdf#page=45) <!-- report-source-pages: 42,45 -->
+
+## Remaining qualifications
+
+All optional dispositions are recorded, and report pages and sections are reconciled. The latest-quarter score’s one-varying-input rubric risk remains; documentation does not guarantee compliance. Exact hosted SHA still needs attributable existing runtime evidence. The supplied video review identifies the stated key decision passages but its summary alone does not enumerate every narrated action. Typed-weight behavior remains unverified, and the explicit-encoding repair remains unmade. Source accuracy, sampling identities, rate units and component conventions remain unresolved where recorded.
+
+The report’s historical 828-field physical CSV/HTML comparison is retained as a supplied record; those two named artifacts were not available to reopen in this documentation pass. Original-source ledgers and the separate recorded verification outputs remain distinguishable from that record. Neither passing tests, historical screenshots nor this letter establishes full feedback completion. Completed fixes and already reconciled optional items are not reopened for confirmation.

@@ -1,0 +1,1370 @@
+[
+  {
+    "id": "ref-001",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/00-vision.md",
+    "source_page": 1,
+    "bbox": [
+      40.0,
+      174.5,
+      99.01123046875,
+      187.0999755859375
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-002",
+    "url": "https://remittanceprices.worldbank.org/methodology",
+    "source_page": 1,
+    "bbox": [
+      235.72140502929688,
+      254.0,
+      344.843505859375,
+      266.5999755859375
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-003",
+    "url": "https://api.census.gov/data/2024/acs/acs5/groups/B05006.html",
+    "source_page": 1,
+    "bbox": [
+      350.0268859863281,
+      254.0,
+      488.2033996582031,
+      266.5999755859375
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-004",
+    "url": "https://project-c2b8ykvnwmkqm8o59iqymy.streamlit.app/",
+    "source_page": 1,
+    "bbox": [
+      271.92291259765625,
+      276.29998779296875,
+      316.1684875488281,
+      288.8999938964844
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-005",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/README.md",
+    "source_page": 1,
+    "bbox": [
+      373.7698059082031,
+      276.29998779296875,
+      444.4909973144531,
+      288.8999938964844
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-006",
+    "url": "https://github.com/edijiang0431/project/blob/feature/mvp-change-requests/prof-build-M2/streamlit_app.py",
+    "source_page": 1,
+    "bbox": [
+      194.3520965576172,
+      290.6000061035156,
+      322.4028015136719,
+      303.20001220703125
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-007",
+    "url": "https://github.com/edijiang0431/project/commit/57465d4a53038c5163b19d8eb3793c6b37fafac8",
+    "source_page": 1,
+    "bbox": [
+      74.92479705810547,
+      304.8999938964844,
+      294.7121887207031,
+      317.5
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-008",
+    "url": "https://github.com/edijiang0431/project/commit/7dbb3432b7faeff3dd6fd1c89057fd39c1e3a491",
+    "source_page": 1,
+    "bbox": [
+      319.6445007324219,
+      364.20001220703125,
+      504.37890625,
+      374.2799987792969
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-009",
+    "url": "https://www.chirla.org/what-we-do/programs-initiatives/community-education-outreach/",
+    "source_page": 1,
+    "bbox": [
+      272.96881103515625,
+      537.2000122070312,
+      455.3139953613281,
+      549.7999877929688
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-010",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/cases/ana/ana-mexico-workshop-final.md",
+    "source_page": 1,
+    "bbox": [
+      259.4848937988281,
+      559.5,
+      464.9731140136719,
+      572.0999755859375
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-011",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/cases/elena/elena-remittance-trends-final.md",
+    "source_page": 1,
+    "bbox": [
+      162.0316925048828,
+      573.7999877929688,
+      318.0910949707031,
+      586.4000244140625
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-012",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/cases/jiayi/Jiayi_Liu_Module11_Individual_Case_CR-14.pdf",
+    "source_page": 1,
+    "bbox": [
+      40.0,
+      602.4000244140625,
+      208.41529846191406,
+      615.0
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-013",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/cases/ana-cash-pickup/ana-mexico-remittance-final.md",
+    "source_page": 1,
+    "bbox": [
+      79.851806640625,
+      631.0,
+      237.04930114746094,
+      643.5999755859375
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-014",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/cases/lea/case-lea-remittance.pdf",
+    "source_page": 1,
+    "bbox": [
+      260.4794921875,
+      631.0,
+      455.1191101074219,
+      643.5999755859375
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-015",
+    "url": "https://www.nclc.org/wp-content/uploads/2023/01/letter-remittances-1-11-23.pdf",
+    "source_page": 1,
+    "bbox": [
+      530.43408203125,
+      645.2999877929688,
+      555.4434204101562,
+      657.9000244140625
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-016",
+    "url": "https://www.nclc.org/wp-content/uploads/2023/01/letter-remittances-1-11-23.pdf",
+    "source_page": 1,
+    "bbox": [
+      40.0,
+      659.5999755859375,
+      158.9351043701172,
+      672.2000122070312
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-017",
+    "url": "https://www.ifad.org/en/remittances/financing-facility-for-remittances",
+    "source_page": 1,
+    "bbox": [
+      164.11839294433594,
+      659.5999755859375,
+      332.1133117675781,
+      672.2000122070312
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-018",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/prof-build-M2/streamlit_app.py",
+    "source_page": 2,
+    "bbox": [
+      93.304931640625,
+      125.20001220703125,
+      218.66409301757812,
+      137.79998779296875
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-019",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/cases/elena/elena-remittance-trends-final.md",
+    "source_page": 2,
+    "bbox": [
+      155.36160278320312,
+      219.0,
+      336.71728515625,
+      231.5999755859375
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-020",
+    "url": "https://www.nclc.org/wp-content/uploads/2024/10/Oct-24-Letter-to-the-CFPB-Urging-Remittance-Regulations-Margot-Saunders.pdf",
+    "source_page": 2,
+    "bbox": [
+      486.3883972167969,
+      330.5,
+      547.9580078125,
+      343.1000061035156
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-021",
+    "url": "https://www.nclc.org/wp-content/uploads/2024/10/Oct-24-Letter-to-the-CFPB-Urging-Remittance-Regulations-Margot-Saunders.pdf",
+    "source_page": 2,
+    "bbox": [
+      40.0,
+      344.79998779296875,
+      195.197998046875,
+      357.3999938964844
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-022",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/prof-build-M2/README.md",
+    "source_page": 2,
+    "bbox": [
+      200.3813018798828,
+      344.79998779296875,
+      344.9306945800781,
+      357.3999938964844
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-023",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/cases/ana/ana-mexico-workshop-final.md",
+    "source_page": 2,
+    "bbox": [
+      40.0,
+      438.6000061035156,
+      174.98240661621094,
+      451.20001220703125
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-024",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/prof-build-M2/streamlit_app.py",
+    "source_page": 2,
+    "bbox": [
+      490.797607421875,
+      518.0999755859375,
+      550.0703125,
+      530.7000122070312
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-025",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/prof-build-M2/streamlit_app.py",
+    "source_page": 2,
+    "bbox": [
+      40.0,
+      532.4000244140625,
+      108.60379791259766,
+      545.0
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-026",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/cases/jiayi/Jiayi_Liu_Module11_Individual_Case_CR-14.pdf",
+    "source_page": 2,
+    "bbox": [
+      113.78710174560547,
+      532.4000244140625,
+      228.88209533691406,
+      545.0
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-027",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/prof-build-M2/src/dashboard_presentation.py",
+    "source_page": 2,
+    "bbox": [
+      40.0,
+      643.9000244140625,
+      119.072998046875,
+      656.5
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-028",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/data_overview_wb-remittance-prices.md",
+    "source_page": 3,
+    "bbox": [
+      40.0,
+      40.0,
+      160.67820739746094,
+      52.5999755859375
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-029",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/prof-build-M2/src/calculate_summaries.py",
+    "source_page": 3,
+    "bbox": [
+      165.86160278320312,
+      40.0,
+      257.418701171875,
+      52.5999755859375
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-030",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/prof-build-M2/src/dashboard_workflow.py",
+    "source_page": 3,
+    "bbox": [
+      262.60211181640625,
+      40.0,
+      407.2283020019531,
+      52.5999755859375
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-031",
+    "url": "https://api.census.gov/data/2024/acs/acs5/groups/B05006.html",
+    "source_page": 3,
+    "bbox": [
+      388.381591796875,
+      148.0999755859375,
+      500.88751220703125,
+      160.70001220703125
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-032",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/prof-build-M2/src/acs_evidence.py",
+    "source_page": 3,
+    "bbox": [
+      506.07080078125,
+      148.0999755859375,
+      563.2415161132812,
+      160.70001220703125
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-033",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/prof-build-M2/src/acs_evidence.py",
+    "source_page": 3,
+    "bbox": [
+      40.0,
+      162.4000244140625,
+      108.60379791259766,
+      175.0
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-034",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/prof-build-M2/src/dashboard_workflow.py",
+    "source_page": 3,
+    "bbox": [
+      447.3210144042969,
+      273.9000244140625,
+      572.0656127929688,
+      286.5
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-035",
+    "url": "https://remittanceprices.worldbank.org/corridor/United-States/Mexico",
+    "source_page": 3,
+    "bbox": [
+      150.91650390625,
+      353.3999938964844,
+      276.2961120605469,
+      366.0
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-036",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/cases/elena/elena-remittance-trends-final.md",
+    "source_page": 3,
+    "bbox": [
+      281.4794921875,
+      353.3999938964844,
+      363.9721984863281,
+      366.0
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-037",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/cases/ana/ana-mexico-workshop-final.md",
+    "source_page": 3,
+    "bbox": [
+      416.0671081542969,
+      475.79998779296875,
+      481.230712890625,
+      488.3999938964844
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-038",
+    "url": "https://www.consumerfinance.gov/consumer-tools/money-transfers/send-money-abroad-with-more-confidence/",
+    "source_page": 3,
+    "bbox": [
+      333.143798828125,
+      555.2999877929688,
+      541.144287109375,
+      567.9000244140625
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-039",
+    "url": "https://www.westernunion.com/us/en/send-money-to-mexico.html",
+    "source_page": 3,
+    "bbox": [
+      40.0,
+      569.5999755859375,
+      296.2297058105469,
+      582.2000122070312
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-040",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/one-shot-prompt.md",
+    "source_page": 3,
+    "bbox": [
+      58.231449127197266,
+      623.9000244140625,
+      141.08810424804688,
+      636.5
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-041",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/auxiliary.md",
+    "source_page": 3,
+    "bbox": [
+      105.035400390625,
+      717.7000122070312,
+      195.29539489746094,
+      730.2999877929688
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-042",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/prof-build-M2/inputs/community_relevance.csv",
+    "source_page": 4,
+    "bbox": [
+      506.6296081542969,
+      97.20001220703125,
+      556.25341796875,
+      109.79998779296875
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-043",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/prof-build-M2/inputs/community_relevance.csv",
+    "source_page": 4,
+    "bbox": [
+      40.0,
+      111.5,
+      107.25540161132812,
+      124.0999755859375
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-044",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/change-requests.md",
+    "source_page": 4,
+    "bbox": [
+      69.96190643310547,
+      270.5,
+      172.02420043945312,
+      283.1000061035156
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-045",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/one-shot-prompt.md",
+    "source_page": 4,
+    "bbox": [
+      127.12229919433594,
+      364.29998779296875,
+      187.65109252929688,
+      376.8999938964844
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-046",
+    "url": "https://remittanceprices.worldbank.org/methodology",
+    "source_page": 4,
+    "bbox": [
+      192.83450317382812,
+      364.29998779296875,
+      368.0173034667969,
+      376.8999938964844
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-047",
+    "url": "https://project-c2b8ykvnwmkqm8o59iqymy.streamlit.app/",
+    "source_page": 5,
+    "bbox": [
+      228.1334991455078,
+      75.0,
+      318.3782043457031,
+      87.5999755859375
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-048",
+    "url": "https://www.nclc.org/wp-content/uploads/2024/10/Oct-24-Letter-to-the-CFPB-Urging-Remittance-Regulations-Margot-Saunders.pdf",
+    "source_page": 5,
+    "bbox": [
+      123.46170043945312,
+      422.20001220703125,
+      170.9730987548828,
+      434.79998779296875
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-049",
+    "url": "https://www.nclc.org/wp-content/uploads/2023/01/letter-remittances-1-11-23.pdf",
+    "source_page": 5,
+    "bbox": [
+      82.42041015625,
+      450.79998779296875,
+      98.283203125,
+      463.3999938964844
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-050",
+    "url": "https://www.nclc.org/wp-content/uploads/2024/10/Oct-24-Letter-to-the-CFPB-Urging-Remittance-Regulations-Margot-Saunders.pdf",
+    "source_page": 5,
+    "bbox": [
+      40.0,
+      530.2999877929688,
+      239.26930236816406,
+      542.9000244140625
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-051",
+    "url": "https://www.bbvaresearch.com/en/publicaciones/mexico-record-in-remittances-64745-million-dollars-in-2024-and-dark-spots-for-2025/",
+    "source_page": 5,
+    "bbox": [
+      244.2628936767578,
+      530.2999877929688,
+      478.0570983886719,
+      542.9000244140625
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-052",
+    "url": "https://remittanceprices.worldbank.org/corridor/United-States/Mexico",
+    "source_page": 5,
+    "bbox": [
+      452.9914855957031,
+      581.2000122070312,
+      541.5186157226562,
+      593.7999877929688
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-053",
+    "url": "https://remittanceprices.worldbank.org/sites/default/files/2026-04/RPW_main_report_and_annex_Q325.pdf",
+    "source_page": 5,
+    "bbox": [
+      256.029296875,
+      595.5,
+      354.2001953125,
+      608.0999755859375
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-054",
+    "url": "https://remittanceprices.worldbank.org/methodology",
+    "source_page": 5,
+    "bbox": [
+      118.77050018310547,
+      624.0999755859375,
+      175.64889526367188,
+      636.7000122070312
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-055",
+    "url": "https://www.nclc.org/wp-content/uploads/2024/10/Oct-24-Letter-to-the-CFPB-Urging-Remittance-Regulations-Margot-Saunders.pdf",
+    "source_page": 5,
+    "bbox": [
+      187.77389526367188,
+      683.0,
+      565.2816772460938,
+      695.5999755859375
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-056",
+    "url": "https://www.nclc.org/wp-content/uploads/2024/10/Oct-24-Letter-to-the-CFPB-Urging-Remittance-Regulations-Margot-Saunders.pdf",
+    "source_page": 5,
+    "bbox": [
+      40.0,
+      697.2999877929688,
+      93.98681640625,
+      709.9000244140625
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-057",
+    "url": "https://www.nclc.org/wp-content/uploads/2023/01/letter-remittances-1-11-23.pdf",
+    "source_page": 6,
+    "bbox": [
+      218.4022979736328,
+      40.0,
+      512.9149780273438,
+      52.5999755859375
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-058",
+    "url": "https://remittanceprices.worldbank.org/methodology",
+    "source_page": 6,
+    "bbox": [
+      104.5531997680664,
+      105.20001220703125,
+      184.86180114746094,
+      117.79998779296875
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-059",
+    "url": "https://www.bbvaresearch.com/en/publicaciones/mexico-record-in-remittances-64745-million-dollars-in-2024-and-dark-spots-for-2025/",
+    "source_page": 6,
+    "bbox": [
+      119.41629791259766,
+      127.5,
+      283.48388671875,
+      140.0999755859375
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-060",
+    "url": "https://remittanceprices.worldbank.org/corridor/United-States/Mexico",
+    "source_page": 6,
+    "bbox": [
+      104.5531997680664,
+      164.0999755859375,
+      193.33670043945312,
+      176.70001220703125
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-061",
+    "url": "https://remittanceprices.worldbank.org/sites/default/files/2026-04/RPW_main_report_and_annex_Q325.pdf",
+    "source_page": 6,
+    "bbox": [
+      214.14700317382812,
+      164.0999755859375,
+      347.3554992675781,
+      176.70001220703125
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-062",
+    "url": "https://project-c2b8ykvnwmkqm8o59iqymy.streamlit.app/",
+    "source_page": 6,
+    "bbox": [
+      80.7490234375,
+      225.70001220703125,
+      216.92599487304688,
+      238.29998779296875
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-063",
+    "url": "https://remittanceprices.worldbank.org/methodology",
+    "source_page": 9,
+    "bbox": [
+      147.92239379882812,
+      395.29998779296875,
+      257.0444030761719,
+      407.8999938964844
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-064",
+    "url": "https://www.chirla.org/what-we-do/programs-initiatives/community-education-outreach/",
+    "source_page": 12,
+    "bbox": [
+      79.77490234375,
+      281.3999938964844,
+      226.14939880371094,
+      294.0
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-065",
+    "url": "https://remittanceprices.worldbank.org/methodology",
+    "source_page": 12,
+    "bbox": [
+      224.88819885253906,
+      346.6000061035156,
+      410.2428894042969,
+      359.20001220703125
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-066",
+    "url": "https://www.consumerfinance.gov/consumer-tools/sending-money/",
+    "source_page": 12,
+    "bbox": [
+      348.8219909667969,
+      375.20001220703125,
+      544.4716796875,
+      387.79998779296875
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-067",
+    "url": "https://project-c2b8ykvnwmkqm8o59iqymy.streamlit.app/",
+    "source_page": 12,
+    "bbox": [
+      81.36937713623047,
+      479.70001220703125,
+      141.55979919433594,
+      492.29998779296875
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-068",
+    "url": "https://www.consumerfinance.gov/consumer-tools/money-transfers/send-money-abroad-with-more-confidence/",
+    "source_page": 16,
+    "bbox": [
+      463.01458740234375,
+      318.0,
+      542.44140625,
+      330.6000061035156
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-069",
+    "url": "https://www.consumerfinance.gov/consumer-tools/money-transfers/send-money-abroad-with-more-confidence/",
+    "source_page": 16,
+    "bbox": [
+      40.0,
+      332.29998779296875,
+      166.1999969482422,
+      344.8999938964844
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-070",
+    "url": "https://www.westernunion.com/us/en/send-money-to-mexico.html",
+    "source_page": 16,
+    "bbox": [
+      115.49949645996094,
+      411.79998779296875,
+      282.9867858886719,
+      424.3999938964844
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-071",
+    "url": "https://www.consumerfinance.gov/consumer-tools/money-transfers/send-money-abroad-with-more-confidence/",
+    "source_page": 16,
+    "bbox": [
+      218.1920928955078,
+      470.70001220703125,
+      399.6401062011719,
+      483.29998779296875
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-072",
+    "url": "https://www.westernunion.com/us/en/send-money-to-mexico.html",
+    "source_page": 16,
+    "bbox": [
+      119.17530059814453,
+      507.29998779296875,
+      216.9873046875,
+      519.9000244140625
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-073",
+    "url": "https://project-c2b8ykvnwmkqm8o59iqymy.streamlit.app/",
+    "source_page": 16,
+    "bbox": [
+      80.7490234375,
+      568.9000244140625,
+      333.4258117675781,
+      581.5
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-074",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/prof-build-M2/streamlit_app.py",
+    "source_page": 18,
+    "bbox": [
+      460.681884765625,
+      266.9000244140625,
+      544.117919921875,
+      279.5
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-075",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/prof-build-M2/streamlit_app.py",
+    "source_page": 18,
+    "bbox": [
+      40.0,
+      281.20001220703125,
+      69.74146270751953,
+      293.79998779296875
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-076",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/prof-build-M2/src/rendering.py",
+    "source_page": 18,
+    "bbox": [
+      74.735107421875,
+      281.20001220703125,
+      143.8311004638672,
+      293.79998779296875
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-077",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/prof-build-M2/tests/test_recipient_payout.py",
+    "source_page": 18,
+    "bbox": [
+      148.82470703125,
+      281.20001220703125,
+      225.45730590820312,
+      293.79998779296875
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-078",
+    "url": "https://www.consumerfinance.gov/consumer-tools/money-transfers/send-money-abroad-with-more-confidence/",
+    "source_page": 19,
+    "bbox": [
+      222.85789489746094,
+      410.5,
+      404.305908203125,
+      423.1000061035156
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-079",
+    "url": "https://remittanceprices.worldbank.org/methodology",
+    "source_page": 19,
+    "bbox": [
+      240.12550354003906,
+      432.79998779296875,
+      297.593505859375,
+      445.3999938964844
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-080",
+    "url": "https://project-c2b8ykvnwmkqm8o59iqymy.streamlit.app/",
+    "source_page": 19,
+    "bbox": [
+      65.58350372314453,
+      480.1000061035156,
+      125.7739028930664,
+      492.70001220703125
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-081",
+    "url": "https://project-c2b8ykvnwmkqm8o59iqymy.streamlit.app/",
+    "source_page": 23,
+    "bbox": [
+      40.0,
+      400.20001220703125,
+      84.1533203125,
+      412.79998779296875
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-082",
+    "url": "https://www.ifad.org/en/remittances/financing-facility-for-remittances",
+    "source_page": 24,
+    "bbox": [
+      40.0,
+      542.4000244140625,
+      345.39208984375,
+      555.0
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-083",
+    "url": "https://remittanceprices.worldbank.org/methodology",
+    "source_page": 24,
+    "bbox": [
+      302.8075866699219,
+      564.7000122070312,
+      534.028076171875,
+      577.2999877929688
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-084",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/verification/check_mvp_numbers.py",
+    "source_page": 26,
+    "bbox": [
+      49.5,
+      514.7999877929688,
+      140.08810424804688,
+      527.4000244140625
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-085",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/verification/mvp-number-comparisons.csv",
+    "source_page": 26,
+    "bbox": [
+      49.5,
+      537.0999755859375,
+      146.52760314941406,
+      549.7000122070312
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-086",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/verification/mvp-number-output.txt",
+    "source_page": 26,
+    "bbox": [
+      49.5,
+      559.4000244140625,
+      97.729248046875,
+      572.0
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-087",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/verification/mvp-number-summary.json",
+    "source_page": 26,
+    "bbox": [
+      118.53959655761719,
+      559.4000244140625,
+      238.10519409179688,
+      572.0
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-088",
+    "url": "https://data.census.gov/table/ACSDT5Y2024.B05006?g=050XX00US06037",
+    "source_page": 30,
+    "bbox": [
+      245.81640625,
+      713.5,
+      506.35791015625,
+      726.0999755859375
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-089",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/cases/README.md",
+    "source_page": 31,
+    "bbox": [
+      40.0,
+      536.7000122070312,
+      66.962646484375,
+      549.2999877929688
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-090",
+    "url": "https://datacatalogfiles.worldbank.org/ddh-published/0037898/DR0095523/rpw_dataset_2011_2025_q3.xlsx",
+    "source_page": 32,
+    "bbox": [
+      113.6946029663086,
+      486.8999938964844,
+      281.489501953125,
+      499.5
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-091",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/verification/r5-output/closure-6019e2a/README.md",
+    "source_page": 35,
+    "bbox": [
+      58.231449127197266,
+      146.70001220703125,
+      168.91209411621094,
+      159.29998779296875
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-092",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/hardening-notes.md",
+    "source_page": 37,
+    "bbox": [
+      520.32373046875,
+      438.3999938964844,
+      561.1444702148438,
+      451.0
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-093",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/hardening-notes.md",
+    "source_page": 37,
+    "bbox": [
+      40.0,
+      452.70001220703125,
+      136.27389526367188,
+      465.29998779296875
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-094",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/verification/r6/README.md",
+    "source_page": 37,
+    "bbox": [
+      58.231449127197266,
+      475.0,
+      121.23139953613281,
+      487.6000061035156
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-095",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/prof-build-M2/tests/test_recipient_payout.py",
+    "source_page": 38,
+    "bbox": [
+      170.02980041503906,
+      606.0,
+      240.1920928955078,
+      618.5999755859375
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-096",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/prof-build-M2/tests/test_small_sample_cautions.py",
+    "source_page": 38,
+    "bbox": [
+      245.18580627441406,
+      606.0,
+      304.6841125488281,
+      618.5999755859375
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-097",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/prof-build-M2/tests/test_part4_provider_search_sort.py",
+    "source_page": 38,
+    "bbox": [
+      309.6777038574219,
+      606.0,
+      426.79791259765625,
+      618.5999755859375
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-098",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/prof-build-M2/tests/test_pricing_caveats.py",
+    "source_page": 38,
+    "bbox": [
+      431.79150390625,
+      606.0,
+      532.7874145507812,
+      618.5999755859375
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-099",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/prof-build-M2/tests/test_export_consistency.py",
+    "source_page": 38,
+    "bbox": [
+      40.0,
+      620.2999877929688,
+      122.64649963378906,
+      632.9000244140625
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-100",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/prof-build-M2/tests/test_r9_display.py",
+    "source_page": 38,
+    "bbox": [
+      127.64009857177734,
+      620.2999877929688,
+      209.0561981201172,
+      632.9000244140625
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-101",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/prof-build-M2/tests/test_elena_zip_verification.py",
+    "source_page": 38,
+    "bbox": [
+      229.8665008544922,
+      620.2999877929688,
+      293.3279113769531,
+      632.9000244140625
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-102",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/verification/r7/repairs-README.md",
+    "source_page": 40,
+    "bbox": [
+      40.0,
+      40.0,
+      201.05299377441406,
+      52.5999755859375
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-103",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/verification/r7/repairs-output-parity.json",
+    "source_page": 40,
+    "bbox": [
+      206.23629760742188,
+      40.0,
+      290.251708984375,
+      52.5999755859375
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-104",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/hardening-notes.md",
+    "source_page": 40,
+    "bbox": [
+      295.4350891113281,
+      40.0,
+      370.6423034667969,
+      52.5999755859375
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-105",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/hardening-notes.md#commands-and-actual-test-results",
+    "source_page": 40,
+    "bbox": [
+      129.860107421875,
+      151.5,
+      277.2138977050781,
+      164.0999755859375
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-106",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/verification/r7/repairs-full-suite.txt",
+    "source_page": 40,
+    "bbox": [
+      282.2383117675781,
+      151.5,
+      336.6506042480469,
+      164.0999755859375
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-107",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/verification/r7/repairs-README.md",
+    "source_page": 40,
+    "bbox": [
+      341.8340148925781,
+      151.5,
+      429.909912109375,
+      164.0999755859375
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-108",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/verification/r5-output/closure-6019e2a/archive/original-number-output.txt",
+    "source_page": 40,
+    "bbox": [
+      357.8916015625,
+      231.0,
+      417.47711181640625,
+      243.5999755859375
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-109",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/verification/r5-output/closure-6019e2a/reconciliation.json",
+    "source_page": 40,
+    "bbox": [
+      422.660400390625,
+      231.0,
+      494.11468505859375,
+      243.5999755859375
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-110",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/cases/elena/verification/verify_elena_trends.py",
+    "source_page": 40,
+    "bbox": [
+      499.298095703125,
+      231.0,
+      555.5150756835938,
+      243.5999755859375
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-111",
+    "url": "https://github.com/edijiang0431/project/blob/57465d4/verification/r5-output/closure-6019e2a/archive/original-number-comparisons.csv",
+    "source_page": 43,
+    "bbox": [
+      359.45001220703125,
+      74.0,
+      496.7200012207031,
+      86.0
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-112",
+    "url": "https://github.com/edijiang0431/project/commit/82200456fc44746f38ee354ac33142bc0255b023",
+    "source_page": 45,
+    "bbox": [
+      89.91000366210938,
+      74.0,
+      196.63999938964844,
+      86.0
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-113",
+    "url": "https://github.com/edijiang0431/project/commit/7dbb3432b7faeff3dd6fd1c89057fd39c1e3a491",
+    "source_page": 45,
+    "bbox": [
+      247.22999572753906,
+      74.0,
+      372.30999755859375,
+      86.0
+    ],
+    "mapped": true
+  },
+  {
+    "id": "ref-114",
+    "url": "https://github.com/edijiang0431/project/compare/57465d4...7dbb3432b7faeff3dd6fd1c89057fd39c1e3a491",
+    "source_page": 45,
+    "bbox": [
+      46.0,
+      394.79998779296875,
+      165.49000549316406,
+      406.79998779296875
+    ],
+    "mapped": true
+  }
+]

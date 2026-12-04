@@ -1799,3 +1799,259 @@ raw numeric/copy/CSV contract without claiming a physical save. No app/framework
 source was patched. Final scoped diff checks pass; fresh origin still points to
 24984e4 (our implementation is one commit ahead), so no teammate commit is
 overwritten. Temporary browser tabs and both task-owned local servers were closed.
+
+## Release candidate published; Streamlit owner access pending — 2026-12-02
+
+The user's new release request explicitly authorizes merging into/pushing
+feature/mvp-change-requests and configuring the existing deployment. This
+supersedes the earlier integration-only/no-deployment restriction for this task.
+The final validation report, response letter, PDFs, screenshots and video remain
+the teammate's work; none was rewritten/generated here.
+
+Read AGENTS.md/current notes first. Three parallel, non-overlapping readiness
+checks: repository/ancestry audit; fresh-context independent app review; read-only
+hosting inspection. Workers did not edit shared production/notes, commit, push or
+deploy. Main owns release and the new [release evidence/handoff](verification/release/README.md).
+
+### Repository, candidate and actual release
+
+Initial clean integration HEAD and fetched origin were
+57465d4a53038c5163b19d8eb3793c6b37fafac8. Remote release was
+34455962fc2230beee08af89244ee06cf0500d4c, an ancestor: 23 ahead/0 behind and no
+release-only/newer work to lose. Audit confirmed all intended R1/R2/R4/search/O4,
+R5/R6/R9/accessibility/R10/export/R7 contributions and preserved evidence. Source
+search/R1/R4 patches are equivalent where cherry-picked; R2 conflict integration
+retains authored tests and behavior; export-reference is an actual ancestor.
+Both notes sets/report content and archive exclusion remain preserved.
+
+Fresh fetch immediately before release again showed the same refs and a clean
+tree. Method/reason: fast-forward the release to the reviewed descendant so the
+exact tested tree, every contribution and attribution remain without an invented
+merge resolution. Created local tracking branch, ran `git merge --ff-only
+57465d4a53038c5163b19d8eb3793c6b37fafac8`, verified exact HEAD and zero tree diff,
+then normal-pushed only feature/mvp-change-requests. Actual remote advance:
+**3445596→57465d4**, HEAD/origin0/0. No force push, reset, branch deletion or main
+merge/update. Returned checkout to integration for scoped audit evidence so the
+release remains the exact tested candidate.
+
+Tested/published release SHA: **57465d4a53038c5163b19d8eb3793c6b37fafac8**.
+Whole prof-build-M2 tree432fbf804a0d4a67be39eaa8966b936545f33bd5;
+src cad3548851a3895b5fea9fcd28764982acff0f1c;
+data ad364f56f51e4304b984c006e6f3d522fe756851;
+tests6519f4d7417897b4c6cd263aa00eed8836bb89d4.
+Prepared SHA remains fe8d6f2921450494ca27ff9503e50e1d24f53934af1bc4bddb02566bac205910.
+The fast-forward carried already reviewed report/images exactly; it did not
+rewrite the teammate's documents. No app/calculation/data/test/dependency repair
+was needed. Subsequent evidence commit is integration-only and changes no tested
+content; do not infer a deployment from either Git push.
+
+### Fresh local release verification
+
+Python3.14.7; Streamlit1.66.1; pandas3.0.6; matplotlib3.11.2; Plotly7.1.0;
+PyArrow26.0.0; openpyxl3.1.5, existing locked environment. From prof-build-M2,
+UTF-8/no bytecode, workspace cache/temp directories:
+
+```text
+uv sync --locked --check --offline
+Resolved 126 packages in3ms; checked118 in1.06s; would make no changes.
+
+.venv/Scripts/python.exe -B -m pytest -q -p no:cacheprovider --basetemp ../../pytest-release-final-candidate
+220 passed in188.32s (0:03:08)
+```
+
+Full tracked suite ran once for this release on exact candidate57465d4. Full
+output is verification/release/candidate-57465d4-tests.txt. Independent fresh-
+context reviewer inspected actual candidate/release diff and raw repository
+evidence without implementation chat/another reviewer's conclusions. Focused
+command covered test_r7_saved_presentation, test_accessible_tables,
+test_recipient_payout, test_small_sample_cautions, test_part4_provider_search_sort,
+test_r7_data_cautions and test_r7_numeric_transport: **48passed59.60s**, no
+confirmed app defects. Independently reproduced Cuba4/Brazil32/Nepal31 rows,
+India2016Q3 two matching-profile records and Dominican2016Q4 residual disclosure.
+These are local checks, not live verification. R5's24,149 comparisons and R6
+mutations/R10 archive evidence remain valid; no expensive investigation replay.
+
+### Precise deployment blocker; no inferred source/deployment success
+
+Phase1 read-only hosting inspection, **before release push**, observed
+https://share.streamlit.io/ as "Sign in · Streamlit", heading "Streamlit Community
+Cloud", button "Continue to sign-in". The known public URL displayed "Zzzz" and
+"This app has gone to sleep due to inactivity", with a wake button. No login,
+wake, reboot or hosting settings change was performed in that phase. App source
+configuration/logs/runtime/deployed SHA were not exposed. The suspected
+feature/provider-evidence-search branch is **unconfirmed**; neither UI behavior
+nor README proves the branch. Public state after push has not yet been verified.
+
+Only deployment-dependent work is blocked: sign into the existing Streamlit
+Community Cloud account with owner/collaborator access, then return control.
+Do not paste credentials into chat. Main can then inspect/change the existing
+app's repository edijiang0431/project, branch feature/mvp-change-requests,
+entrypoint prof-build-M2/streamlit_app.py, runtime/dependencies and logs/SHA where
+exposed. No second deployment is authorized without the user's further approval.
+Desired settings are not recorded as observed settings. Deployed SHA remains
+unknown; a pushed release is not proof of a successful deployment.
+
+### Live/report handoff — all dependent checks remain pending
+
+Known URL: https://project-c2b8ykvnwmkqm8o59iqymy.streamlit.app/ . Not yet certified
+ready for final screenshots/video. After source/deployment verification, check
+fresh public access, automatic defaults, saved/pending Update/export behavior,
+Mexico/Q3/200 payout/2negative/−2.44% and MoneyGram search3, Cuba4-quote cautions,
+Nepal100.33% and applicable duplicate/component disclosures, normal selection,
+accessible sorting/pagination/unavailable values, and one broad latency workflow.
+Save actual live CSV/HTML and compare settings, complete versus filtered IDs,
+payouts/numerics/cautions to the tested/independent records. None is marked passed
+from local evidence. File-capture limitations must not be relabelled app defects.
+
+Report teammate owns final writing/captures/video. Handoff index lists exact
+released SHA/local results/evidence paths, R5 historical versus current counts,
+R6/R7/R9/R10 wording, stale Elena Git wording, historical screenshot status and
+R3/optional-item documentation that must not be invented or overclaimed. Source
+accuracy, sampling units, component charges/rounding and raw-rate questions remain
+unresolved. No whole-team submission/feedback completion claim or Brightspace
+submission. Next actionable dependency is owner sign-in, not another local test.
+
+## Public live behavior comparison — 2026-12-02 (Pacific), release 57465d4
+
+Read-only public browser check at https://project-c2b8ykvnwmkqm8o59iqymy.streamlit.app/ . This newer observation supersedes the pending public-behavior checks above only where explicitly tested below. No code, deployment settings, owner configuration or credentials changed/accessed. These are live browser/DOM/accessibility-tree observations, not screen-reader testing. Exact deployed branch/SHA/runtime remains unknown; matching visible features and output do not establish deployment identity. Local app files compare unchanged between release 57465d4 and HEAD 1de41d6 (`git diff --exit-code 57465d4 HEAD -- prof-build-M2`, exit 0).
+
+### Observed selections and expected versus actual behavior
+
+- Fresh public session: default Mexico / 2025 Q3 / USD 200 appeared automatically without Update. Median 4.485%, 46 eligible/46 quotes, zero non-transparent exclusions. Negative-cost caution identifies two records, lowest -2.44%, Walmart2World service 1212256148. Recipient payout column present. Expected release behavior observed.
+- Provider search `MoneyGram 2025 Q3`: three of 46 rows, service IDs 1212255417, 1212255489 and 1212255632; Cash/Cash/Bank account payout evidence. Creating HTML while this view-only search was active retained all 46 saved records, rather than truncating to three.
+- Changing country/quarter or basket retained the prior saved values and caution, displayed the stale-result warning, disabled Create HTML and removed the old download. Separate Update applied the exact new selections and restored export availability. Dropdown fuzzy-selection intermediates were corrected and selected controls confirmed before certifying cases.
+- Nepal / 2023 Q2 / USD 200: median 4.230%, 31 eligible/31 records. Above-nominal caution identifies Western Union service 928234770, 100.33% / USD 200.66, preserving published values and unresolved accuracy wording. Actual downloaded HTML has the same caution and one affected-record detail row. Nepal / same quarter / USD 500 after Update: median 2.940%, 30 eligible/31 records, no above-100% caution. Correct basket-specific behavior observed.
+- Cuba / 2025 Q3 / USD 200: median 7.750%, four eligible/four records. Nearby ranking caution and quarterly list `Cuba: 2025 Q3 (4)` present in app and actual HTML. No fresh exhaustive synthetic 0/1/5/6 boundary run is claimed by this public check.
+- India only / 2016 Q3 / USD 200: median 3.150%, 20/20; identical-profile caution and detail records 920163598/920163603 (MoneyGram, 3.25%) present. No deduplication/correction claimed.
+- Dominican Republic / 2016 Q4 / USD 200: median 5.000%, 23/23; component discrepancy caution and readable semantic detail show service 1220163480, published 7.82%, components 5.32%, difference 2.5 pp, USD 5.00, conditional rounding bound 0.0125 pp. Unresolved publisher conventions/cause explicitly retained.
+- Brazil / 2025 Q3 / USD 200: median 4.890%, 32/32; no negative-cost, above-100%, identical-profile or component-discrepancy caution observed. This is the checked normal case, not a claim about every selection.
+- Mexico companion opened by keyboard Space: semantic Provider evidence caption and 18 scoped column headers; explicitly readable cells (including -2.44 and currency decimals). Pages of 25 and 21 records cover 46 distinct IDs without overlap. Sorting Total cost (%) across both pages is numeric ascending from -2.44 to 17.5, preserving 46 distinct row identities. Existing interactive table remains available. No actual screen reader used.
+- Empty country and quarter selections / USD 500 / default cost-and-disclosure weights: saved all 42 countries, 37 observed quarters (2016 Q2–2025 Q3), 29,542 quotes / 28,976 eligible. Provider view reports all 29,542 records and explicit blank/dash = Unavailable (never zero), plus non-transparent explanation; companion reports bounded pages of 25 (1,182 pages). Duplicate caution 36 records/18 groups and component caution two records present; no above-100% caution. Completion observed, but no trustworthy end-to-end latency benchmark or broad HTML download performed here.
+- Detailed provenance UI reports prepared SHA-256 fe8d6f2921450494ca27ff9503e50e1d24f53934af1bc4bddb02566bac205910 and original-copy SHA-256 f1d7265b1856d61812c158d3d03fae686dbff58735deabe016a6bfe23482d2a8. These are UI-reported fingerprints, not independently read hosted files. Existing course-reference fingerprint warning is not newly classified as a regression.
+
+### Actual live HTML downloads and comparison
+
+Files captured by browser download events into C:/Users/nr_pr/Downloads (UTC filenames fall on December 3; local observation date December 2). Read UTF-8 bytes and parsed with existing `verification/r7/verify_repair_outputs.py:Tables` via runpy. Compared provider IDs/order, each published total_cost_pct float and Recipient payout method with DashboardSession analyses of committed prepared data, using exact case settings/default COST_MODE weights/empty relevance. All assertions passed. This is release-output consistency, not a new independent R5 source verification.
+
+| Live file | Bytes | SHA-256 | Verified complete rows |
+|---|---:|---|---:|
+| remitright_briefing_20261203_014134_a84411b981e8.html | 135734 | c96e6f62f160d40f747ac9c39ac09ab99197533d30c0c74cc2efd15ce1418b70 | Mexico 46, despite search showing 3 |
+| remitright_briefing_20261203_014309_8e78a64c660d.html | 125770 | 09c5fea5eeb47504b5c624198c09dc24401b6325eaf49cd8105f69e861dac9a7 | Nepal 31; above-100% caution/detail |
+| remitright_briefing_20261203_014538_65964bc3c4b8.html | 109097 | 0535b794ad12ad62807f07e440e236dc7cc33e9214ca5e32fbb6245a36c4812f | Cuba 4; ranking and quarterly cautions |
+
+Comparison commands used `.venv/Scripts/python.exe -B` with `PYTHONUTF8=1`; load_preparation_metadata/load_data, DashboardSession.analyze and Tables parser; all comparison processes exit 0. No full suite, mutation experiment or original-workbook verification rerun was needed for this read-only public check.
+
+### Missing versus uncertain
+
+No missing release feature reproduced in the cases above. Native provider-grid `Download as CSV` was clicked with `waitForEvent('download', timeout=15000)` registered first; the event timed out. No new CSV found in Downloads (latest matching export predates this attempt), so this check does not confirm a saved CSV. This remains a verification/tool-or-download uncertainty, not proof the feature is broken. HTML downloads succeeded. Exact deployment source/SHA/runtime, exhaustive edge cases, long-duration performance, broad HTML latency and actual screen-reader behavior remain unverified. Historical screenshots/report/video are not refreshed by these observations. Known source accuracy, sampling-unit, component-convention and reference-rate questions remain open.
+
+## Final submission documentation audit — December 4, 2026 (Pacific)
+
+Isolated local docs/final-submission-7db worktree based on fetched7dbb343; original integration checkout and uncommitted December2 live notes preserved. No app/data/dependency/test/deployment edits, no restart/redeploy, no push/merge to a live branch. The authoritative supplied45page PDF differs from repository50page PDF. User confirmed matching editable source and runtime log unavailable and instructed separate proposed revisions; authoritative validation.pdf and original demo bytes are retained. Proposed-report-revisions.md/PDF contains exact insertion text, readable quarterly table, present (not invented historical) reasons, version qualification and two unedited current public screenshot panels. Original report not represented as corrected.
+
+Fresh-context independent reviewers: A read all45report pages/sixrubric pages and sampled28video frames over4:44.47; B reconciled exact11points/nestedletters/O1–O9 with actual professor13page and peer48page feedback, authors/commits; C tested clean Git-free7dbb343 source extraction with isolated .venv. B's obsolete50page-report observations were not attributed to attached45page report. No authored response-letter draft found; new factual response-letter draft retains TODO optional decisions/unsupported historical rationale.
+
+Fetched origin/feature/mvp-change-requests7dbb3432b7faeff3dd6fd1c89057fd39c1e3a491 adds22logging lines versus57465d4; calculation/data/dependency/tests unchanged. Exact deployed SHA remains REPORTED IN PDF, NOT independently verified (no runtime log available). Screenshot source baseline is earlier December2 public session; video visible features are consistent, not identity proof. Documentation remains local/uncommitted; no final submission SHA invented.
+
+Fresh commands from clean extracted snapshot/prof-build-M2 (UV_CACHE_DIR writable workspace cache, PYTHONUTF8=1): uv sync --locked succeeds, Python3.14.7/118packages (populated cache, not empty-cache OS bootstrap). uv run streamlit run streamlit_app.py --server.address127.0.0.1 --browser.gatherUsageStats false --server.port8613 --server.headless true: healthok/HTTP200, server stopped. Plain uv run pytest -q:167passed/53fixture errors96.10s due Windows default temp WinError5. Unchanged code with uv run pytest -q --basetemp ../../pytest-temp:220passed91.30s. Not a confirmed app defect; exact environment qualifier in README.
+
+Fresh R5 existing-workbook run24,149/0 and true --download run24,149/0. First sandbox download blocked socketWinError10013; network-authorized retry fetched50,780,339bytes at2026-12-04T17:06:37.674918+00:00, originalSHAf1d7265b1856d61812c158d3d03fae686dbff58735deabe016a6bfe23482d2a8, completion17:07:21Z. Historical retrieval date, actual current-copy retrieval and run timestamps kept separate; no source factual-accuracy claim. No Git or separately copied input required by fresh-download extraction. PreparedSHAfe8d6f2921450494ca27ff9503e50e1d24f53934af1bc4bddb02566bac205910. Elena relative and another-cwd absolute commands pass identically; Ana independent channel script gives29/4.010%,15/4.600%,2/4.730%, pooled4.485%,gap.590pp/USD1.18,excluded0; original-workbook ledger also agrees. The script's fixed live-MATCH text is not treated as new hosted observation.
+
+Read-only public all42countries/2025Q3/USD200/defaultweights:1010eligible, Afghanistan8.875%/6 and Cuba4/Somalia5 cautions observed; current unedited header/caution frames saved separately. No fabricated screenshot composite or numeric edit. Audio not heard/transcribed: no claim of screen-reader testing or verified video narration. Historical R6 faults and earlier public exports reused with attribution, not relabeled fresh.
+
+Created root README, response-letter.md/PDF, proposed-report-revisions.md/PDF, submission-audit.md/PDF, teammate-source-reconciliation.md, independent-rubric-review.txt, fresh-checks.txt, protection/link manifests and scoped submission-evidence. Root authoritative validation.pdf/demo.mp4 suppliedbytes retained. Existing validation.md is older historical source, explicitly not matching finalPDF. No fullcompliance/grade assertion. All generatedPDF pages rendered; contact sheets and affected fullpages inspected for clipping/tables/figures; original preserved. Eight new Markdown local links resolve; all60 suppliedPDF GitHub file targets resolve with exactcase at their namedrefs, linked commands-and-actual-test-results heading exists;114 originalPDF links inventoried, other external HTTPtargets not exhaustively fetched. Full final package Git-free extraction/protected-byte comparison recorded in package-verification.json.
+
+Remaining consolidated blockers: recover/apply revisions to actual report source and rerender/updateletterpages; independently substantiate runtime7dbb343 or retain unverifiedstatus; address criterion3 single-varying-input rubric exposure honestly (no silent formula change); listen tovideo and reconcile explicitdecision/options/nextstep; approve team TODO optional dispositions and present-vs-historical rationale. Source accuracy/reference-rate units/duplicate samplingunits/component conventions remain unresolved, not silently corrected. Final report reconciliation and certification are not complete. Detailed checks and source tables in root submission-audit.md/fresh-checks.txt and submission-evidence/.
+
+# Documentation continuation audit — December4,2026(Pacific)
+
+This supersedes the earlier audit only on the named points. Original report/demo and all previous teammate/R5/R6/R7 evidence remain preserved. No required implementation was reopened for confirmation.
+
+## Optional-letter reconciliation
+
+Earlier draft had eight literal TODOs plus O5's untagged confirmation request. O3/O4/O5/O7 are completed from documented analytical scope, open CR-11/12/14 status and agreed negative-warning/reference-rate treatment. No historical rejection or future implementation promise is inferred from an open request. The working letter now has five explicit optional TODOs, for O1/O2/O6/O8/O9(encoding only). Proposed reasons in letter-decisions.md are labeled present proposals; no previous team rationale is invented. The final submission letter is not regenerated while these and revised-report pagination are pending.
+
+## Combined-score check
+
+Inspected the actual score formula/default weights, existing source ledger and fingerprint-checked prepared input. Existing R5 ledger directly verifies Mexico2017Q1's1/26 non-transparent share. Fresh read-only actual DashboardSession.analyze calls used periods['2025_3Q'],['2017_1Q'],['2021_1Q'],[]; destinations[] (all42),basket200,default_weights(COST_MODE),empty RELEVANCE frame. Independent csv/gzip counts verify each production share to absolute difference<1e-15 and actual scores equal2/3*cost_normalized+1/3*independent_share within1e-12. Cost-only diagnostic sort holds the reference/cost values fixed, sorts descending with the production country/code tie order and compares with actual saved combined order. No source/weight/UI mutation or export performed.
+
+Actual command environment: PYTHONUTF8=1; existing project/prof-build-M2/.venv/Scripts/python.exe -B -, inline read-only Python in tool record. The first probe's output serialization used a nonexistent cost_observations attribute and exited with AttributeError. Source schema inspection identified the actual observations field; correcting this scratch-probe field name produced exit0 for allfour selections. This was a probe error, not an app calculation failure or weakened numerical assertion.
+
+Results:2025Q3 all1010transparent/42corridors and combined=cost-only order;2017Q1 2/496flags (JAM1/13,MEX1/26), Jamaica7→6;2021Q1 5/620flags(CUB2/3,LBR3/12),Liberia36→19;allhistory22/29542flags across11corridors,12sharesincludingzero, some rank changes. These diagnostic ranks are prepared-data checks, not a new original-workbook verification or newly observed live ranking. They are not promoted into a new decision-driving case. Correct arithmetic with constant input does not remove criterion3's one-input-combined-score concern. Proposed report text uses the existing source-verified Mexico2017 example to bound the claim.
+
+No full-suite, original-workbook or mutation rerun: no production calculations/dependencies/tests changed. Prior220-pass and24,149-source-check evidence remains attributed to its actual run, not this continuation.
+
+## Video evidence update
+
+User separately supplies earlier transcribed-narration/screen review identifying user/alternatives, chosen option3:49–3:57,nextaction4:03–4:11. Recorded as supplied review evidence, distinct from ReviewerA's independent28-frame visual review. Available tools were checked; no local audio-listening/transcription capability was established. Coordinator did not hear audio, upload the video externally, install a transcription model or alter demo bytes. Prior blanket implication of no decision-passage review evidence is superseded. Only a full-action-list R8.1(a) claim remains dependent on that review's complete coverage if it was not already done; no reconfirmation of the supplied timestamps or new video requested.
+
+## Author assets and deployment identity
+
+New single unedited public capture live-ranking-complete.jpg includes all required controls, Afghanistan's row, ranking headers and both Cuba/Somalia cautions. Normal session controls: fresh default session; clear Destinations; Update; confirm saved42countries/2025Q3/USD200/Cost&disclosure and1010quotes; scroll main and sidebar independently. No viewport override, CSS/DOM edits, image-number edits, deployment/auth/write controls, restart/redeploy or persistent configuration change. Original two partial frames retained as secondary history. Exact running SHA still not inferred from visible features.
+
+owner-log-request.md identifies the existing literal runtime line, complete40hex SHA, public-app identity, timestamp/timezone, source/entrypoint context and later-deployment chronology needed. No new process should be started to create missing evidence. If absent, retain reported-not-independently-established status.
+
+Original report remains45pages/hash8f2132bafc945b6923c162145ac84c483d6dfc283f5f2dfc0ccc490a4bb51698. Video8,738,172bytes/hash650f8347f95a9fad671514c8dacc7d5b3d5c5e318f8b4a865b174a6050f65179 unchanged. handoff-protection-check.json records actual comparison. Existing README/response-letter.pdf remain previous drafts; response-letter-working.md and root response-letter.md contain updated working wording. No final page references or submission certification invented.
+
+Final sequence: author returns revised authoritativePDF; genuinely missing optional dispositions resolved; reconcile exactpages/numberedclauses; incorporate concise supported response wording and updated video attribution; retain internal audit/debug provenance here; regenerate README/letterPDF only then; render/link/hash-check finaldocs. No unresolved TODO or unsupported completion claim may be silently promoted into the final submission.
+
+
+## Current scope decisions incorporated — December 4, 2026
+
+Supersedes earlier pending-optional-decision remarks in this audit: the user has adopted O1 deferral of additional payment/rates/proceeds teaching; O2 deferral of payout-currency classification pending defensible mapping; O6 constant-component explanation and deferral of scenario/ceiling UI with typed-weight behavior unverified; O8 retention of the coverage limitation and deferral of the app notice; O9 verified UTF-8 instructions while the explicit-encoding repair remains unmade. These are current decisions, not historical team reasons. O3/O4/O5/O7 are not reopened. No optional decision remains pending.
+
+Root response-letter.md is now concise working submission wording, with all11numbered required points/nested clauses and O1–O9, no unresolved decision TODOs, no inherited old final page numbers, and explicit final-page-pending locators. README includes the exact recorded Windows UTF-8 command, the corresponding POSIX setting without claiming a POSIX run, the unmade-repair limitation, current scope and latest-quarter score qualification. Internal debug/provenance history stays in this audit and existing raw records. The letter PDF is intentionally not finalized/regenerated before the revised authoritative report arrives; README marks the previous PDF draft accordingly.
+
+Latest-quarter arithmetic is correct but disclosure is zero across42corridors/1010quotes, so combined order adds no second signal. Existing diagnostic prepared-data checks in2017Q1/2021Q1 show disclosure varies and affects ranks; they are not new original-workbook verification or evidence eliminating the rubric risk. Original-source corroboration of Mexico2017Q1’s1/26share remains separately attributed. No formula, data, weights or defaults changed.
+
+No full suite, workbook download or mutation replay repeated for these documentation-only edits. Prior220pass/24149comparison records are reused with their actual scope. The user-supplied video review remains distinct from independent frame inspection; the original demo bytes and authoritative original45-page report remain unchanged. Exact runtime evidence and any blanket all-narrated-actions claim remain subject to the already-recorded qualifications; no completed required fix is reopened.
+
+
+# Final editable documentation reconciliation — December 4, 2026 (Pacific)
+
+This entry supersedes previous pending-report/pagination and optional-decision remarks only. All earlier attribution, technical checks and qualifications remain historical records. The user explicitly authorized rebuilding the supplied authoritative report when its matching source could not be found; no older repository prose was substituted.
+
+## Authoritative source, reconstruction and approved revisions
+
+The supplied validation (1).pdf has 45 pages, 1,306,298 bytes and SHA-256 8f2132bafc945b6923c162145ac84c483d6dfc283f5f2dfc0ccc490a4bb51698. Relevant fetched branches/history and workspace searches did not identify its matching editable source. A byte-identical reference is preserved outside the submission root in the workspace work/reference/validation-authoritative-45-pages.pdf. Root validation.md was reconstructed from its actual spans, tables, eight embedded screenshots and 114 hyperlink annotations. Before revisions, page-by-page comparison found zero missing/extra body-text tokens; a 45-page baseline render also matched every original page's body-text tokens and retained every original URI target. Baseline Markdown, citation inventory and comparison records are in documentation/reconstruction/.
+
+Approved revisions add present reasons for defaults/weights and the inclusive 1–5 caution threshold (not invented retrospective research or statistical validation); qualify the channel-gap inference; give the IFAD persona a concrete scenario next action; add complete, unedited ranking/quarterly-value captures; and distinguish source snapshot, reported deployed SHA and independently established identity. Correct score arithmetic with latest-quarter D=0 is separated from the single-varying-input rubric exposure; existing earlier-period disclosure diagnostics and original-source Mexico evidence are accurately bounded. No documentation explanation is claimed to guarantee compliance. Optional O1/O2/O6/O8/O9 decisions are current, with no remaining scope-decision TODO; O3/O4/O5/O7 were not reopened. Typed-weight behavior remains unverified and encoding repair remains unmade. The user-supplied video-review timestamps are separately attributed, not a new audio review. Original recording bytes are retained.
+
+Reconstruction preserves case sections, attribution, evidence/citations and correct figures. Original screenshot assets remain preserved even when replaced in the final layout. One soft-wrapped Decimal score was joined as 0.2097319802237835024720270622, independently corroborated by the existing R5 ledger; this restores presentation, not a calculation. Original source-page markers and the revision log identify intentional changes. Continued code flows across source-page 14/15 rather than generating an almost-empty page.
+
+## Final files and actual document checks
+
+Root validation.md/validation.pdf, README.md and response-letter.md/response-letter.pdf are the final editable/rendered documentation. Supporting documentation/build_documents.py and reconcile_report_pages.py reproduce the build without importing app calculations or invoking Git/deployment. Documentation tooling is isolated from application dependencies. No final ZIP was built. Previous local draft/audit artifacts were preserved outside the submission root in workspace work/preserved-documentation-drafts/; their manifest records the filenames. Existing source-checkout work, including its uncommitted notes, was not reset or discarded.
+
+Actual final commands from the documentation-worktree root (CPython 3.14.7, PYTHONUTF8=1, isolated document-tool PYTHONPATH):
+
+```text
+python -B documentation/build_documents.py --root . --validation-only
+python -B documentation/reconcile_report_pages.py --root .
+python -B documentation/build_documents.py --root . --letter-only
+python -B documentation/check_documents.py --root .
+```
+
+Results: built 48-page report and 6-page letter; reconciled 20 locators; 45 local Markdown links resolve with exact filename case; all 11 required headings and O1–O9 are present in order; no unresolved TODO/draft placeholders in the three root Markdown documents. Both PDFs' rendered body alphanumeric characters exactly match their Markdown, numbering is correct and no horizontal text overflow was found. All original citation targets remain (123 final URI annotations after reflow). All 20 actual letter PDF relative-file links point to validation.pdf at the page specified by the corresponding Markdown locator and resolve within 48 pages. Local PDF-viewer security policy may still require allowing sibling-file links; files must stay together. External citation availability is not universally re-fetched by these local checks.
+
+Every report page and all six letter pages were rendered and visually inspected, using page contacts plus individual critical pages for tables/code/images. Final repository re-render raster hashes match the reviewed copies on all 48/48 and 6/6 pages. The new quarterly image visibly retains the unavailable 2025 Q2 row, correct counts/costs and selections; the ranking image includes headers, applied settings and the first row/cautions. Existing screenshots/video remain historical capture evidence, not proof of the current running SHA. Initial QA used a portrait-only footer region and failed on landscape page 8; widening the read-only footer inspection to the bottom strip verified its existing visible page number. No content/assertion was weakened to hide a document defect.
+
+No expensive application suite, source workbook verification or R6 mutation was repeated for document-only work. Prior 220-test and 24,149-comparison records remain attributed to their actual earlier runs, environment and scope. The supplied report's distinct historical timings are not represented as newly reproduced. The recorded 828-field CSV/HTML comparison is retained as supplied-report evidence; the exact named raw artifact pair was not located during this audit and has not been independently reopened here.
+
+## Protection and publication decision
+
+documentation/protected-artifacts.json records unchanged Git content for all tracked application, cases and verification files against 7dbb3432b7faeff3dd6fd1c89057fd39c1e3a491. Existing Windows CRLF checkout normalization is accounted for in Git-blob comparisons; application working bytes also match the pre-task SHA-256 record. All are unchanged; no production code, data, dependency, test or deployment setting was edited. Root demo.mp4 is the unchanged supplied recording, 8,738,172 bytes, SHA-256 650f8347f95a9fad671514c8dacc7d5b3d5c5e318f8b4a865b174a6050f65179. Adding that same supplied artifact to this documentation branch does not edit or re-encode it. No restart/redeploy or push/merge to a deployed branch was performed.
+
+Read-only publication checks: documentation branch docs/final-submission-7db has no remote head; GitHub deployment API returns 0 records and Actions API returns 0 workflows; no custom hooks path or active non-sample hook was found. These do not reveal external Streamlit Cloud branch mapping. Safe publication is therefore not established and no push is authorized under the user's conditional safeguard. Finish with a local documentation commit only. Before any later push, obtain existing owner-visible repository/branch/entrypoint configuration showing this branch is not watched, without changing settings or restarting. This is distinct from verifying runtime SHA. documentation/push-safety.json records the specific uncertainty.
+
+## Consolidated remaining evidence qualifications
+
+- Exact deployed SHA needs the already-existing attributable Streamlit startup log: literal complete 40-hex running-commit line, app identity/URL, timestamp/timezone, repository/branch/entrypoint context, and enough subsequent log chronology to establish whether any later deployment superseded it. A source link/feature match is insufficient; do not create evidence by restarting/redeploying. Until available, 7dbb343 is reported in the supplied PDF, not independently established as running.
+- Latest-quarter combined-score disclosure is constant, leaving the rubric concern despite correct arithmetic and verified variation elsewhere. No formula/weight change is hidden in this report.
+- Complete narration-to-screen action coverage was not independently audio-reviewed; the supplied option/next-step review and independent frame inspection remain distinct. No video alteration is needed or performed here.
+- Typed out-of-range weight behavior is unverified; explicit encoding repair is unmade; absent exact historical CSV/HTML raw pair limits reinspection of that reported comparison. Unresolved publisher rate meanings, retained-profile sampling units and component-rounding conventions remain source limitations, not fabricated corrections.
+- Final deployment owner evidence and safe documentation-branch publication remain pending. No application fix, new optional feature, final ZIP, merge or deployment is included in this task.
+
+Additional read-only citation audit: all 43 distinct GitHub repository file targets in the authoritative citation inventory resolve at their stated revisions (the feature/mvp-change-requests URL is explicitly mutable). The sole Markdown fragment matches the historical Commands and actual test results heading. This checks repository existence/anchor spelling, not arbitrary external web availability or deployed identity; see documentation/repository-citation-checks.json.
+
+Final staged-diff review: only the named root documents, unchanged supplied video and supporting documentation/figure files are staged. The copied network stdout evidence has its trailing empty terminal line normalized; original raw output is preserved in the prior audit outside the submission tree. No evidence value changed. git diff --cached --check is rerun after this whitespace-only cleanup.

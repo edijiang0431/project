@@ -1,0 +1,243 @@
+{
+  "other_urls_not_re_fetched": [
+    "https://api.census.gov/data/2024/acs/acs5/groups/B05006.html",
+    "https://data.census.gov/table/ACSDT5Y2024.B05006?g=050XX00US06037",
+    "https://datacatalogfiles.worldbank.org/ddh-published/0037898/DR0095523/rpw_dataset_2011_2025_q3.xlsx",
+    "https://github.com/edijiang0431/project/commit/57465d4a53038c5163b19d8eb3793c6b37fafac8",
+    "https://github.com/edijiang0431/project/commit/7dbb3432b7faeff3dd6fd1c89057fd39c1e3a491",
+    "https://github.com/edijiang0431/project/commit/82200456fc44746f38ee354ac33142bc0255b023",
+    "https://github.com/edijiang0431/project/compare/57465d4...7dbb3432b7faeff3dd6fd1c89057fd39c1e3a491",
+    "https://project-c2b8ykvnwmkqm8o59iqymy.streamlit.app/",
+    "https://remittanceprices.worldbank.org/corridor/United-States/Mexico",
+    "https://remittanceprices.worldbank.org/methodology",
+    "https://remittanceprices.worldbank.org/sites/default/files/2026-04/RPW_main_report_and_annex_Q325.pdf",
+    "https://www.bbvaresearch.com/en/publicaciones/mexico-record-in-remittances-64745-million-dollars-in-2024-and-dark-spots-for-2025/",
+    "https://www.chirla.org/what-we-do/programs-initiatives/community-education-outreach/",
+    "https://www.consumerfinance.gov/consumer-tools/money-transfers/send-money-abroad-with-more-confidence/",
+    "https://www.consumerfinance.gov/consumer-tools/sending-money/",
+    "https://www.ifad.org/en/remittances/financing-facility-for-remittances",
+    "https://www.nclc.org/wp-content/uploads/2023/01/letter-remittances-1-11-23.pdf",
+    "https://www.nclc.org/wp-content/uploads/2024/10/Oct-24-Letter-to-the-CFPB-Urging-Remittance-Regulations-Margot-Saunders.pdf",
+    "https://www.westernunion.com/us/en/send-money-to-mexico.html"
+  ],
+  "repository_targets": [
+    {
+      "url": "https://github.com/edijiang0431/project/blob/57465d4/verification/r5-output/closure-6019e2a/archive/original-number-comparisons.csv",
+      "path_at_pinned_commit_exists": true,
+      "fragment": ""
+    },
+    {
+      "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/00-vision.md",
+      "path_at_pinned_commit_exists": true,
+      "fragment": ""
+    },
+    {
+      "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/README.md",
+      "path_at_pinned_commit_exists": true,
+      "fragment": ""
+    },
+    {
+      "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/auxiliary.md",
+      "path_at_pinned_commit_exists": true,
+      "fragment": ""
+    },
+    {
+      "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/cases/README.md",
+      "path_at_pinned_commit_exists": true,
+      "fragment": ""
+    },
+    {
+      "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/cases/ana-cash-pickup/ana-mexico-remittance-final.md",
+      "path_at_pinned_commit_exists": true,
+      "fragment": ""
+    },
+    {
+      "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/cases/ana/ana-mexico-workshop-final.md",
+      "path_at_pinned_commit_exists": true,
+      "fragment": ""
+    },
+    {
+      "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/cases/elena/elena-remittance-trends-final.md",
+      "path_at_pinned_commit_exists": true,
+      "fragment": ""
+    },
+    {
+      "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/cases/elena/verification/verify_elena_trends.py",
+      "path_at_pinned_commit_exists": true,
+      "fragment": ""
+    },
+    {
+      "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/cases/jiayi/Jiayi_Liu_Module11_Individual_Case_CR-14.pdf",
+      "path_at_pinned_commit_exists": true,
+      "fragment": ""
+    },
+    {
+      "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/cases/lea/case-lea-remittance.pdf",
+      "path_at_pinned_commit_exists": true,
+      "fragment": ""
+    },
+    {
+      "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/change-requests.md",
+      "path_at_pinned_commit_exists": true,
+      "fragment": ""
+    },
+    {
+      "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/data_overview_wb-remittance-prices.md",
+      "path_at_pinned_commit_exists": true,
+      "fragment": ""
+    },
+    {
+      "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/hardening-notes.md",
+      "path_at_pinned_commit_exists": true,
+      "fragment": ""
+    },
+    {
+      "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/hardening-notes.md#commands-and-actual-test-results",
+      "path_at_pinned_commit_exists": true,
+      "fragment": "commands-and-actual-test-results",
+      "anchor_heading_verified": "Commands and actual test results"
+    },
+    {
+      "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/one-shot-prompt.md",
+      "path_at_pinned_commit_exists": true,
+      "fragment": ""
+    },
+    {
+      "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/prof-build-M2/README.md",
+      "path_at_pinned_commit_exists": true,
+      "fragment": ""
+    },
+    {
+      "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/prof-build-M2/inputs/community_relevance.csv",
+      "path_at_pinned_commit_exists": true,
+      "fragment": ""
+    },
+    {
+      "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/prof-build-M2/src/acs_evidence.py",
+      "path_at_pinned_commit_exists": true,
+      "fragment": ""
+    },
+    {
+      "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/prof-build-M2/src/calculate_summaries.py",
+      "path_at_pinned_commit_exists": true,
+      "fragment": ""
+    },
+    {
+      "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/prof-build-M2/src/dashboard_presentation.py",
+      "path_at_pinned_commit_exists": true,
+      "fragment": ""
+    },
+    {
+      "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/prof-build-M2/src/dashboard_workflow.py",
+      "path_at_pinned_commit_exists": true,
+      "fragment": ""
+    },
+    {
+      "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/prof-build-M2/src/rendering.py",
+      "path_at_pinned_commit_exists": true,
+      "fragment": ""
+    },
+    {
+      "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/prof-build-M2/streamlit_app.py",
+      "path_at_pinned_commit_exists": true,
+      "fragment": ""
+    },
+    {
+      "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/prof-build-M2/tests/test_elena_zip_verification.py",
+      "path_at_pinned_commit_exists": true,
+      "fragment": ""
+    },
+    {
+      "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/prof-build-M2/tests/test_export_consistency.py",
+      "path_at_pinned_commit_exists": true,
+      "fragment": ""
+    },
+    {
+      "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/prof-build-M2/tests/test_part4_provider_search_sort.py",
+      "path_at_pinned_commit_exists": true,
+      "fragment": ""
+    },
+    {
+      "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/prof-build-M2/tests/test_pricing_caveats.py",
+      "path_at_pinned_commit_exists": true,
+      "fragment": ""
+    },
+    {
+      "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/prof-build-M2/tests/test_r9_display.py",
+      "path_at_pinned_commit_exists": true,
+      "fragment": ""
+    },
+    {
+      "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/prof-build-M2/tests/test_recipient_payout.py",
+      "path_at_pinned_commit_exists": true,
+      "fragment": ""
+    },
+    {
+      "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/prof-build-M2/tests/test_small_sample_cautions.py",
+      "path_at_pinned_commit_exists": true,
+      "fragment": ""
+    },
+    {
+      "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/verification/check_mvp_numbers.py",
+      "path_at_pinned_commit_exists": true,
+      "fragment": ""
+    },
+    {
+      "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/verification/mvp-number-comparisons.csv",
+      "path_at_pinned_commit_exists": true,
+      "fragment": ""
+    },
+    {
+      "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/verification/mvp-number-output.txt",
+      "path_at_pinned_commit_exists": true,
+      "fragment": ""
+    },
+    {
+      "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/verification/mvp-number-summary.json",
+      "path_at_pinned_commit_exists": true,
+      "fragment": ""
+    },
+    {
+      "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/verification/r5-output/closure-6019e2a/README.md",
+      "path_at_pinned_commit_exists": true,
+      "fragment": ""
+    },
+    {
+      "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/verification/r5-output/closure-6019e2a/archive/original-number-output.txt",
+      "path_at_pinned_commit_exists": true,
+      "fragment": ""
+    },
+    {
+      "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/verification/r5-output/closure-6019e2a/reconciliation.json",
+      "path_at_pinned_commit_exists": true,
+      "fragment": ""
+    },
+    {
+      "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/verification/r6/README.md",
+      "path_at_pinned_commit_exists": true,
+      "fragment": ""
+    },
+    {
+      "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/verification/r7/repairs-README.md",
+      "path_at_pinned_commit_exists": true,
+      "fragment": ""
+    },
+    {
+      "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/verification/r7/repairs-full-suite.txt",
+      "path_at_pinned_commit_exists": true,
+      "fragment": ""
+    },
+    {
+      "url": "https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/verification/r7/repairs-output-parity.json",
+      "path_at_pinned_commit_exists": true,
+      "fragment": ""
+    },
+    {
+      "url": "https://github.com/edijiang0431/project/blob/feature/mvp-change-requests/prof-build-M2/streamlit_app.py",
+      "fragment": "",
+      "path_at_fetched_branch_exists": true,
+      "kind": "mutable branch reference, not runtime deployment proof"
+    }
+  ],
+  "method": "Read-only local Git cat-file at cited revisions; mutable branch resolved as origin/feature/mvp-change-requests. All 43 repository file targets exist. The sole Markdown anchor matches the heading in its cited historical file. External web availability not generally re-fetched."
+}

@@ -1,0 +1,281 @@
+{
+  "original_pdf_sha256": "8f2132bafc945b6923c162145ac84c483d6dfc283f5f2dfc0ccc490a4bb51698",
+  "original_pages": 45,
+  "baseline_source": "validation-reconstructed.md",
+  "reconstruction_source": "PDF text spans, table extraction, original embedded screenshots and URI annotations; no older repository prose",
+  "page_checks": [
+    {
+      "original_page": 1,
+      "missing_tokens": {},
+      "extra_tokens": {},
+      "elements": 11
+    },
+    {
+      "original_page": 2,
+      "missing_tokens": {},
+      "extra_tokens": {},
+      "elements": 10
+    },
+    {
+      "original_page": 3,
+      "missing_tokens": {},
+      "extra_tokens": {},
+      "elements": 10
+    },
+    {
+      "original_page": 4,
+      "missing_tokens": {},
+      "extra_tokens": {},
+      "elements": 4
+    },
+    {
+      "original_page": 5,
+      "missing_tokens": {},
+      "extra_tokens": {},
+      "elements": 15
+    },
+    {
+      "original_page": 6,
+      "missing_tokens": {},
+      "extra_tokens": {},
+      "elements": 14
+    },
+    {
+      "original_page": 7,
+      "missing_tokens": {},
+      "extra_tokens": {},
+      "elements": 2
+    },
+    {
+      "original_page": 8,
+      "missing_tokens": {},
+      "extra_tokens": {},
+      "elements": 2
+    },
+    {
+      "original_page": 9,
+      "missing_tokens": {},
+      "extra_tokens": {},
+      "elements": 12
+    },
+    {
+      "original_page": 10,
+      "missing_tokens": {},
+      "extra_tokens": {},
+      "elements": 9
+    },
+    {
+      "original_page": 11,
+      "missing_tokens": {},
+      "extra_tokens": {},
+      "elements": 13
+    },
+    {
+      "original_page": 12,
+      "missing_tokens": {},
+      "extra_tokens": {},
+      "elements": 15
+    },
+    {
+      "original_page": 13,
+      "missing_tokens": {},
+      "extra_tokens": {},
+      "elements": 2
+    },
+    {
+      "original_page": 14,
+      "missing_tokens": {},
+      "extra_tokens": {},
+      "elements": 14
+    },
+    {
+      "original_page": 15,
+      "missing_tokens": {},
+      "extra_tokens": {},
+      "elements": 3
+    },
+    {
+      "original_page": 16,
+      "missing_tokens": {},
+      "extra_tokens": {},
+      "elements": 16
+    },
+    {
+      "original_page": 17,
+      "missing_tokens": {},
+      "extra_tokens": {},
+      "elements": 2
+    },
+    {
+      "original_page": 18,
+      "missing_tokens": {},
+      "extra_tokens": {},
+      "elements": 14
+    },
+    {
+      "original_page": 19,
+      "missing_tokens": {},
+      "extra_tokens": {},
+      "elements": 13
+    },
+    {
+      "original_page": 20,
+      "missing_tokens": {},
+      "extra_tokens": {},
+      "elements": 2
+    },
+    {
+      "original_page": 21,
+      "missing_tokens": {},
+      "extra_tokens": {},
+      "elements": 2
+    },
+    {
+      "original_page": 22,
+      "missing_tokens": {},
+      "extra_tokens": {},
+      "elements": 8
+    },
+    {
+      "original_page": 23,
+      "missing_tokens": {},
+      "extra_tokens": {},
+      "elements": 14
+    },
+    {
+      "original_page": 24,
+      "missing_tokens": {},
+      "extra_tokens": {},
+      "elements": 12
+    },
+    {
+      "original_page": 25,
+      "missing_tokens": {},
+      "extra_tokens": {},
+      "elements": 2
+    },
+    {
+      "original_page": 26,
+      "missing_tokens": {},
+      "extra_tokens": {},
+      "elements": 17
+    },
+    {
+      "original_page": 27,
+      "missing_tokens": {},
+      "extra_tokens": {},
+      "elements": 5
+    },
+    {
+      "original_page": 28,
+      "missing_tokens": {},
+      "extra_tokens": {},
+      "elements": 2
+    },
+    {
+      "original_page": 29,
+      "missing_tokens": {},
+      "extra_tokens": {},
+      "elements": 10
+    },
+    {
+      "original_page": 30,
+      "missing_tokens": {},
+      "extra_tokens": {},
+      "elements": 12
+    },
+    {
+      "original_page": 31,
+      "missing_tokens": {},
+      "extra_tokens": {},
+      "elements": 12
+    },
+    {
+      "original_page": 32,
+      "missing_tokens": {},
+      "extra_tokens": {},
+      "elements": 14
+    },
+    {
+      "original_page": 33,
+      "missing_tokens": {},
+      "extra_tokens": {},
+      "elements": 6
+    },
+    {
+      "original_page": 34,
+      "missing_tokens": {},
+      "extra_tokens": {},
+      "elements": 7
+    },
+    {
+      "original_page": 35,
+      "missing_tokens": {},
+      "extra_tokens": {},
+      "elements": 3
+    },
+    {
+      "original_page": 36,
+      "missing_tokens": {},
+      "extra_tokens": {},
+      "elements": 3
+    },
+    {
+      "original_page": 37,
+      "missing_tokens": {},
+      "extra_tokens": {},
+      "elements": 9
+    },
+    {
+      "original_page": 38,
+      "missing_tokens": {},
+      "extra_tokens": {},
+      "elements": 2
+    },
+    {
+      "original_page": 39,
+      "missing_tokens": {},
+      "extra_tokens": {},
+      "elements": 2
+    },
+    {
+      "original_page": 40,
+      "missing_tokens": {},
+      "extra_tokens": {},
+      "elements": 9
+    },
+    {
+      "original_page": 41,
+      "missing_tokens": {},
+      "extra_tokens": {},
+      "elements": 4
+    },
+    {
+      "original_page": 42,
+      "missing_tokens": {},
+      "extra_tokens": {},
+      "elements": 2
+    },
+    {
+      "original_page": 43,
+      "missing_tokens": {},
+      "extra_tokens": {},
+      "elements": 4
+    },
+    {
+      "original_page": 44,
+      "missing_tokens": {},
+      "extra_tokens": {},
+      "elements": 3
+    },
+    {
+      "original_page": 45,
+      "missing_tokens": {},
+      "extra_tokens": {},
+      "elements": 5
+    }
+  ],
+  "original_hyperlinks": 114,
+  "unmapped_link_annotations": [],
+  "screenshot_assets": 8
+}
