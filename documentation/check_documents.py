@@ -52,8 +52,11 @@ def main():
             for link in pg.get_links():
                 if 'file' in link:
                     target=root/link['file'];assert exact_path(target),(pdf,link)
-                    assert target.suffix.lower()=='.pdf' and 0<=link.get('page',-1)<len(fitz.open(target)),(pdf,link)
-                    file_links.append({'file':link['file'],'page':link['page']+1})
+                    entry={'file':link['file']}
+                    if target.suffix.lower()=='.pdf':
+                        assert 0<=link.get('page',-1)<len(fitz.open(target)),(pdf,link)
+                        entry['page']=link['page']+1
+                    file_links.append(entry)
                 if 'uri' not in link:continue
                 u=link['uri'];uris.append(u);url=urllib.parse.urlsplit(u)
                 if not url.scheme and not url.netloc:
@@ -65,7 +68,7 @@ def main():
         result['pdfs'][pdf]={'pages':len(doc),'sha256':hashlib.sha256((root/pdf).read_bytes()).hexdigest(),'source_render_alphanumeric_characters_exact':True,'numbering_correct':all(footers),'out_of_horizontal_bounds':bounds,'uri_annotations':len(uris),'file_links':file_links}
         if pdf=='response-letter.pdf':
             expected_pages=[int(x) for x in re.findall(r'\]\(validation\.pdf#page=(\d+)\)',(root/'response-letter.md').read_text(encoding='utf8'))]
-            assert [x['page'] for x in file_links]==expected_pages and len(file_links)==20,(file_links,expected_pages)
+            assert [x['page'] for x in file_links if x['file']=='validation.pdf']==expected_pages and sum(x['file']=='validation.pdf' for x in file_links)==20,(file_links,expected_pages)
         if pdf=='validation.pdf':
             original=json.loads((root/'documentation/reconstruction/original-citations.json').read_text(encoding='utf8'))
             missing={x['url'] for x in original}-set(uris);assert not missing,missing;result['all_original_citation_targets_retained']=True

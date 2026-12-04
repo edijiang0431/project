@@ -1793,5 +1793,6 @@
   "demo_matches_supplied_download": true,
   "original_reference_sha256": "8f2132bafc945b6923c162145ac84c483d6dfc283f5f2dfc0ccc490a4bb51698",
   "original_reference_outside_submission_root": true,
-  "no_deployment_actions_or_push": true
+  "no_deployment_actions_or_push": true,
+  "record_scope": "Historical00b1206preencoding snapshot; current final-build protection distinguishes unchanged runtime from three authorized test edits. See deployment-2026-12-04 inspection and final build record."
 }

@@ -1,12 +1,14 @@
 # Response to the professor’s RemitRight LA feedback
 
-<!-- Content reconciled for the next PDF build. Existing PDFs are unchanged/stale; see documentation/PDF-HANDOFF.md. Reconcile page locators during the build. -->
+<!-- Final report page locators are generated from the report page map; build evidence in documentation/PDF-HANDOFF.md. -->
 
 December 4, 2026. This letter refers to validation.pdf, reconstructed from the supplied authoritative45-page report and updated with the agreed revisions. It preserves the cases’ attribution and correct evidence. The older50-page repository report was not used as replacement prose. Logical section locators identify the evidence for each response.
 
-<!-- Existing numeric page labels address the unchanged00b1206PDF; reconcile all20from page-map after rendering validation.md, before building the final letter PDF. -->
+<!-- All20numeric page locators are reconciled by documentation/reconcile_report_pages.py. -->
 
-The responses distinguish implemented behavior, numerical verification, recorded live observations and remaining limitations. The application source snapshot is 7dbb3432b7faeff3dd6fd1c89057fd39c1e3a491; its only application change from 57465d4 is startup commit logging. Runtime calculations, data and dependencies are unchanged; this branch separately repairs five test text-read encodings without changing assertions or expected values. The original report identified that later revision as deployed, but attributable runtime-log evidence remains unavailable; the exact running SHA and Streamlit’s watched branch are not independently established. The documented intended branch is feature/mvp-change-requests; it is not presented as observed owner configuration. No deployment/application change is claimed by this documentation revision. Current optional scope decisions are not presented as historical team decisions.
+The responses distinguish implementation, numerical verification, recorded live observations and remaining limits. Application source and recorded hosted runtime are `7dbb3432b7faeff3dd6fd1c89057fd39c1e3a491`; the only application change from57465d4 is startup logging. Runtime code,data and dependency manifests match; this submission separately adds five explicit UTF-8 test reads without changing assertions or expected values.
+
+The [preserved owner log and configuration capture](documentation/evidence/deployment-2026-12-04/README.md) identify the README public app,edijiang0431/project,watched branch feature/mvp-change-requests and entrypoint prof-build-M2/streamlit_app.py. Startup is December4,05:32:50UTC (=December3,21:32:50PST). The SHA line is untimestamped,between05:33:08.564UTC serverstart and17:54:09.412UTC warning. No later startup,pull or differentSHA appears. The export filename carries19:36:45.424UTC; the configuration capture is undated. Evidence supports that recorded context,not an indefinitely current deployment or state after the supplied export. No restart,redeployment or settings change was performed. Optional dispositions below are current decisions,not invented historical ones.
 
 ## R1.1 — Show how each quote is paid out
 
@@ -16,7 +18,7 @@ Evidence: `prof-build-M2/tests/test_recipient_payout.py`; provider schema and HT
 
 Report section: §2.3 and feedback-disposition appendix (R1).
 
-[Report pp. 19–21, 43–44](validation.pdf#page=19) <!-- report-source-pages: 16,17,18,40,41 -->
+[Report pp. 19–21, 43–45](validation.pdf#page=19) <!-- report-source-pages: 16,17,18,40,41 -->
 
 ## R2.1 — Flag results resting on few quotes
 
@@ -31,7 +33,7 @@ Evidence: `test_small_sample_cautions.py`, quarterly regression coverage and sav
 
 Report section: §4.2 and feedback-disposition appendix (R2).
 
-[Report pp. 42, 44–45](validation.pdf#page=42) <!-- report-source-pages: 39,41,42 -->
+[Report pp. 42, 45–46](validation.pdf#page=42) <!-- report-source-pages: 39,41,42 -->
 
 ## R3.1 — Compare a named current tool for the same decision
 
@@ -74,7 +76,7 @@ This verifies audited calculations, not the factual accuracy of every publisher 
 
 Report section: §3.9 and main-results crosswalk (Appendix A).
 
-[Report pp. 35–38, 46–48](validation.pdf#page=35) <!-- report-source-pages: 32,33,34,35,43,44,45 -->
+[Report pp. 35–38, 47–50](validation.pdf#page=35) <!-- report-source-pages: 32,33,34,35,43,44,45 -->
 
 ## R6.1 — Show tests catching wrong main results
 
@@ -84,7 +86,7 @@ Evidence: `verification/r6/README.md`, raw mutation/restoration logs and tests. 
 
 Report section: §4.1 and test-change inventory (Appendix B).
 
-[Report pp. 39–41, 48](validation.pdf#page=39) <!-- report-source-pages: 36,37,38,45 -->
+[Report pp. 39–41, 49–50](validation.pdf#page=39) <!-- report-source-pages: 36,37,38,45 -->
 
 ## R7.1 — Hardening in all five categories
 
@@ -100,7 +102,7 @@ Evidence: `verification/r7/` and hardening notes.
 
 Report section: §4.2–4.4.
 
-[Report pp. 42–43](validation.pdf#page=42) <!-- report-source-pages: 39,40 -->
+[Report pp. 42–44](validation.pdf#page=42) <!-- report-source-pages: 39,40 -->
 
 ## R8.1 — Final-live decision video
 
@@ -113,7 +115,7 @@ Evidence: original `demo.mp4`; `documentation/evidence/supplied-video-review.md`
 
 Report section: §4.4.1 and feedback-disposition appendix (R8).
 
-[Report pp. 44–45](validation.pdf#page=44) <!-- report-source-pages: 40,41,42 -->
+[Report pp. 43–46](validation.pdf#page=43) <!-- report-source-pages: 40,41,42 -->
 
 ## R9.1 — Opening readability
 
@@ -127,7 +129,7 @@ Evidence: startup/display/accessibility tests and recorded public observations.
 
 Report section: §4.4 and feedback-disposition appendix (R9).
 
-[Report pp. 43–44](validation.pdf#page=43) <!-- report-source-pages: 40,41 -->
+[Report pp. 43–45](validation.pdf#page=43) <!-- report-source-pages: 40,41 -->
 
 ## R10.1 — Reproducible Elena verification in the hand-in
 
@@ -139,37 +141,37 @@ This is prepared-data case verification, separate from R5 original-workbook veri
 
 Report section: §2.1 verification and feedback-disposition appendix (R10).
 
-[Report pp. 12–13, 44](validation.pdf#page=12) <!-- report-source-pages: 9,10,41 -->
+[Report pp. 12–13, 45](validation.pdf#page=12) <!-- report-source-pages: 9,10,41 -->
 
 ## O1 — Sender payment, rates and recipient amount
 
 **Current decision: defer the additional payment/rates/proceeds view.** Existing payout and historical cost components remain available. An additional view needs defensible mapping of sender-payment fields, source currency/rate units, selected basket and quoted charges to the amount actually received. A prospective transaction also needs current terms. Existing source fields are not assumed absent, but they must not be conflated or used to invent a recipient amount. This is the team’s current scope decision, not a claim about its original rationale. No new cash-tax calculation or current tax advice is added to historical quotes.
 
-[Report pp. 5, 19–21, 44](validation.pdf#page=5) <!-- report-source-pages: 4,16,17,18,41 -->
+[Report pp. 5, 19–21, 45](validation.pdf#page=5) <!-- report-source-pages: 4,16,17,18,41 -->
 
 ## O2 — U.S.-dollar payouts and currency mix
 
 **Current decision: defer payout-currency classification pending defensible source mapping.** Recorded cash/bank payout method does not itself identify currency. Country or a rate of one is not sufficient on its own to classify payout currency. Source fields, definitions and units need an evidenced mapping before a currency split is asserted. The source question remains open; no classification or source correction is claimed implemented.
 
-[Report pp. 5, 45](validation.pdf#page=5) <!-- report-source-pages: 4,42 -->
+[Report pp. 5, 46](validation.pdf#page=5) <!-- report-source-pages: 4,42 -->
 
 ## O3 — Composition changes and pooled reversals
 
 **Existing qualified case analysis retained; built-in diagnostic absent.** Elena’s profile matching and start-period sensitivity are supporting analyses. Pooled dashboard medians describe combined quote rows, not unchanged products. The report’s documented scope distinguishes the matching population from dashboard summaries; CR-11 remains open. No built-in composition/reversal diagnostic, future implementation promise or historical rejection is claimed.
 
-[Report pp. 5, 12–14, 45](validation.pdf#page=5) <!-- report-source-pages: 4,9,10,11,42 -->
+[Report pp. 5, 12–14, 46](validation.pdf#page=5) <!-- report-source-pages: 4,9,10,11,42 -->
 
 ## O4 — Negative costs and unusual reference rates
 
 **Negative-total cautions adopted; reference-rate concern remains open.** Saved app results and HTML retain the count, lowest cost, service ID and quarter while preserving published values. A general rate-outlier or negative-margin-only annotation is not claimed implemented. The earlier reference-rate warning was deliberately removed; investigation is not a verified source correction or complete resolution of O4.
 
-[Report pp. 42–43, 45](validation.pdf#page=42) <!-- report-source-pages: 39,40,42 -->
+[Report pp. 42–44, 46](validation.pdf#page=42) <!-- report-source-pages: 39,40,42 -->
 
 ## O5 — Firm breadth and concentration
 
 **Raw-name evidence retained; app enhancement absent.** Provider inspection and the IFAD case expose recorded provider names and supporting counts. The app does not consolidate parent companies/brand aliases or add a largest-firm-share panel. A company-weighted result needs an ownership map and a justified weighting rule; sample composition is not market share. CR-14 remains open.
 
-[Report pp. 5, 26–27, 45](validation.pdf#page=5) <!-- report-source-pages: 4,23,24,42 -->
+[Report pp. 5, 26–27, 46](validation.pdf#page=5) <!-- report-source-pages: 4,23,24,42 -->
 
 ## O6 — Score interpretation
 
@@ -181,19 +183,19 @@ This bounds the finding; it does **not eliminate the rubric risk** for the lates
 
 Evidence: component/default-weight implementation; `documentation/evidence/combined-score-evidence.json`; existing original-source ledger.
 
-[Report pp. 2–4, 26, 33, 45](validation.pdf#page=2) <!-- report-source-pages: 2,3,23,30,42 -->
+[Report pp. 2–4, 26, 33, 46](validation.pdf#page=2) <!-- report-source-pages: 2,3,23,30,42 -->
 
 ## O7 — Same-quote baskets
 
 **Existing paired case analysis retained; built-in paired panel absent.** Lea compares 57 matched records: 50 favor two larger transfers, six tie, one favors five smaller transfers, with a median paired advantage of USD 13.10 under historical repeated-price assumptions. Separate pooled medians use different eligible populations and give USD 11.00. These are distinct results, not interchangeable switching savings. The report documents that population/assumption difference; CR-12 remains open.
 
-[Report pp. 5, 22–25, 34, 45, 47](validation.pdf#page=5) <!-- report-source-pages: 4,19,20,21,22,31,42,44 -->
+[Report pp. 5, 22–25, 34, 46, 48](validation.pdf#page=5) <!-- report-source-pages: 4,19,20,21,22,31,42,44 -->
 
 ## O8 — Large Los Angeles communities outside RPW coverage
 
 **Current decision: retain the documented coverage limitation and defer the app notice.** The ACS context includes Korea, Iran and Taiwan, while the prepared RPW U.S.-origin corridor coverage does not. ACS population cannot supply the missing price observations or establish remittance participation, low need or low cost. No integrated app notice or inferred price for these corridors is claimed.
 
-[Report pp. 45](validation.pdf#page=45) <!-- report-source-pages: 42 -->
+[Report pp. 46](validation.pdf#page=46) <!-- report-source-pages: 42 -->
 
 ## O9 — Encoding and video length
 
@@ -208,13 +210,13 @@ For a POSIX shell, set `export PYTHONUTF8=1` before the same pytest command. The
 
 The original approximately 4:44 recording addresses the earlier duration issue; supplied narration-review evidence and independent frame observations are described separately under R8. The video bytes remain unchanged.
 
-[Report pp. 45, 48](validation.pdf#page=45) <!-- report-source-pages: 42,45 -->
+[Report pp. 46, 49–50](validation.pdf#page=46) <!-- report-source-pages: 42,45 -->
 
 ## Remaining qualifications
 
-All optional dispositions are recorded as current decisions. The latest-quarter score’s one-varying-input rubric risk remains; documentation does not guarantee compliance. Exact hosted SHA still needs attributable existing runtime evidence. The supplied video review identifies the stated key decision passages but its summary alone does not enumerate every narrated action. Typed-weight behavior remains unverified. The explicit test-only encoding repair is implemented and verified as described under O9. Source accuracy, sampling identities, rate units and component conventions remain unresolved where recorded.
+All optional dispositions are recorded as current decisions. The latest-quarter score’s one-varying-input rubric risk remains; documentation does not guarantee compliance. Supplied host evidence now supports recorded7dbb343/source configuration within its documented chronology,not an indefinitely current deployment. The supplied video review identifies the stated key decision passages but its summary alone does not enumerate every narrated action. Typed-weight behavior remains unverified. The explicit test-only encoding repair is implemented and verified as described under O9. Source accuracy, sampling identities, rate units and component conventions remain unresolved where recorded.
 
 The exact CSV/HTML pair originally named in the supplied report remains unlocated; its unsupported pairwise-equality claim is no longer used in the report. The recovered 46×18 CSV/three-row MoneyGram CSV and Mexico/Nepal/Cuba HTMLs support the saved values, payouts, cautions and complete-record scope actually audited, as described in report §4.4. The full CSV’s 828 cells were compared to saved results, not to the missing HTML. Original-source ledgers and the separate recorded verification outputs remain distinguishable from that record. Neither passing tests, historical screenshots nor this letter establishes full feedback completion. Completed fixes and already reconciled optional items are not reopened for confirmation.
 
 
-No independent audio listening was available for any portion of the approximately 4:44 recording. The supplied review covers the stated key passages; a full action log for 0:22–3:49, 3:57–4:03 and 4:11–4:44 is not available, and none of those intervals is declared defective. Exact running SHA remains unverified without an attributable existing hosted log. The latest-quarter one-varying-input rubric risk is unchanged.
+No independent audio listening was available for any portion of the approximately 4:44 recording. The supplied review covers the stated key passages; a full action log for 0:22–3:49, 3:57–4:03 and 4:11–4:44 is not available, and none of those intervals is declared defective. Recorded runtime/source identity is now supported by the supplied host evidence; no later state is claimed. The latest-quarter one-varying-input rubric risk is unchanged.

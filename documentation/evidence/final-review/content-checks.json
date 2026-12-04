@@ -271,5 +271,6 @@
     "full": "220passed92.36s"
   },
   "R8_scope": "Supplied review plus28reinspected savedstills; no independent audio/continuous playback",
-  "build_status": "Content ready with explicit evidence qualifications; PDFs unchanged/stale. Rebuild report/reconcile20letterlocators/buildletter/visuallyinspect before submission. No PDF parity claim now."
+  "build_status": "Content ready with explicit evidence qualifications; PDFs unchanged/stale. Rebuild report/reconcile20letterlocators/buildletter/visuallyinspect before submission. No PDF parity claim now.",
+  "record_scope": "Historical14961d1content-freeze check; final build/updatedsourceparity and links supersede this snapshot in documentation/final-document-checks.json."
 }

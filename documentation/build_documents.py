@@ -109,6 +109,8 @@ def render(source,target,root,letter=False):
                     txt=inline(t.get('children',[]));is_caption=bool(re.match(r'(Case\s+2\.|Figure\s|Quarterly values)',re.sub('<[^>]+>','',txt)))
                     actual_style='h3' if txt=='Appendix: independent calculation' else 'caption' if is_caption else style
                     paragraph_style=STYLES[actual_style]
+                    if letter and txt.startswith('Report section:'):
+                        paragraph_style=ParagraphStyle('report-section-locator',parent=paragraph_style,keepWithNext=True)
                     if letter and len(t.get('children',[]))==1 and t['children'][0]['type']=='strong' and len(txt)<180:
                         paragraph_style=ParagraphStyle('status-lead',parent=paragraph_style,keepWithNext=True)
                     out.append(Paragraph(txt,paragraph_style))

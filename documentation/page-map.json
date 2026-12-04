@@ -1,7 +1,8 @@
 {
   "source_pages": {
     "1": [
-      1
+      1,
+      2
     ],
     "2": [
       2,
@@ -126,22 +127,24 @@
       42
     ],
     "40": [
-      43
-    ],
-    "41": [
+      43,
       44
     ],
-    "42": [
+    "41": [
       45
     ],
-    "43": [
+    "42": [
       46
     ],
-    "44": [
+    "43": [
       47
     ],
-    "45": [
+    "44": [
       48
+    ],
+    "45": [
+      49,
+      50
     ]
   },
   "headings": {
@@ -164,7 +167,7 @@
       2
     ],
     "1.4 Use inspectable scores and optional population context": [
-      2
+      3
     ],
     "1.5 Save a traceable briefing and use alternatives where needed": [
       4
@@ -309,15 +312,21 @@
     "4.4 Public app and export comparison": [
       43
     ],
-    "Appendix. Professor feedback disposition": [
+    "4.4.1 Demo evidence checklist": [
       44
     ],
+    "Appendix. Professor feedback disposition": [
+      45
+    ],
     "Appendix A. Main results verification crosswalk": [
-      46,
-      47
+      47,
+      48
     ],
     "Appendix B. Test changes since the MVP": [
-      48
+      49
+    ],
+    "Test-only encoding repair verification": [
+      49
     ]
   },
   "actual_page_sources": {
@@ -364,11 +373,13 @@
     "41": "38",
     "42": "39",
     "43": "40",
-    "44": "41",
-    "45": "42",
-    "46": "43",
-    "47": "44",
-    "48": "45"
+    "44": "40",
+    "45": "41",
+    "46": "42",
+    "47": "43",
+    "48": "44",
+    "49": "45",
+    "50": "45"
   },
   "fonts": {
     "Body": "C:\\Windows\\Fonts\\calibri.ttf",

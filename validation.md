@@ -8,7 +8,7 @@
 
 ## Introduction
 
-<!-- Content reconciled for the next PDF build. Existing PDFs are unchanged/stale; see documentation/PDF-HANDOFF.md. Reconcile page locators during the build. -->
+<!-- Final document build: provenance comments retain original-source mapping; see documentation/PDF-HANDOFF.md for current build evidence. -->
 
 RemitRight LA supports outreach researchers and consumer educators investigating the cost of sending money from the United States to other countries. Our original ambition was to support campaign research and planning: identifying a corridor and a price issue worth explaining to a community. The contribution supported by our cases is more specific: investigating historical price concerns, preparing qualified educational or advocacy messages, and identifying questions for further research. Final campaign priorities require outside evidence and staff judgment. This scope develops the project's [original vision][ref-001] without treating a cost ranking as a complete decision rule.
 
@@ -16,7 +16,7 @@ The app uses prepared U.S.-origin service quotes from the World Bank's Remittanc
 
 **Version and capture scope.** The [public app][ref-004] uses the URL recorded in the [release README][ref-005]. The case figures retain the December 2, 2026 (Pacific) public-session provenance unless their captions explicitly identify a December 4 replacement/addition. The source baseline for the numerical checks is [57465d4a53038c5163b19d8eb3793c6b37fafac8][ref-007]. The later source revision [7dbb3432b7faeff3dd6fd1c89057fd39c1e3a491][ref-008] adds startup commit logging; runtime calculations, data and dependencies are unchanged. The documentation branch now separately repairs five test-only text-read encodings; runtime application files are unchanged. The submission application snapshot uses that later source revision. Its [source-branch link][ref-006] identifies repository source, not necessarily the currently executing checkout.
 
-The original report recorded a December 3 runtime-log confirmation of 7dbb343. That underlying log is not available with the inspected evidence, so the exact running revision remains **reported, not independently established**. Streamlit’s currently watched branch is also independently unverified; feature/mvp-change-requests is the documented intended source branch, not observed owner configuration. A source link, branch API response or matching visible feature alone does not prove the running SHA. No restart or deployment was performed to obtain evidence for this revision.
+The supplied UTC log identifies this public app, `feature/mvp-change-requests`, `prof-build-M2/streamlit_app.py` and runtime commit `7dbb3432b7faeff3dd6fd1c89057fd39c1e3a491`; the configuration capture corroborates that source. Startup is December 4 at 05:32:50 UTC (December 3,21:32:50 PST). The SHA line itself is untimestamped, between the 05:33:08.564 UTC server start and 17:54:09.412 UTC warning. No later startup, code pull or different SHA appears in the supplied log. Its export filename carries December 4,19:36:45.424 UTC (11:36:45.424 PST); this is export metadata, not continuous coverage or evidence of a later state. The capture has no independent timestamp. See the [preserved Streamlit log and configuration capture](documentation/evidence/deployment-2026-12-04/README.md). This directly inspected evidence supersedes the earlier reported-only qualification. The runtime code,data and dependency manifests in the submission match the recorded SHA; the three test-only encoding edits and documentation revisions are separate. No hosted filesystem dump or state after the supplied export is claimed. No restart or deployment was performed for this revision.
 
 The live provenance panel reports prepared-data SHA-256 fe8d6f2921450494ca27ff9503e50e1d24f53934af1bc4bddb02566bac205910 and original-workbook SHA-256 f1d7265b1856d61812c158d3d03fae686dbff58735deabe016a6bfe23482d2a8, consistent with the checked release files and R5 input. A matching reported fingerprint is useful consistency evidence, not an independent inspection of every hosted file.
 
@@ -28,7 +28,7 @@ Our primary users are staff researching outreach and consumer-education messages
 
 The five cases test this purpose and its boundaries. [Ana, the illustrative CHIRLA outreach researcher][ref-010], examines a channel comparison for a workshop; [Elena, the illustrative NCLC advocate][ref-011], evaluates a qualified historical publication claim. NCLC's published advocacy identifies limits of remittance-cost evidence, supporting the need to check what a statistic can establish. [Ana, the illustrative IFAD project officer][ref-012], tests a secondary research-shortlisting use consistent with IFAD's research on costs, flows, regulations and market participants. These sources support relevant activities, not the invented assignments. A different [Ana, the fictional cash-pickup sender][ref-013], and [Lea, the fictional sender comparing schedules][ref-014], show why historical summaries cannot settle current transactions. They are difficult boundary cases, not additional primary audiences. [NCLC,][ref-015] [January 11, 2023 letter, p. 3][ref-016]; [IFAD, Financing Facility for Remittances][ref-017]
 
-<!-- source-page: 2 -->
+<!-- source-page: 2 flow -->
 
 ## 1.2 Define the comparison before interpreting it
 
@@ -993,7 +993,7 @@ Fixed-behavior checks include [recipient payout][ref-095], [small samples][ref-0
 | Unusual selections | Team browser and validator checks covered empty/explicit-all selections, malformed or invalid ratings, invalid weights and contradictory provider bounds. Pending settings retain the saved result and disable stale briefing creation. The current public replay used an empty destination list and resolved 42 countries. | Evidence covers the tested selections and recovery paths. |
 | Tiny groups | The repository tests cover 0, 1, 5 and 6 eligible quotes. The public ranking and quarterly view both identified Cuba (4) and Somalia (5) in 2025 Q3. Zero eligible quotes have a separate unavailable-median state. | Retaining one-to-five-quote results lets researchers inspect sparse historical evidence and counts instead of hiding it; nearby cautions prevent an unqualified reading. This is a present design justification, not statistical validation. Five is the instructor’s example, not a validated cutoff; more than five guarantees neither reliability nor representativeness. Zero eligible quotes means unavailable, not zero. Pooled and quarterly cautions use their own groups’ eligible counts. |
 | Data problems | Current source records show scoped cautions for eligible costs over 100%, identical retained profiles and material component residuals. Examples include Nepal 2023 Q2 at 100.33% for USD 200, 18 identical-profile groups across distinct IDs, and four USD 200/two USD 500 component residuals under the documented diagnostic. Published records and values are retained. | Sampling units, quote conventions, actual rounding and reference-rate anomalies require publisher evidence. Historical prices and absent Q2 2025 observations limit what can be inferred. |
-| Consistency | The release broad-export check preserved six result frames, 29,542 provider IDs in order, existing provider cells and embedded chart hashes. The recorded saved-file comparison agrees across the 46-row Mexico selection. | Earlier case screenshots retain their dated public-session provenance; two added/replacement figures are dated December 4. The later source change is logging-only. Exact running SHA remains reported, not independently established without attributable runtime evidence. |
+| Consistency | The release broad-export check preserved six result frames, 29,542 provider IDs in order, existing provider cells and embedded chart hashes. The recorded saved-file comparison agrees across the 46-row Mexico selection. | Earlier case screenshots retain their dated public-session provenance; two added/replacement figures are dated December 4. The later source change is logging-only. Supplied host evidence substantiates recorded7dbb343/source configuration within its documented log context; no later state is claimed. |
 
 <!-- source-page: 40 -->
 
@@ -1017,7 +1017,7 @@ The recovered HTML briefings are remitright_briefing_20261203_014134_a84411b981e
 
 The Mexico case values remain 4.485%/46 and 31 Cash, 14 Bank account, one Own/partner Bank account. Channel values remain 4.010%/29 Internet-only, 4.600%/15 Counter-only, 4.730%/two Other/unknown; counter-minus-internet 0.590 percentage points/USD 1.18. Independent numerical/source support is in Part 3; export checks establish output consistency within their stated scope. The CSV has no separate basket column; HTML saved settings and basket-sensitive values identify USD 200. UTF-8 file/charset agreement and successful exports are separate from the now-repaired test-reader encoding issue.
 
-The physical pair originally named in the supplied report was not recovered from inspected files or available Git history. Its exact field-by-field pairwise-comparison claim is not relied on in this report. The [export evidence record](documentation/evidence/final-review/export-evidence.json) preserves the recovered artifacts, hashes and audit scope; [the internal reconciliation](documentation/evidence/final-review/historical-pair-disposition.json) retains the removed claim’s provenance. Matching results or source links alone do not establish the current running SHA.
+The physical pair originally named in the supplied report was not recovered from inspected files or available Git history. Its exact field-by-field pairwise-comparison claim is not relied on in this report. The [export evidence record](documentation/evidence/final-review/export-evidence.json) preserves the recovered artifacts, hashes and audit scope; [the internal reconciliation](documentation/evidence/final-review/historical-pair-disposition.json) retains the removed claim’s provenance. Matching results or source links alone do not establish runtime identity; the separately preserved host log/capture substantiate the recorded SHA and source configuration within their stated scope.
 
 ### 4.4.1 Demo evidence checklist
 
@@ -1074,7 +1074,7 @@ Twenty-eight saved frames at 5 + 10n seconds (n = 0…27) were re-inspected. No 
 | O8 Unsurveyed LA communities | Current decision: retain the documented coverage limitation and defer the app notice. The ACS labels include Korea, Iran and Taiwan, but RPW U.S.-origin coverage excludes those corridors. ACS population cannot fill missing price surveys or establish remittance activity or need. No app notice is claimed implemented. |
 | O9 Text encoding and video | Subsequently authorized test-only repair: five reads in test_integration.py (three), test_acs_evidence.py (one) and test_mvp_requests.py (one) now explicitly decode UTF-8, matching the unchanged export writer. Fresh candidate 5c4543b: cp1252 5/5, UTF-8 5/5; full suite 220 passed in 92.36 seconds. Assertions/expected values unchanged. Earlier UTF-8-only results remain historical; this is not an export-generation repair or a portability/rubric guarantee. |
 
-The original report’s runtime-log claim is qualified in the Introduction; exact running SHA is not independently established by the available log evidence. The supplied narration/screen review identifies the decision and next-action passages noted under R8; it is distinct from independent frame inspection. The unchanged video is approximately 4:44.
+The Introduction now cites directly inspected host evidence for recorded7dbb343 and the watched source; its untimestamped SHA line and export/capture limits remain explicit. The supplied narration/screen review identifies the decision and next-action passages noted under R8; it is distinct from independent frame inspection. The unchanged video is approximately 4:44.
 
 **Verified execution instructions (Windows PowerShell).** From `prof-build-M2`:
 
@@ -1083,7 +1083,7 @@ $env:PYTHONUTF8 = "1"
 uv run pytest -q --basetemp ../../pytest-temp
 ```
 
-Use a dedicated writable pytest scratch directory. A POSIX shell can set `export PYTHONUTF8=1` before the same command, but no fresh POSIX test run is claimed. The five explicit test encodings are now repaired; fresh candidate/environment/results are recorded in the Markdown verification addendum below. O3/O4/O5/O7 retain their recorded analysis/open-request scope; these current decisions do not reopen completed fixes.
+Use a dedicated writable pytest scratch directory. A POSIX shell can set `export PYTHONUTF8=1` before the same command, but no fresh POSIX test run is claimed. The five explicit test encodings are now repaired; fresh candidate/environment/results are recorded in Test-only encoding repair verification below. O3/O4/O5/O7 retain their recorded analysis/open-request scope; these current decisions do not reopen completed fixes.
 
 <!-- source-page: 43 -->
 
@@ -1127,7 +1127,7 @@ The Q3 2025 provider-level ledger compares record IDs, dates, sender channels, p
 
 # Appendix B. Test changes since the MVP
 
-Baseline: [MVP snapshot 8220045][ref-112]. Endpoint: [application source checkout 7dbb343][ref-113] (reported as deployed; exact runtime identity is not independently established). The tracked test tree contains 13 MVP files and 29 endpoint files. The comparison found 16 added test files, zero deleted test files, and one modified baseline test file.
+Baseline: [MVP snapshot 8220045][ref-112]. Endpoint: [application source checkout 7dbb343][ref-113] (recorded hosted runtime supported by the supplied log/capture, within their documented scope). The tracked test tree contains 13 MVP files and 29 endpoint files. The comparison found 16 added test files, zero deleted test files, and one modified baseline test file.
 
 | Change | Reason and verification |
 | --- | --- |
@@ -1136,11 +1136,11 @@ Baseline: [MVP snapshot 8220045][ref-112]. Endpoint: [application source checkou
 | CR-04 expectation update recorded in Part 4. | The test expectation follows the documented shared USA-corridor reference. This keeps hidden corridors out of the displayed corridor’s count and median while including them in score normalization. |
 | Added regression areas | Recipient payout; small samples; quarterly medians; provider search, sorting and accessible tables; original-source checking and error detection; export and startup; R7 anomalies, numeric transport and saved presentation. |
 
-The 57465d4 and 7dbb343 application trees match except for *streamlit\_app.py*. The diff adds startup commit logging and its call. Data, tests, dependencies and calculation modules in the application tree match byte for byte. [Release-to-reported-source diff][ref-114].
+The 57465d4 and 7dbb343 application trees match except for *streamlit\_app.py*. The diff adds startup commit logging and its call. Data, tests, dependencies and calculation modules in the application tree match byte for byte. [Release-to-recorded-runtime-source diff][ref-114].
 
 **Supplied-report source-suite record:** 220 passed in 78.86s (0:01:18). The original report records a run of the archived source on Windows with Python 3.14.10 and pytest 9.1.1. Command: python -B -X utf8 -m pytest -q -p no:cacheprovider --basetemp &lt;scratch-dir&gt; from *prof-build-M2*.
 
-A separate December 4 check of a Git-free 7dbb343 source extraction recorded 220 passes in 91.30 seconds on Windows/CPython 3.14.7 with PYTHONUTF8=1 and a writable pytest temporary directory. It also repeated the original-workbook download workflow: 24,149 comparisons, zero failures. These are distinct records from the supplied report’s 78.86-second source-suite entry above. Neither record independently proves the hosted runtime identity; no expensive suite or source verification was repeated during the earlier 00b1206 document reconstruction. The subsequently authorized test-only repair has its own fresh full-suite result in the Markdown addendum below.
+A separate December 4 check of a Git-free 7dbb343 source extraction recorded 220 passes in 91.30 seconds on Windows/CPython 3.14.7 with PYTHONUTF8=1 and a writable pytest temporary directory. It also repeated the original-workbook download workflow: 24,149 comparisons, zero failures. These are distinct records from the supplied report’s 78.86-second source-suite entry above. Neither test/source-check record independently proves hosted identity; the separate supplied host log/capture now substantiate recorded7dbb343, with their stated timing limits; no expensive suite or source verification was repeated during the earlier 00b1206 document reconstruction. The subsequently authorized test-only repair has its own fresh full-suite result in Test-only encoding repair verification below.
 
 <!-- Original PDF citation targets: retained without substituting repository prose. -->
 
@@ -1151,13 +1151,13 @@ The fresh Git-free test-only repair candidate `5c4543b` passed all five affected
 
 The clean candidate export installed the committed lock into its own fresh virtual environment, started locally, and automatically displayed Mexico/2025 Q3/USD 200 at 4.485% with 46 eligible/46 matching quotes and the existing two-negative/−2.44% caution. Both case-check commands ran from that export; Elena also matched from another working directory. The original-source workbook/download checker and bundled source comparison inputs are unchanged, so the recorded 24,149-comparison official-download run is reused rather than needlessly repeated. A fresh original-workbook run still requires the documented network download; no raw workbook is silently borrowed or bundled.
 
-Exact deployed SHA remains unverified: no attributable existing hosted startup log was found in the inspected committed evidence. Runtime code/data remain identical to the source baseline 7dbb343; repaired test readers are a separate change. The latest-quarter combined-score limitation and criterion 3 risk remain explicit, despite correct arithmetic and verified disclosure variation in earlier selections.
+The newly supplied attributable host log records7dbb343 and the watched branch/entrypoint,corroborated by the configuration capture as explained in the Introduction. The SHA line is untimestamped and no later state than the supplied history/export is established. Runtime code/data/dependency files match that recorded commit; repaired test readers are a separate change. The latest-quarter combined-score limitation and criterion 3 risk remain explicit, despite correct arithmetic and verified disclosure variation in earlier selections.
 
 No independent audio listening was available. Separately supplied review covers the user/alternatives around 0:00–0:22, channel comparison/limits, chosen option 3:49–3:57 and next action 4:03–4:11. The coordinator's independently unchecked audio spans the full approximately 0:00–4:44 recording. In particular, no exhaustive narrated-action log exists for 0:22–3:49, 3:57–4:03 or 4:11–4:44; this does not assert those portions are defective. Existing frame inspection is not relabeled as audio review.
 
 Section4.4 now relies only on the recovered CSV/HTML checks in their actual scopes. The unlocated pair’s exact field-by-field claim was removed from the report’s evidentiary claims; its provenance remains in the internal record. Independent source ledgers continue to support the numerical results.
 
-<!-- Both PDFs intentionally unchanged. Rebuild/reconcile/visually inspect after this content is final; see documentation/PDF-HANDOFF.md. -->
+<!-- Build status and parity checks are recorded in documentation/PDF-HANDOFF.md. -->
 
 
 [ref-001]: https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/00-vision.md

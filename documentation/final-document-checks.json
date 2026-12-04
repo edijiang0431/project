@@ -1,22 +1,44 @@
 {
   "pdfs": {
     "validation.pdf": {
-      "pages": 48,
-      "sha256": "0848d3178e9b53292d99c5b92c903d6b0075d6d49fcffa667f1abb3fc2dcf921",
+      "pages": 50,
+      "sha256": "835fd8691d3e9e1d314e28a6ea9fcc7b33234ce5ff8de91f6c25cdf0acf31520",
       "source_render_alphanumeric_characters_exact": true,
       "numbering_correct": true,
       "out_of_horizontal_bounds": [],
-      "uri_annotations": 123,
-      "file_links": []
+      "uri_annotations": 122,
+      "file_links": [
+        {
+          "file": "documentation/evidence/deployment-2026-12-04/README.md"
+        },
+        {
+          "file": "documentation/evidence/deployment-2026-12-04/README.md"
+        },
+        {
+          "file": "documentation/evidence/final-review/export-evidence.json"
+        },
+        {
+          "file": "documentation/evidence/final-review/historical-pair-disposition.json"
+        },
+        {
+          "file": "documentation/evidence/final-review/video-checklist.md"
+        },
+        {
+          "file": "documentation/evidence/encoding-repair/README.md"
+        }
+      ]
     },
     "response-letter.pdf": {
-      "pages": 6,
-      "sha256": "8c5fbe2ada0c1e7a9ea4350c4df0eef5102027e9691c789feea7772687e60696",
+      "pages": 7,
+      "sha256": "988e2b6e3ffb915b6d9236dbefcf9a6f811d2081753e862167161253f5cda29c",
       "source_render_alphanumeric_characters_exact": true,
       "numbering_correct": true,
       "out_of_horizontal_bounds": [],
       "uri_annotations": 0,
       "file_links": [
+        {
+          "file": "documentation/evidence/deployment-2026-12-04/README.md"
+        },
         {
           "file": "validation.pdf",
           "page": 19
@@ -51,7 +73,7 @@
         },
         {
           "file": "validation.pdf",
-          "page": 44
+          "page": 43
         },
         {
           "file": "validation.pdf",
@@ -91,16 +113,21 @@
         },
         {
           "file": "validation.pdf",
-          "page": 45
+          "page": 46
         },
         {
           "file": "validation.pdf",
-          "page": 45
+          "page": 46
         }
       ]
     }
   },
   "local_links": [
+    {
+      "source": "README.md",
+      "target": "documentation/PDF-HANDOFF.md",
+      "exact_case_and_exists": true
+    },
     {
       "source": "README.md",
       "target": "validation.pdf",
@@ -139,6 +166,31 @@
     {
       "source": "README.md",
       "target": "hardening-notes.md",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "documentation/evidence/deployment-2026-12-04/README.md",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "documentation/evidence/encoding-repair/README.md",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "documentation/evidence/final-review/export-evidence.json",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "documentation/evidence/final-review/video-checklist.md",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "validation.md",
+      "target": "documentation/evidence/deployment-2026-12-04/README.md",
       "exact_case_and_exists": true
     },
     {
@@ -187,6 +239,31 @@
       "exact_case_and_exists": true
     },
     {
+      "source": "validation.md",
+      "target": "documentation/evidence/final-review/export-evidence.json",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "validation.md",
+      "target": "documentation/evidence/final-review/historical-pair-disposition.json",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "validation.md",
+      "target": "documentation/evidence/final-review/video-checklist.md",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "validation.md",
+      "target": "documentation/evidence/encoding-repair/README.md",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "response-letter.md",
+      "target": "documentation/evidence/deployment-2026-12-04/README.md",
+      "exact_case_and_exists": true
+    },
+    {
       "source": "response-letter.md",
       "target": "validation.pdf#page=19",
       "exact_case_and_exists": true
@@ -228,7 +305,7 @@
     },
     {
       "source": "response-letter.md",
-      "target": "validation.pdf#page=44",
+      "target": "validation.pdf#page=43",
       "exact_case_and_exists": true
     },
     {
@@ -278,12 +355,27 @@
     },
     {
       "source": "response-letter.md",
-      "target": "validation.pdf#page=45",
+      "target": "validation.pdf#page=46",
       "exact_case_and_exists": true
     },
     {
       "source": "response-letter.md",
-      "target": "validation.pdf#page=45",
+      "target": "validation.pdf#page=46",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "documentation\\PDF-HANDOFF.md",
+      "target": "evidence/deployment-2026-12-04/README.md",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "documentation\\README.md",
+      "target": "PDF-HANDOFF.md",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "documentation\\README.md",
+      "target": "evidence/deployment-2026-12-04/README.md",
       "exact_case_and_exists": true
     },
     {
@@ -324,6 +416,21 @@
     {
       "source": "documentation\\reconstruction\\validation-before-revisions.md",
       "target": "../../report-assets/original-page-28.jpeg",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "documentation\\evidence\\deployment-2026-12-04\\README.md",
+      "target": "streamlit-log-original.txt",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "documentation\\evidence\\deployment-2026-12-04\\README.md",
+      "target": "configuration-original.png",
+      "exact_case_and_exists": true
+    },
+    {
+      "source": "documentation\\evidence\\deployment-2026-12-04\\README.md",
+      "target": "inspection.json",
       "exact_case_and_exists": true
     }
   ],

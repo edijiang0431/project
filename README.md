@@ -1,6 +1,6 @@
 # RemitRight LA
 
-**Artifact status:** The editable Markdown is reconciled for the final PDF build, with the evidence limits below retained. Existing validation.pdf and response-letter.pdf are unchanged snapshots and are temporarily out of sync; the package is not submission-ready. See [the PDF handoff](documentation/PDF-HANDOFF.md).
+**Artifact status:** The validation report and response letter are built from their committed editable Markdown. Evidence and grading qualifications remain explicit; see [the document build record](documentation/PDF-HANDOFF.md). No final submission ZIP has been created.
 
 Historical U.S.-origin remittance-price evidence for outreach researchers and consumer educators. Define a historical question, inspect quoted costs and coverage, inspect the underlying services, and save a traceable briefing. These are sampled historical quotes, not current offers, transaction volumes, market shares or proof of switching savings. Optional ACS population context is not remittance participation or validated campaign need.
 
@@ -8,8 +8,8 @@ Public app: https://project-c2b8ykvnwmkqm8o59iqymy.streamlit.app/
 
 ## Documents
 
-- [Validation report](validation.pdf) and its [editable Markdown source](validation.md): revised from the supplied authoritative 45-page PDF, with attribution, figures and citations preserved. The existing PDF has 48 pages; its updated Markdown is pending regeneration.
-- [Response letter](response-letter.pdf) and its [editable Markdown source](response-letter.md), with all 11 numbered required points, their lettered checks and O1–O9 in order. Existing page references target the 00b1206 PDF snapshot; final reconciliation is pending.
+- [Validation report](validation.pdf) and its [editable Markdown source](validation.md): revised from the supplied authoritative 45-page PDF, with attribution, figures and citations preserved. The final report has 50 pages, rebuilt from that authoritative source; it is not the older 50-page repository report.
+- [Response letter](response-letter.pdf), seven pages, and its [editable Markdown source](response-letter.md), with all 11 numbered required points, their lettered checks and O1–O9 in order. Report page references are reconciled to the final report.
 - [Original demo](demo.mp4): approximately 4:44, unchanged.
 - [Documentation build and reconstruction record](documentation/README.md), including source provenance, page mapping and visual verification.
 - [Current scope decisions](documentation/evidence/current-scope-decisions.md) and [hardening/evidence notes](hardening-notes.md).
@@ -18,9 +18,9 @@ The original authoritative PDF is retained as a reference outside the submission
 
 ## Application version
 
-Application source snapshot: `7dbb3432b7faeff3dd6fd1c89057fd39c1e3a491`. Its only application change from `57465d4a53038c5163b19d8eb3793c6b37fafac8` is startup commit logging; runtime calculations, data and dependencies are unchanged. This branch separately repairs five encoding arguments in three test files; it does not change runtime application code. The original report identifies the later SHA as deployed, but the attributable runtime log is not available here. Exact running SHA is therefore not independently established. The source link or matching visible features alone does not prove it.
+Application source snapshot: `7dbb3432b7faeff3dd6fd1c89057fd39c1e3a491`. Its only application change from `57465d4a53038c5163b19d8eb3793c6b37fafac8` is startup commit logging; runtime calculations, data and dependencies are unchanged. This branch separately repairs five encoding arguments in three test files; it does not change runtime application code. The attached owner evidence now substantiates that recorded runtime and source configuration. See the [preserved Streamlit log and configuration capture](documentation/evidence/deployment-2026-12-04/README.md). The supplied UTC log identifies this public app, `feature/mvp-change-requests`, `prof-build-M2/streamlit_app.py` and runtime commit `7dbb3432b7faeff3dd6fd1c89057fd39c1e3a491`; the configuration capture corroborates that source. Startup is December 4 at 05:32:50 UTC (December 3,21:32:50 PST). The SHA line itself is untimestamped, between the 05:33:08.564 UTC server start and 17:54:09.412 UTC warning. No later startup, code pull or different SHA appears in the supplied log. Its export filename carries December 4,19:36:45.424 UTC (11:36:45.424 PST); this is export metadata, not continuous coverage or evidence of a later state. The capture has no independent timestamp.
 
-Documentation is maintained on the separate `docs/final-submission-7db` branch. Its Git commit identifies the documentation revision; the application source/content baseline above remains distinct. No deployment, branch setting or public app was changed by this documentation work. The protection record under `documentation/` identifies the preserved application tree and video fingerprint. Pushing this branch requires confirmation that it is not connected to deployment; local documentation completion is not proof of safe deployment linkage.
+Documentation is maintained on the separate `docs/final-submission-7db` branch. Its Git commit identifies the documentation revision; the application source/content baseline above remains distinct. No deployment, branch setting or public app was changed by this documentation work. The protection record under `documentation/` identifies the preserved application tree and video fingerprint. The supplied configuration identifies the watched branch as feature/mvp-change-requests, distinct from this documentation branch, within that capture’s scope. No push or merge is authorized or performed; no later configuration state is inferred.
 
 ## Install and start from an extracted ZIP
 
@@ -100,10 +100,10 @@ Previously reconciled composition analysis, negative-total cautions/open referen
 
 Survey composition varies. Missing 2025 Q2 remains a gap. Non-transparent and missing costs are excluded from cost medians, not disclosure denominators. One-to-five cautions do not establish reliability above five. Above-100% costs, retained-profile duplicates and component residuals are disclosed without altering published records. Sampling units, source accuracy, rate meanings and publisher rounding remain unresolved source questions. Current prices and recipient suitability require current provider evidence and human judgment.
 
-The separately supplied narration-and-screen review identifies the video’s user/alternatives, chosen option at approximately 3:49–3:57 and next action at 4:03–4:11. It is distinct from independent frame inspection; the original video bytes are unchanged. Full narrated-action coverage and exact deployed identity are not established solely by these timestamps.
+The separately supplied narration-and-screen review identifies the video’s user/alternatives, chosen option at approximately 3:49–3:57 and next action at 4:03–4:11. It is distinct from independent frame inspection; the original video bytes are unchanged. Full narrated-action coverage is not established solely by these timestamps; recorded deployment identity is supported separately by the supplied host evidence.
 
 
 Export consistency relies on the recovered historical 46-row/18-column Mexico CSV, three-row MoneyGram CSV and complete Mexico/Nepal/Cuba HTML checks against saved results. Their file hashes were rechecked without rerunning calculations; the historical checks retain their dates and scope. An unlocated, separately named CSV/HTML pair is not used to claim pairwise agreement. See [export provenance](documentation/evidence/final-review/export-evidence.json).
 
 
-The [timestamp checklist](documentation/evidence/final-review/video-checklist.md) separates observed video frames, supplied narration review and the exact unchecked coverage. Running SHA and Streamlit watched branch remain independently unknown. The deployment owner can close that gap with existing attributable runtime logs and a read-only current source-configuration capture; [the evidence record](documentation/evidence/final-review/deployment-evidence.json) specifies the details. No restart or redeployment is needed or authorized.
+The [timestamp checklist](documentation/evidence/final-review/video-checklist.md) separates observed video frames, supplied narration review and the exact unchecked coverage. The supplied host evidence resolves the recorded SHA/source-configuration gap within its timestamps and stated limits; it does not establish a later state. No restart or redeployment was performed.

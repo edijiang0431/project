@@ -22,4 +22,4 @@ Historical R6 faults and R7 runs remain at their original paths/commits with att
 
 ## Test-only repair follow-up
 
-The preceding section describes the earlier7dbb343 run. Local test commit5c4543bdc11cc80377c315db71f5f327d80c5905 now explicitly decodes the five HTML test reads. Fresh Git-free cp1252 five-tests5passed13.75s; UTF-8five-tests5passed11.34s; one full run220passed92.36s. All assertions/expected values remain intact. See encoding-repair/ for commands/results. This is not an export-generation repair. Both PDF snapshots remain unchanged pending final Markdown rendering.
+The preceding section describes the earlier7dbb343 run. Local test commit5c4543bdc11cc80377c315db71f5f327d80c5905 now explicitly decodes the five HTML test reads. Fresh Git-free cp1252 five-tests5passed13.75s; UTF-8five-tests5passed11.34s; one full run220passed92.36s. All assertions/expected values remain intact. See encoding-repair/ for commands/results. This is not an export-generation repair. That repair-stage pending-PDF status is superseded by the final build in ../PDF-HANDOFF.md.

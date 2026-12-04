@@ -1,10 +1,10 @@
-# Current status: Markdown reconciled; PDFs deliberately pending
+# Current status: final PDFs built and checked
 
-See [PDF handoff](PDF-HANDOFF.md). The descriptions/build records below refer to the 00b1206 PDF snapshot. The authorized encoding repair updates Markdown only; do not treat the existing PDF/source parity record as current.
+Report:50pages;letter:7pages. The root PDFs match their editable sources and all20report locators are reconciled. See [final build record](PDF-HANDOFF.md) and [supplied deployment evidence](evidence/deployment-2026-12-04/README.md). No final ZIP or full-compliance guarantee.
 
 # Editable submission documentation
 
-The root `validation.md` is reconstructed from the supplied authoritative 45-page PDF, not from the older 50-page repository report. It includes the approved revisions and produces the revised 48-page `validation.pdf`. The root `response-letter.md` and `README.md` are the current editable versions.
+The root `validation.md` is reconstructed from the supplied authoritative 45-page PDF, not from the older 50-page repository report. It includes the approved revisions and produces the revised 50-page `validation.pdf`. The root `response-letter.md` and `README.md` are the current editable versions.
 
 ## Build
 
