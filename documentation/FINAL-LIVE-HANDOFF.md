@@ -1,14 +1,14 @@
 # Edison: final-document and video integration handoff
 
-## Branch, current files and publication gate
+## Published branch and current files
 
-Documentation branch: `docs/final-live-e09`, based on verified public release `e09b2d02bf877b47b347573e9a5191694d59f307`. The final local commit is reported in the coordinating delivery; `git rev-parse HEAD` identifies it in this checkout. No merge into the watched branch is permitted.
+Documentation branch: `docs/final-live-e09`, based on verified public release `e09b2d02bf877b47b347573e9a5191694d59f307`. The documentation baseline `5703d0f9936a1f08402242cfd7b6116997329008` was pushed and verified on the same-named remote branch; the current branch tip also includes this status cleanup. No merge into the watched branch is permitted.
 
 Current root files: [validation.md](../validation.md), [validation.pdf](../validation.pdf) (**53 pages**), [README.md](../README.md), [response-letter.md](../response-letter.md), [response-letter.pdf](../response-letter.pdf) (**seven pages**). Both PDFs match their current editable sources; all20 report references are reconciled. All pages were rendered and visually inspected. Prior PDF/source mismatch is resolved for this document build, not for a future video-driven edit.
 
-**Not pushed: deployment-trigger safety remains unverified.** Fresh fetch/ls-remote found watched feature/mvp-change-requests still at e09b2d0; docs/final-live-e09 does not yet exist remotely. Supplied owner configuration/log identifies the watched branch and entrypoint; repository tree has no .github deployment workflow and GitHub Actions API reports zero workflows. Repository-webhook inspection returned404 and explicitly reported missing admin:repo_hook authorization. No privilege expansion was requested. An external hook therefore cannot be ruled out; user’s conditional instruction requires withholding push rather than assuming absence. Owner should inspect Settings→Webhooks and any hosting integrations read-only, confirming no docs/final-live-e09-triggered deployment before publishing. Do not change deployment settings to make the push possible.
+**Published.** The user explicitly authorized a normal branch-only push, which published and verified `5703d0f9936a1f08402242cfd7b6116997329008` on `origin/docs/final-live-e09`. The watched deployment branch remains `feature/mvp-change-requests` at `e09b2d02bf877b47b347573e9a5191694d59f307`; it was not pushed or merged by that documentation publication. Repository-webhook inspection was unavailable with the existing authorization. No `admin:repo_hook` access was requested, and absence of external deployment hooks is not proven. This records the evidence limitation, not an outstanding permission gate for the already authorized documentation-branch push.
 
-After that safety confirmation, the intended GitHub branch is https://github.com/edijiang0431/project/tree/docs/final-live-e09 . Intended document paths are /blob/docs/final-live-e09/validation.md, /validation.pdf, /README.md, /response-letter.md and /response-letter.pdf in that repository. These are publication destinations, not claimed existing remote artifacts. Push only `HEAD:refs/heads/docs/final-live-e09`, without force, after fetching/checking concurrent work. Do not push feature/mvp-change-requests.
+Published branch: [docs/final-live-e09](https://github.com/edijiang0431/project/tree/docs/final-live-e09). Current documents: [README](../README.md), [validation Markdown](../validation.md), [53-page validation PDF](../validation.pdf), [response-letter Markdown](../response-letter.md) and [seven-page response PDF](../response-letter.pdf). Future updates must fetch/check concurrent work and use a normal explicit `HEAD:refs/heads/docs/final-live-e09` push, without force. Do not push or merge into `feature/mvp-change-requests`.
 
 ## Application and verification evidence
 
@@ -35,7 +35,7 @@ README’s opening/Documents/video-review paragraphs, validation Introduction/§
 
 ## Final save and packaging order
 
-1. Resolve the read-only push-safety evidence above; fetch/check concurrent docs work. Preserve this document baseline and historical original video.
+1. Fetch/check concurrent documentation-branch work. The documentation baseline is already published under explicit user authorization; preserve it and the historical original video. External webhooks remain uninspected, not proven absent.
 2. Review Austin’s actual file; put the accepted replacement at root demo.mp4. Save actual script/timestamp/audio-action sign-off and update only supported video-dependent statements.
 3. If any Markdown changes, rebuild report, reconcile locators, rebuild letter, then run document checks and render/inspect every affected page (all pages if pagination changes):
 
