@@ -1,4 +1,4 @@
-# Current status: Markdown revised; PDFs deliberately pending
+# Current status: Markdown reconciled; PDFs deliberately pending
 
 See [PDF handoff](PDF-HANDOFF.md). The descriptions/build records below refer to the 00b1206 PDF snapshot. The authorized encoding repair updates Markdown only; do not treat the existing PDF/source parity record as current.
 

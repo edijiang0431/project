@@ -1,0 +1,275 @@
+{
+  "starting_commit": "6dbfcb72f444400e5010c67095105c704f483745",
+  "required_points": [
+    "R1.1",
+    "R2.1",
+    "R3.1",
+    "R3.2",
+    "R4.1",
+    "R5.1",
+    "R6.1",
+    "R7.1",
+    "R8.1",
+    "R9.1",
+    "R10.1"
+  ],
+  "lettered_subchecks": [
+    "R2.1(a)",
+    "R2.1(b)",
+    "R5.1(a)",
+    "R5.1(b)",
+    "R7.1(a)",
+    "R7.1(b)",
+    "R7.1(c)",
+    "R7.1(d)",
+    "R7.1(e)",
+    "R8.1(a)",
+    "R8.1(b)",
+    "R9.1(a)",
+    "R9.1(b)",
+    "R9.1(c)"
+  ],
+  "stable_logical_locators": 11,
+  "numeric_locators_for_build_reconciliation": 20,
+  "explicit_numbered_sections_exist": true,
+  "optional_items": 9,
+  "no_unresolved_TODOs_or_visible_working_draft_stubs": true,
+  "unsupported_exact_pair_claim_removed_from_submission_MD": true,
+  "supported_export_comparisons_retained": true,
+  "local_links_exact_case_and_existence": [
+    {
+      "source": "README.md",
+      "target": "documentation/PDF-HANDOFF.md"
+    },
+    {
+      "source": "README.md",
+      "target": "validation.pdf"
+    },
+    {
+      "source": "README.md",
+      "target": "validation.md"
+    },
+    {
+      "source": "README.md",
+      "target": "response-letter.pdf"
+    },
+    {
+      "source": "README.md",
+      "target": "response-letter.md"
+    },
+    {
+      "source": "README.md",
+      "target": "demo.mp4"
+    },
+    {
+      "source": "README.md",
+      "target": "documentation/README.md"
+    },
+    {
+      "source": "README.md",
+      "target": "documentation/evidence/current-scope-decisions.md"
+    },
+    {
+      "source": "README.md",
+      "target": "hardening-notes.md"
+    },
+    {
+      "source": "README.md",
+      "target": "documentation/evidence/encoding-repair/README.md"
+    },
+    {
+      "source": "README.md",
+      "target": "documentation/evidence/final-review/export-evidence.json"
+    },
+    {
+      "source": "README.md",
+      "target": "documentation/evidence/final-review/video-checklist.md"
+    },
+    {
+      "source": "README.md",
+      "target": "documentation/evidence/final-review/deployment-evidence.json"
+    },
+    {
+      "source": "validation.md",
+      "target": "report-assets/original-page-07.jpeg"
+    },
+    {
+      "source": "validation.md",
+      "target": "report-assets/original-page-08.jpeg"
+    },
+    {
+      "source": "validation.md",
+      "target": "report-assets/live-quarterly-values-complete.jpg"
+    },
+    {
+      "source": "validation.md",
+      "target": "report-assets/original-page-13.jpeg"
+    },
+    {
+      "source": "validation.md",
+      "target": "report-assets/original-page-17.jpeg"
+    },
+    {
+      "source": "validation.md",
+      "target": "report-assets/original-page-20.jpeg"
+    },
+    {
+      "source": "validation.md",
+      "target": "report-assets/original-page-21.jpeg"
+    },
+    {
+      "source": "validation.md",
+      "target": "report-assets/live-ranking-complete.jpg"
+    },
+    {
+      "source": "validation.md",
+      "target": "report-assets/original-page-28.jpeg"
+    },
+    {
+      "source": "validation.md",
+      "target": "documentation/evidence/final-review/export-evidence.json"
+    },
+    {
+      "source": "validation.md",
+      "target": "documentation/evidence/final-review/historical-pair-disposition.json"
+    },
+    {
+      "source": "validation.md",
+      "target": "documentation/evidence/final-review/video-checklist.md"
+    },
+    {
+      "source": "validation.md",
+      "target": "documentation/evidence/encoding-repair/README.md"
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=19"
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=42"
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=4"
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=4"
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=6"
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=35"
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=39"
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=42"
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=44"
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=43"
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=12"
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=5"
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=5"
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=5"
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=42"
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=5"
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=2"
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=5"
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=45"
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=45"
+    },
+    {
+      "source": "documentation/README.md",
+      "target": "PDF-HANDOFF.md"
+    },
+    {
+      "source": "documentation/reconstruction/validation-before-revisions.md",
+      "target": "../../report-assets/original-page-07.jpeg"
+    },
+    {
+      "source": "documentation/reconstruction/validation-before-revisions.md",
+      "target": "../../report-assets/original-page-08.jpeg"
+    },
+    {
+      "source": "documentation/reconstruction/validation-before-revisions.md",
+      "target": "../../report-assets/original-page-13.jpeg"
+    },
+    {
+      "source": "documentation/reconstruction/validation-before-revisions.md",
+      "target": "../../report-assets/original-page-17.jpeg"
+    },
+    {
+      "source": "documentation/reconstruction/validation-before-revisions.md",
+      "target": "../../report-assets/original-page-20.jpeg"
+    },
+    {
+      "source": "documentation/reconstruction/validation-before-revisions.md",
+      "target": "../../report-assets/original-page-21.jpeg"
+    },
+    {
+      "source": "documentation/reconstruction/validation-before-revisions.md",
+      "target": "../../report-assets/original-page-25.jpeg"
+    },
+    {
+      "source": "documentation/reconstruction/validation-before-revisions.md",
+      "target": "../../report-assets/original-page-28.jpeg"
+    }
+  ],
+  "unchanged_artifact_sha256": {
+    "validation.pdf": "0848d3178e9b53292d99c5b92c903d6b0075d6d49fcffa667f1abb3fc2dcf921",
+    "response-letter.pdf": "8c5fbe2ada0c1e7a9ea4350c4df0eef5102027e9691c789feea7772687e60696",
+    "demo.mp4": "650f8347f95a9fad671514c8dacc7d5b3d5c5e318f8b4a865b174a6050f65179"
+  },
+  "runtime_tests_cases_verification_diff_empty": true,
+  "executable_app_and_test_tree": "eba9beb499ef0f4ecb0135579205c3c1293c14d8",
+  "test_evidence_reused_not_rerun": {
+    "cp1252": "5passed13.75s",
+    "utf8": "5passed11.34s",
+    "full": "220passed92.36s"
+  },
+  "R8_scope": "Supplied review plus28reinspected savedstills; no independent audio/continuous playback",
+  "build_status": "Content ready with explicit evidence qualifications; PDFs unchanged/stale. Rebuild report/reconcile20letterlocators/buildletter/visuallyinspect before submission. No PDF parity claim now."
+}

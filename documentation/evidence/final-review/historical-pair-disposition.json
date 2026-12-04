@@ -1,0 +1,15 @@
+{
+  "original_claim": "46matchingIDs/18sharedcolumns/828pairwiseCSV-HTMLmatches at tolerance1e-10",
+  "filenames": [
+    "2026-12-03T02-12_export.csv",
+    "remitright_briefing_20261203_021035_0bc4666e200b(1).html"
+  ],
+  "previous_locators": [
+    "6dbfcb7:validation.md Section4.4 lines1014\u20131018",
+    "6dbfcb7:response-letter.md Remainingqualifications line193",
+    "6dbfcb7:README.md closingparagraph"
+  ],
+  "history": "99reachablelocalcommits available. git log --all --name-only -- *.csv *.html found no matching tracked filenames. Git history string search found the claim in reconstructed docs, not a committed physical pair. No remote fetch or exhaustive entire-disk claim.",
+  "filesystem_search": "Downloads, currenttaskworkspace and dso576/project-dashboard; hidden/no-ignore target filename globs. Excluded dependency/cache/Gitmetadata trees; project-dashboard/prof-build-M2/.pytest_cache accessdenied. Prior broaderaudit also found no pair.",
+  "disposition": "Remove unsupported exact pairwise-comparison claim from submissionMarkdown. Retain names/claim here for provenance. Preserve separately verified CSV-versus-saved-results828cells and threeHTML-versus-saved-results checks. No replacement artifact invented."
+}

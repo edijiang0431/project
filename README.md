@@ -1,6 +1,6 @@
 # RemitRight LA
 
-**Working Markdown — PDFs pending.** This source includes the authorized test-only encoding repair. The root validation.pdf and response-letter.pdf remain the unchanged 00b1206 snapshots and are temporarily out of sync. Existing page locators refer to those snapshots and must be reconciled after the final Markdown is rendered. Regenerate both PDFs and visually check every page before submission. This package is not submission-ready.
+**Artifact status:** The editable Markdown is reconciled for the final PDF build, with the evidence limits below retained. Existing validation.pdf and response-letter.pdf are unchanged snapshots and are temporarily out of sync; the package is not submission-ready. See [the PDF handoff](documentation/PDF-HANDOFF.md).
 
 Historical U.S.-origin remittance-price evidence for outreach researchers and consumer educators. Define a historical question, inspect quoted costs and coverage, inspect the underlying services, and save a traceable briefing. These are sampled historical quotes, not current offers, transaction volumes, market shares or proof of switching savings. Optional ACS population context is not remittance participation or validated campaign need.
 
@@ -103,4 +103,7 @@ Survey composition varies. Missing 2025 Q2 remains a gap. Non-transparent and mi
 The separately supplied narration-and-screen review identifies the video’s user/alternatives, chosen option at approximately 3:49–3:57 and next action at 4:03–4:11. It is distinct from independent frame inspection; the original video bytes are unchanged. Full narrated-action coverage and exact deployed identity are not established solely by these timestamps.
 
 
-The prior audit re-opened a different historical 46-row/18-column CSV and three saved HTMLs successfully. The separately named December 3 02:12 CSV/02:10:35 HTML pair in the report remains unlocated; its claimed 828-cell pairwise agreement is a supplied historical record, not newly re-established evidence. See the repair handoff for precise names and scope.
+Export consistency relies on the recovered historical 46-row/18-column Mexico CSV, three-row MoneyGram CSV and complete Mexico/Nepal/Cuba HTML checks against saved results. Their file hashes were rechecked without rerunning calculations; the historical checks retain their dates and scope. An unlocated, separately named CSV/HTML pair is not used to claim pairwise agreement. See [export provenance](documentation/evidence/final-review/export-evidence.json).
+
+
+The [timestamp checklist](documentation/evidence/final-review/video-checklist.md) separates observed video frames, supplied narration review and the exact unchecked coverage. Running SHA and Streamlit watched branch remain independently unknown. The deployment owner can close that gap with existing attributable runtime logs and a read-only current source-configuration capture; [the evidence record](documentation/evidence/final-review/deployment-evidence.json) specifies the details. No restart or redeployment is needed or authorized.

@@ -8,7 +8,7 @@
 
 ## Introduction
 
-**Working Markdown — PDFs pending.** This source includes the authorized test-only encoding repair. The root validation.pdf and response-letter.pdf remain the unchanged 00b1206 snapshots and are temporarily out of sync. Existing page locators refer to those snapshots and must be reconciled after the final Markdown is rendered. Regenerate both PDFs and visually check every page before submission. This package is not submission-ready.
+<!-- Content reconciled for the next PDF build. Existing PDFs are unchanged/stale; see documentation/PDF-HANDOFF.md. Reconcile page locators during the build. -->
 
 RemitRight LA supports outreach researchers and consumer educators investigating the cost of sending money from the United States to other countries. Our original ambition was to support campaign research and planning: identifying a corridor and a price issue worth explaining to a community. The contribution supported by our cases is more specific: investigating historical price concerns, preparing qualified educational or advocacy messages, and identifying questions for further research. Final campaign priorities require outside evidence and staff judgment. This scope develops the project's [original vision][ref-001] without treating a cost ranking as a complete decision rule.
 
@@ -16,7 +16,7 @@ The app uses prepared U.S.-origin service quotes from the World Bank's Remittanc
 
 **Version and capture scope.** The [public app][ref-004] uses the URL recorded in the [release README][ref-005]. The case figures retain the December 2, 2026 (Pacific) public-session provenance unless their captions explicitly identify a December 4 replacement/addition. The source baseline for the numerical checks is [57465d4a53038c5163b19d8eb3793c6b37fafac8][ref-007]. The later source revision [7dbb3432b7faeff3dd6fd1c89057fd39c1e3a491][ref-008] adds startup commit logging; runtime calculations, data and dependencies are unchanged. The documentation branch now separately repairs five test-only text-read encodings; runtime application files are unchanged. The submission application snapshot uses that later source revision. Its [source-branch link][ref-006] identifies repository source, not necessarily the currently executing checkout.
 
-The original report recorded a December 3 runtime-log confirmation of 7dbb343. That underlying log is not available with the inspected evidence, so the exact running revision remains **reported, not independently established**. A source link, branch API response or matching visible feature alone does not prove the running SHA. No restart or deployment was performed to obtain evidence for this revision.
+The original report recorded a December 3 runtime-log confirmation of 7dbb343. That underlying log is not available with the inspected evidence, so the exact running revision remains **reported, not independently established**. Streamlit’s currently watched branch is also independently unverified; feature/mvp-change-requests is the documented intended source branch, not observed owner configuration. A source link, branch API response or matching visible feature alone does not prove the running SHA. No restart or deployment was performed to obtain evidence for this revision.
 
 The live provenance panel reports prepared-data SHA-256 fe8d6f2921450494ca27ff9503e50e1d24f53934af1bc4bddb02566bac205910 and original-workbook SHA-256 f1d7265b1856d61812c158d3d03fae686dbff58735deabe016a6bfe23482d2a8, consistent with the checked release files and R5 input. A matching reported fingerprint is useful consistency evidence, not an independent inspection of every hosted file.
 
@@ -1011,11 +1011,32 @@ The expanded R5 archive run recorded **24,149 comparisons, zero failures** from 
 
 The recorded prior hosted session demonstrated automatic default results, visible payout methods, ranking and quarterly cautions, display formatting and CSV/HTML downloads. The replay recorded in the supplied report confirmed the opening result, five case selections and the pooled and quarterly warning locations; it is not relabeled as a new execution in this document revision. The visible channel table showed 4.01%, 4.6% and 4.73%. Some grid accessibility values expose raw precision. The readable numeric companion is separate from that underlying grid representation.
 
-The supplied historical report states that 2026-12-03T02-12\_export.csv and remitright\_briefing\_20261203\_021035\_0bc4666e200b(1).html each contained 46 unique service IDs with the same membership and yielded **828 matching field comparisons** across 18 shared columns. Those two physical artifacts remain unlocated, so that exact pairwise claim has not been independently re-established in this revision. Quarter and disclosure labels were normalized and numeric fields were compared at absolute tolerance 1e-10. The fields include provider, date, channel, payout, total cost, fee, FX margin and the dollar breakdown. The HTML records the USD 200 basket. The CSV does not carry a separate basket field.
+The December 4 independent audit recovered historical native CSVs 2026-12-02T04-54_export.csv (46 rows, 18 columns) and 2026-12-02T05-04_export.csv (three MoneyGram rows). It compared all 828 cells of the full CSV and all 54 filtered cells against saved prepared-data results keyed by service ID, including published numeric values and payouts. These are CSV-versus-saved-result checks, not a claimed 828-cell CSV-versus-HTML join. A later read-only hash check confirmed the same physical bytes. Historical browser dates are December 1 Pacific/December 2 UTC; this is not a new download or an original-workbook check.
 
-The independent median was **4.485%** and the payout breakdown was **31 Cash, 14 Bank account and one Own/partner Bank** **account**. The channel medians were 4.010% (29 Internet-only), 4.600% (15 Counter-only) and 4.730% (two Other/unknown). The counter-minus-internet difference was 0.590 percentage points or USD 1.18 on USD 200. The historical report attributes these checks to the supplied saved Mexico run; the missing exact pair limits independent reinspection of that recorded comparison. The supplied report records a subsequent public default observation of 46 eligible quotes and a 4.485% median. Such behavioral consistency does not independently establish the executing SHA.
+The recovered HTML briefings are remitright_briefing_20261203_014134_a84411b981e8.html (Mexico, 2025 Q3, USD 200: 46 rows), remitright_briefing_20261203_014309_8e78a64c660d.html (Nepal, 2023 Q2, USD 200: 31 rows) and remitright_briefing_20261203_014538_65964bc3c4b8.html (Cuba, 2025 Q3, USD 200: four rows). The recorded audit compared saved provider membership, order, costs and payouts; all agreed. Mexico includes the two-negative-cost/−2.44% caution, Nepal the 100.33% historical-cost caution and Cuba the ranking/quarterly small-sample cautions. The Mexico briefing retains all 46 saved rows despite a three-row provider search. These HTML downloads were observed December 2 Pacific/December 3 UTC, not newly exported here.
 
-The named physical CSV/HTML pair for the 828-field comparison was not available to reopen during this documentation reconstruction. Its counts and results are retained as a historical record from the supplied report, not relabeled as a new file comparison. This is separate from the retained original-workbook verification ledger and later prepared-data diagnostic checks.
+The Mexico case values remain 4.485%/46 and 31 Cash, 14 Bank account, one Own/partner Bank account. Channel values remain 4.010%/29 Internet-only, 4.600%/15 Counter-only, 4.730%/two Other/unknown; counter-minus-internet 0.590 percentage points/USD 1.18. Independent numerical/source support is in Part 3; export checks establish output consistency within their stated scope. The CSV has no separate basket column; HTML saved settings and basket-sensitive values identify USD 200. UTF-8 file/charset agreement and successful exports are separate from the now-repaired test-reader encoding issue.
+
+The physical pair originally named in the supplied report was not recovered from inspected files or available Git history. Its exact field-by-field pairwise-comparison claim is not relied on in this report. The [export evidence record](documentation/evidence/final-review/export-evidence.json) preserves the recovered artifacts, hashes and audit scope; [the internal reconciliation](documentation/evidence/final-review/historical-pair-disposition.json) retains the removed claim’s provenance. Matching results or source links alone do not establish the current running SHA.
+
+### 4.4.1 Demo evidence checklist
+
+The unchanged original recording is approximately 4:44.47. The table distinguishes separately supplied narration/screen-review evidence from re-inspection of saved frames attributed to that recording. It is not a new continuous playback or independent audio transcript.
+
+| Time (approx.) | Check and supported evidence | Remaining qualification |
+|---|---|---|
+|0:00–0:22|Supplied review identifies the user, decision and alternatives. 5s/15s frames show the public URL and Mexico/Q3/200 default.|No independent audio listening or invented verbatim wording.|
+|0:25–1:15|Saved frames show selections/saved-analysis state and readable 4.485%, 46/46, zero undisclosed; historical/negative-cost notices are visible.|Stills do not prove exact click timing or every spoken instruction.|
+|1:25–2:05|Channels and semantic companion appear; highlighted rows show 4.01%/29, 4.6%/15, 4.73%/2.|Observed sampled states, not continuous narration alignment.|
+|2:15–2:45|Gap companion and highlighted 0.59 percentage points/USD 1.18 are readable.|Supplied review supports spoken interpretation; no new audio review.|
+|2:55–3:05|Internet-access/security/ID/recipient-access checklist and historical-comparison limits visible; supplied review credits limitations.|No claim that historical channel differences prove a switching saving.|
+|3:15–3:45|Western Union search and six provider rows visible: four Cash/two Bank account.|Exact narrated actions between samples remain unchecked.|
+|3:49–3:57|Supplied review reports the chosen answer explicitly.|The 3:55 saved frame shows Channels/checklist context; it does not verify the spoken option.|
+|4:03–4:11|Supplied review reports the next action; 4:05 frame shows the gap summary.|Context is visible; no independent verbatim next-action check.|
+|4:15–4:35|Create HTML control, creation success and download control visible in successive frames.|Button visibility alone does not prove a physical save.|
+
+Twenty-eight saved frames at 5 + 10n seconds (n = 0…27) were re-inspected. No new continuous playback was performed: visuals before 0:05, after 4:35 and transitions between the saved samples are not newly observed. No original audio interval was independently heard here; universal narration/action agreement under R8.1(a) is therefore not certified. Supplied review supports the named user/options, readable supporting numbers, limitations, answer and next action; those are not treated as absent. The [detailed timestamp/provenance checklist](documentation/evidence/final-review/video-checklist.md) records the distinction. Unavailable review capability is not evidence of a defective video.
+
 
 <!-- source-page: 41 -->
 
@@ -1124,7 +1145,7 @@ A separate December 4 check of a Git-free 7dbb343 source extraction recorded 220
 <!-- Original PDF citation targets: retained without substituting repository prose. -->
 
 
-## Markdown verification addendum — test-only repair
+## Test-only encoding repair verification
 
 The fresh Git-free test-only repair candidate `5c4543b` passed all five affected tests under a confirmed cp1252 default (**5 passed in 13.75 seconds**) and UTF-8 mode (**5 passed in 11.34 seconds**). The full suite then ran once with the README command: **220 passed in 92.36 seconds**. Assertions and expected values are unchanged; only five exported-HTML test reads now specify `encoding='utf-8'`, matching the existing writer. This fixes test decoding, not export generation. Exact commands, environment probes and logs are in [the repair evidence](documentation/evidence/encoding-repair/README.md). The subsequent Markdown/evidence revision preserves the tested application/test tree.
 
@@ -1134,9 +1155,9 @@ Exact deployed SHA remains unverified: no attributable existing hosted startup l
 
 No independent audio listening was available. Separately supplied review covers the user/alternatives around 0:00–0:22, channel comparison/limits, chosen option 3:49–3:57 and next action 4:03–4:11. The coordinator's independently unchecked audio spans the full approximately 0:00–4:44 recording. In particular, no exhaustive narrated-action log exists for 0:22–3:49, 3:57–4:03 or 4:11–4:44; this does not assert those portions are defective. Existing frame inspection is not relabeled as audio review.
 
-A different historical 46×18 Mexico CSV was successfully compared across 828 cells to saved prepared-data output in the prior audit; it is not the exact missing CSV/HTML pair named in Section 4.4. Available source ledgers and export checks support the numerical/payout results in their stated scopes, without independently proving that unlocated pair's field-by-field equality. No evidence was invented.
+Section4.4 now relies only on the recovered CSV/HTML checks in their actual scopes. The unlocated pair’s exact field-by-field claim was removed from the report’s evidentiary claims; its provenance remains in the internal record. Independent source ledgers continue to support the numerical results.
 
-Both PDFs deliberately remain unchanged. Regeneration, visual inspection and final page reconciliation are required after all Markdown revisions are final; this working package is not submission-ready.
+<!-- Both PDFs intentionally unchanged. Rebuild/reconcile/visually inspect after this content is final; see documentation/PDF-HANDOFF.md. -->
 
 
 [ref-001]: https://github.com/edijiang0431/project/blob/57465d4a53038c5163b19d8eb3793c6b37fafac8/00-vision.md

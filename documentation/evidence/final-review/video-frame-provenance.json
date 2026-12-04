@@ -1,0 +1,146 @@
+{
+  "source": "Earlier independent reviewerA extraction, re-inspected as saved contact sheets; not a new video decode or audio review",
+  "original_demo_sha256": "650f8347f95a9fad671514c8dacc7d5b3d5c5e318f8b4a865b174a6050f65179",
+  "frames": [
+    {
+      "saved_frame": "video-001.png",
+      "seconds": 5,
+      "sha256": "eac9df2a58dc962304f304a915e0535849705346ebac40c1cda1efbf823ab7b6"
+    },
+    {
+      "saved_frame": "video-002.png",
+      "seconds": 15,
+      "sha256": "3d195caa64de8419385ee6873f05e57644f6269260c90811b30685f34bf8fd06"
+    },
+    {
+      "saved_frame": "video-003.png",
+      "seconds": 25,
+      "sha256": "a10386b5f73bf3a7e072eea198b6f0f2d8dde581a8df77a2457ebdff968518e4"
+    },
+    {
+      "saved_frame": "video-004.png",
+      "seconds": 35,
+      "sha256": "3a1c23f0a13038c5103728568340f17691be5c0eeb82ae180e563c8b527ed82b"
+    },
+    {
+      "saved_frame": "video-005.png",
+      "seconds": 45,
+      "sha256": "d4f156f8babeed48a62446093b2c68e28146a33b05effb089af9d8323f1ce895"
+    },
+    {
+      "saved_frame": "video-006.png",
+      "seconds": 55,
+      "sha256": "d40f858ef928012b0862edc682ade90b2eb8471030e844b467031d3d16d07726"
+    },
+    {
+      "saved_frame": "video-007.png",
+      "seconds": 65,
+      "sha256": "574b9361ed7a7158abb4701f4f235ad1cf4c07208c1e99a0d9338eec068921b9"
+    },
+    {
+      "saved_frame": "video-008.png",
+      "seconds": 75,
+      "sha256": "7e5798856e61d66327ece34303f9bfb3f74b1ac55e0f591cc4bdc60e755f30cb"
+    },
+    {
+      "saved_frame": "video-009.png",
+      "seconds": 85,
+      "sha256": "e9ed6e10ae6d4b32c0490546c3ef73f352b0533b4a7536b8f26e204ae9c97c6f"
+    },
+    {
+      "saved_frame": "video-010.png",
+      "seconds": 95,
+      "sha256": "08c2ba7c3d4dff153aea04ce9270c0f30d542414c8be2ab558f62be41615001f"
+    },
+    {
+      "saved_frame": "video-011.png",
+      "seconds": 105,
+      "sha256": "f4be3cd4997bdab2f42bb4083b0a33d98fa9dffb049cca2df0352fc8e80b3a97"
+    },
+    {
+      "saved_frame": "video-012.png",
+      "seconds": 115,
+      "sha256": "5aa9b9496efc5ef929a5be674a201ddf1670cb59afe15f944c9273ac2bdf12d6"
+    },
+    {
+      "saved_frame": "video-013.png",
+      "seconds": 125,
+      "sha256": "0adfbe5ed22ae20f9f88afc8d45a2cf20b7225b68c22bc78e054795ad986f112"
+    },
+    {
+      "saved_frame": "video-014.png",
+      "seconds": 135,
+      "sha256": "1c979f8356c28b2830f5e840f89185a1c93a2df3399792444a42a6be5cd4b048"
+    },
+    {
+      "saved_frame": "video-015.png",
+      "seconds": 145,
+      "sha256": "12bb323139e004627a8b86c2bf48fd16032e0a950c6dbb354a8ec86a4b27d445"
+    },
+    {
+      "saved_frame": "video-016.png",
+      "seconds": 155,
+      "sha256": "6e5f338f8a983a656197a245b5f59f86e0e3e79c027e686b9e487c80954dff1b"
+    },
+    {
+      "saved_frame": "video-017.png",
+      "seconds": 165,
+      "sha256": "0515bc72a9361afddfd868840ac0ca1b646581a2cebd11af097070548f06d550"
+    },
+    {
+      "saved_frame": "video-018.png",
+      "seconds": 175,
+      "sha256": "4b5269731fcb8d532f8bdb84e41ce02ffa0ef770655bf6cba10c609cba471df3"
+    },
+    {
+      "saved_frame": "video-019.png",
+      "seconds": 185,
+      "sha256": "94f7832025b5873c876287a182940382cede348c3bbfd7f784fd75ced22b2879"
+    },
+    {
+      "saved_frame": "video-020.png",
+      "seconds": 195,
+      "sha256": "8e3eae8b8daed870e223bc4f4cc158438df4a430bf313664e25bba09fa34c9d8"
+    },
+    {
+      "saved_frame": "video-021.png",
+      "seconds": 205,
+      "sha256": "93de5a1f3a150c6d4465e286daa64e0bb0e89d489ccbeacaa4d8d1ff8c24e62e"
+    },
+    {
+      "saved_frame": "video-022.png",
+      "seconds": 215,
+      "sha256": "912f9a765db3c7271428e435d4490d98e1de0dd1dd719459ab2ae09ea5aa6b9b"
+    },
+    {
+      "saved_frame": "video-023.png",
+      "seconds": 225,
+      "sha256": "edab6374e05e1fbac595fc3c3224e0b000b4e9df9039df7ca1ad62dae2fcd81d"
+    },
+    {
+      "saved_frame": "video-024.png",
+      "seconds": 235,
+      "sha256": "40bb70eb75213485b206251e95ccf92bc0180c0cea24cf2ff05054286e43b5ed"
+    },
+    {
+      "saved_frame": "video-025.png",
+      "seconds": 245,
+      "sha256": "5429c7c8ffdef3f996596d4d17e89ba5f415a1b9ae66d55e537c638a779ca967"
+    },
+    {
+      "saved_frame": "video-026.png",
+      "seconds": 255,
+      "sha256": "c9d57a6250d04bb7365410df701c82ecbcb870d177a50296803a1fcfa2be7d01"
+    },
+    {
+      "saved_frame": "video-027.png",
+      "seconds": 265,
+      "sha256": "6770bca40e910b2cd2f20899c4661b6091f8ab6abb03b08f2e6eaf54c48f42ef"
+    },
+    {
+      "saved_frame": "video-028.png",
+      "seconds": 275,
+      "sha256": "ad863c92300c5dfa5becc7eacd1f4ca1aaba17773e60756a270800626c9fd88e"
+    }
+  ]
+}

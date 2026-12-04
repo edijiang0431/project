@@ -1,0 +1,142 @@
+{
+  "scope": "Physical hashes rechecked; numerical/row comparisons reuse December4 independent audit of00b1206. Runtime/calculation/data unchanged since that audit. No new download/export/original-source computation.",
+  "records": [
+    {
+      "kind": "csv",
+      "filename": "2026-12-02T04-54_export.csv",
+      "bytes": 7293,
+      "sha256": "1a2ce79492188ff77e736221a0d501841e6dcdfa0ea42bf76025d5eebdbe45ff",
+      "hash_rechecked_date_pacific": "2026-12-04",
+      "reused_comparison": {
+        "bytes": 7293,
+        "sha256": "1a2ce79492188ff77e736221a0d501841e6dcdfa0ea42bf76025d5eebdbe45ff",
+        "prefix_hex": "efbbbf",
+        "rows": 46,
+        "columns": 18,
+        "field_comparisons": 828,
+        "numeric_comparisons": 368,
+        "all_cells_equal_by_id": true,
+        "first_ids": [
+          "1212256111",
+          "1212255188",
+          "1212255189"
+        ],
+        "payout_counts": {
+          "Cash": 31,
+          "Bank account": 14,
+          "Own/partner Bank account": 1
+        },
+        "payout_ascending": true,
+        "contains_basket_column": false
+      },
+      "original_filesystem_mtime_utc_not_download_date": "2026-12-02T04:54:31.660519123+00:00"
+    },
+    {
+      "kind": "csv",
+      "filename": "2026-12-02T05-04_export.csv",
+      "bytes": 850,
+      "sha256": "ccfac59110a91b1104581706ae44cab24384dd53d2288596ca534f6ad87d28b4",
+      "hash_rechecked_date_pacific": "2026-12-04",
+      "reused_comparison": {
+        "bytes": 850,
+        "sha256": "ccfac59110a91b1104581706ae44cab24384dd53d2288596ca534f6ad87d28b4",
+        "prefix_hex": "efbbbf",
+        "rows": 3,
+        "columns": 18,
+        "field_comparisons": 54,
+        "numeric_comparisons": 24,
+        "all_cells_equal_by_id": true,
+        "first_ids": [
+          "1212255417",
+          "1212255489",
+          "1212255632"
+        ],
+        "payout_counts": {
+          "Cash": 2,
+          "Bank account": 1
+        },
+        "payout_ascending": false,
+        "contains_basket_column": false
+      },
+      "original_filesystem_mtime_utc_not_download_date": "2026-12-02T05:04:45.969649315+00:00"
+    },
+    {
+      "kind": "html",
+      "filename": "remitright_briefing_20261203_014134_a84411b981e8.html",
+      "bytes": 135734,
+      "sha256": "c96e6f62f160d40f747ac9c39ac09ab99197533d30c0c74cc2efd15ce1418b70",
+      "hash_rechecked_date_pacific": "2026-12-04",
+      "reused_comparison": {
+        "bytes": 135734,
+        "sha256": "c96e6f62f160d40f747ac9c39ac09ab99197533d30c0c74cc2efd15ce1418b70",
+        "prefix_hex": "3c2164",
+        "rows": 46,
+        "ids_order_cost_payout_exact": true,
+        "utf8_declared": true,
+        "non_ascii_codepoints": [
+          183,
+          8212,
+          8226
+        ],
+        "caution_snippets": [
+          "Mexico: 2 of 46 selected historical quotes have a negative total cost. Lowest: -2.44% (service 1212256148, 2025 Q3). Check the original quote and current terms before treating a negative value as an available saving.</p><h2>Corridor comparison</h2><p>Scores support staff judgment; staff decide prior"
+        ],
+        "exported_case_cautions_present": true
+      },
+      "original_filesystem_mtime_utc_not_download_date": "2026-12-03T01:42:20.676951408+00:00"
+    },
+    {
+      "kind": "html",
+      "filename": "remitright_briefing_20261203_014309_8e78a64c660d.html",
+      "bytes": 125770,
+      "sha256": "09c5fea5eeb47504b5c624198c09dc24401b6325eaf49cd8105f69e861dac9a7",
+      "hash_rechecked_date_pacific": "2026-12-04",
+      "reused_comparison": {
+        "bytes": 125770,
+        "sha256": "09c5fea5eeb47504b5c624198c09dc24401b6325eaf49cd8105f69e861dac9a7",
+        "prefix_hex": "3c2164",
+        "rows": 31,
+        "ids_order_cost_payout_exact": true,
+        "utf8_declared": true,
+        "non_ascii_codepoints": [
+          183,
+          8212,
+          8226
+        ],
+        "caution_snippets": [
+          "</p></details><section><h3>Historical quoted cost exceeds the nominal amount sent: 1 selected quotes</h3><p class=\"notice\">Published values are retained; their accuracy has not been independently established. Check the original quote before citation. The USD equivalent is the published percentage mu"
+        ],
+        "exported_case_cautions_present": true
+      },
+      "original_filesystem_mtime_utc_not_download_date": "2026-12-03T01:44:01.497757196+00:00"
+    },
+    {
+      "kind": "html",
+      "filename": "remitright_briefing_20261203_014538_65964bc3c4b8.html",
+      "bytes": 109097,
+      "sha256": "0535b794ad12ad62807f07e440e236dc7cc33e9214ca5e32fbb6245a36c4812f",
+      "hash_rechecked_date_pacific": "2026-12-04",
+      "reused_comparison": {
+        "bytes": 109097,
+        "sha256": "0535b794ad12ad62807f07e440e236dc7cc33e9214ca5e32fbb6245a36c4812f",
+        "prefix_hex": "3c2164",
+        "rows": 4,
+        "ids_order_cost_payout_exact": true,
+        "utf8_declared": true,
+        "non_ascii_codepoints": [
+          183,
+          8211,
+          8212,
+          8226
+        ],
+        "caution_snippets": [
+          "lass=\"notice\"><p>Treat quarterly medians based on 1–5 eligible cost quotes cautiously; this rule does not establish statistical reliability.</p><ul><li>Cuba: 2025 Q3 (4)</li></ul></div><img alt=\"Selected-period median cost and non-transparent quote share; missing quarters break lines\" src=\"data:imag"
+        ],
+        "exported_case_cautions_present": true
+      },
+      "original_filesystem_mtime_utc_not_download_date": "2026-12-03T01:46:24.691629410+00:00"
+    }
+  ],
+  "historical_observation_dates": "CSV:December1Pacific/December2UTC; HTML:December2Pacific/December3UTC. These come from recorded browser context, not inferred from mtime.",
+  "comparison_distinction": "828CSVcells compared to saved prepared-data output; NOT828cells in the missing exact CSV/HTML pair."
+}
