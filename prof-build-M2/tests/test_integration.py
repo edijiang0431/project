@@ -19,7 +19,7 @@ def test_preview_export_complete_and_escaping(quotes,prep,tmp_path):
     assert '&lt;script&gt;' in html and '<script>' not in html
     one=export_briefing(a,tmp_path); two=export_briefing(a,tmp_path)
     assert one!=two and one.exists() and two.exists()
-    text=one.read_text()
+    text=one.read_text(encoding='utf-8')
     assert 'Showing 6 of 6 service rows' in text
     assert 'data:image/png;base64,' in text
     assert not re.search(r'<(?:script|link)\b|src="https?://',text)
@@ -77,7 +77,7 @@ def test_large_preview_and_changes_do_not_limit_export(quotes,prep,tmp_path):
     assert 'Showing 100 of 120 service rows' in default
     assert 'Showing 3 of 120 service rows' in custom
     assert len(a.provider_details)==120
-    assert 'Showing 120 of 120 service rows' in export_briefing(a,tmp_path).read_text()
+    assert 'Showing 120 of 120 service rows' in export_briefing(a,tmp_path).read_text(encoding='utf-8')
 
 def test_selected_destination_empty_quarter_and_empty_result(quotes,prep,tmp_path):
     q=quotes.copy(); q.loc[q.destination_code.eq('IND'),'period']='2024_3Q';q.period_start=q.period.map(period_start)
@@ -88,6 +88,6 @@ def test_selected_destination_empty_quarter_and_empty_result(quotes,prep,tmp_pat
     fig=make_figures(a)[0]
     assert np.isnan(fig.axes[0].lines[0].get_ydata()[2])
     empty=calculate_summaries(f.iloc[:0],200,pd.DataFrame(columns=RELEVANCE),ScoringWeights(),ps,['MEX'],ps,ds,prep)
-    html=export_briefing(empty,tmp_path).read_text()
+    html=export_briefing(empty,tmp_path).read_text(encoding='utf-8')
     assert 'No matching quotes' in html and 'Showing 0 of 0 service rows' in html and 'Mexico (MEX)' in html
     assert '<img' not in html

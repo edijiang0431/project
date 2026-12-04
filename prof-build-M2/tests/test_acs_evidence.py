@@ -87,7 +87,7 @@ def test_ui_requires_load_then_update_and_exports_provenance(quotes, prep, tmp_p
     assert result.corridor_summary.campaign_priority_score.notna().all()
     assert result.corridor_summary.iloc[0].relevance_normalized == pytest.approx(1141433 / 3279681)
     args = ([], ['MEX'], 200, default_weights(COMMUNITY_MODE), app.session_state['relevance'])
-    html = session.export(*args, scoring_mode=COMMUNITY_MODE, output_dir=tmp_path).read_text()
+    html = session.export(*args, scoring_mode=COMMUNITY_MODE, output_dir=tmp_path).read_text(encoding='utf-8')
     assert 'ACS community-size proxy' in html
     assert 'MOE +/-9233' in html
     assert '2020–2024' in html

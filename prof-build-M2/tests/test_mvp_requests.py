@@ -150,7 +150,7 @@ def test_new_evidence_sections_export_and_dont_mutate_input(real_data, tmp_path)
     with pytest.raises(ValueError, match='Export blocked'):
         session.export(selected, ['MEX'], 200, weights, relevance, tmp_path, scoring_mode=COST_MODE)
     path = session.export(selected, ['MEX'], 200, weights, relevance, tmp_path, scoring_mode=COST_MODE, calendar_window=window)
-    html = path.read_text()
+    html = path.read_text(encoding='utf-8')
     for text in ['Key findings and evidence readiness', 'Internet-access discussion checklist', 'Usable-cost coverage', 'Visible-fee distribution', 'Channel median difference in dollars', 'component_total_usd', 'Requested calendar window', prep.prepared_sha256]:
         assert text in html
     assert html.index('Key findings and evidence readiness') < html.index('<h2>Corridor comparison')
