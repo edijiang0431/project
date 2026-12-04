@@ -2,6 +2,8 @@
 from hashlib import sha256
 from io import BytesIO
 from pathlib import Path
+import re
+import subprocess
 
 import pandas as pd
 import streamlit as st
@@ -30,6 +32,25 @@ ROOT = Path(__file__).resolve().parent
 DATA = ROOT / 'data' / 'rpw_usa_clean.csv.gz'
 EVIDENCE = ROOT / 'inputs' / 'community_relevance.csv'
 ACS_EVIDENCE = ROOT / 'inputs' / 'acs_b05006_la.csv'
+
+
+@st.cache_resource(show_spinner=False)
+def log_runtime_commit():
+    """Record the checkout used by the running app when Git metadata is available."""
+    try:
+        result = subprocess.run(
+            ['git', 'rev-parse', '--verify', 'HEAD'],
+            cwd=ROOT,
+            capture_output=True,
+            text=True,
+            timeout=2,
+            check=True,
+        )
+    except (OSError, subprocess.SubprocessError):
+        return
+    commit = result.stdout.strip()
+    if re.fullmatch(r'[0-9a-f]{40}', commit):
+        print(f'RemitRight LA runtime commit: {commit}', flush=True)
 
 
 def table(data, name, undisclosed=None, scope="Saved analysis results; selections shown under Saved analysis apply.", cautions=()):
@@ -434,6 +455,7 @@ def export_controls():
 
 def main():
     st.set_page_config(page_title='RemitRight LA', page_icon=':material/currency_exchange:', layout='wide')
+    log_runtime_commit()
     st.title('RemitRight LA')
     st.write('Historical U.S. remittance evidence for staff-selected outreach research. Mexico is illustrative, not a recommendation.')
     st.caption('Historical sampled quotes, not live prices. Check current prices and community relevance before publishing.')
