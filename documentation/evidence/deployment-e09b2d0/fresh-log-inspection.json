@@ -1,0 +1,21 @@
+{
+  "original_filename": "logs-edijiang0431-project-feature-mvp-change-requests-prof-build-M2-streamlit_app.py-2026-12-04T21_07_33.935Z.txt",
+  "bytes": 17295,
+  "sha256": "bedf9d3be9239ba7efe02a97d41e7cb6f0ea36feee3ccf1440cd80f599ab4b36",
+  "lines": 452,
+  "timezone": "UTC explicit header",
+  "app_url": "https://project-c2b8ykvnwmkqm8o59iqymy.streamlit.app/",
+  "branch": "feature/mvp-change-requests",
+  "entrypoint": "prof-build-M2/streamlit_app.py",
+  "new_startup_utc": "2026-12-04T21:06:39Z",
+  "new_startup_pacific": "2026-12-04T13:06:39-08:00",
+  "new_server_utc": "2026-12-04T21:07:02.493Z",
+  "runtime_sha": "e09b2d02bf877b47b347573e9a5191694d59f307",
+  "sha_line_timestamp": null,
+  "sha_line_context": "Untimestamped final line after21:07:02.493UTC serverstart; filenameexport21:07:33.935Z is exportmetadata,not exactSHAlineeventtime.",
+  "export_filename_utc": "2026-12-04T21:07:33.935Z",
+  "later_entries": "None after new runtimeSHA in suppliedlog; no perpetual/current-after-export claim.",
+  "old_runtime_history_retained": "7dbb343 startup05:32:50UTC earlier in samefile; superseded by newstartup/runtimeentry",
+  "redaction": "No detected credentials/privatekeys/tokens; byte-identicalcopy retained",
+  "live_checks": "Completed separately after this log inspection; live-download-checks.json failures=0. See README.md for scope."
+}

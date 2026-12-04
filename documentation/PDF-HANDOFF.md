@@ -1,3 +1,5 @@
+> Current status: e09b2d0 is verified live; affected figures are refreshed. This file retains historical implementation/build evidence. Follow [FINAL-LIVE-HANDOFF.md](FINAL-LIVE-HANDOFF.md) for current video/PDF gates. Existing PDFs remain unchanged and out of sync.
+
 > Superseded as current status by the local presentation candidate. The build below is valid historical e3592d7 evidence. Both PDFs remain byte-identical to that baseline and are temporarily out of sync with current Markdown. No regeneration in this task. Follow [the current final-live/recording handoff](PRESENTATION-REMEDIES-HANDOFF.md) before a future authorized build.
 
 # Final document build record — December 4, 2026

@@ -1,6 +1,6 @@
 # Response to the professor’s RemitRight LA feedback
 
-> Local candidate wording, not deployed or PDF-final. The retained seven-page response-letter.pdf remains at e3592d7. Numeric report links currently address the retained baseline report and must be reconciled after final-live refresh and a separately authorized PDF build.
+> **Live presentation verified; final media/PDF assembly pending.** The editable sources describe the verified e09b2d0 public release. The existing 50-page validation.pdf and seven-page response-letter.pdf remain unchanged baseline PDFs and are temporarily out of sync with Markdown. Edison is preparing a replacement demo; the original demo.mp4 is preserved. Do not submit this intermediate document set. Regenerate/reconcile/visually inspect both PDFs only after final video information and Markdown are settled; no final ZIP has been created. Numeric report locators below still address the retained baseline and must be regenerated from the final report page map.
 
 <!-- Final report page locators are generated from the report page map; build evidence in documentation/PDF-HANDOFF.md. -->
 
@@ -8,9 +8,9 @@ December 4, 2026. This letter refers to validation.pdf, reconstructed from the s
 
 <!-- All20numeric page locators are reconciled by documentation/reconcile_report_pages.py. -->
 
-The responses distinguish implementation, numerical verification, recorded live observations and remaining limits. Recorded hosted runtime and the historical numerical application baseline are `7dbb3432b7faeff3dd6fd1c89057fd39c1e3a491`; the only application change from57465d4 is startup logging. The local candidate additionally changes result publication and standard semantic table presentation, not source data, formulas, normalization, weights or internal scores. The prior five explicit UTF-8 test reads remain; their assertions and expected values were not changed by the encoding repair. New local presentation regressions are separate.
+The responses distinguish implementation, independent numerical verification, public observations and limits. The verified public release is `e09b2d02bf877b47b347573e9a5191694d59f307`. It changes result publication and standard semantic presentation without changing calculations,data,dependencies,weights or internal scores. The five UTF-8 reads in three test files remain; their repair did not change assertions or fix export generation. New presentation regressions are separate.
 
-The [preserved owner log and configuration capture](documentation/evidence/deployment-2026-12-04/README.md) identify the README public app,edijiang0431/project,watched branch feature/mvp-change-requests and entrypoint prof-build-M2/streamlit_app.py. Startup is December4,05:32:50UTC (=December3,21:32:50PST). The SHA line is untimestamped,between05:33:08.564UTC serverstart and17:54:09.412UTC warning. No later startup,pull or differentSHA appears. The export filename carries19:36:45.424UTC; the configuration capture is undated. Evidence supports that recorded context,not an indefinitely current deployment or state after the supplied export. No restart,redeployment or settings change was performed. Optional dispositions below are current decisions,not invented historical ones.
+The [supplied original startup log](documentation/evidence/deployment-e09b2d0/streamlit-log-20261204T210733Z-original.txt) identifies the public app, watched `feature/mvp-change-requests` branch and `prof-build-M2/streamlit_app.py` entrypoint. New startup: December 4, 2026, 21:06:39 UTC (13:06:39 PST); server start: 21:07:02.493 UTC. Its final untimestamped runtime line records `e09b2d02bf877b47b347573e9a5191694d59f307`. No later deployment appears in this log. The 21:07:33.935Z filename is export metadata, not the exact SHA-line time or proof of an indefinitely later state. Earlier 7dbb343 entries and the [earlier configuration capture](documentation/evidence/deployment-2026-12-04/README.md) remain historical evidence. Public behavior and actual downloads were checked separately after the new startup; identity is not inferred solely from visible features. Optional dispositions below remain current decisions, not invented historical ones.
 
 ## R1.1 — Show how each quote is paid out
 
@@ -57,9 +57,9 @@ Report section: §1.6.
 
 ## R4.1 — Show selections in every case screenshot
 
-**Applied-selection captures are present in the supplied report.** The case figures record the December 2 public session, including both Lea baskets. Their date is retained rather than relabeled as captures after the reported later logging update. A new unedited December 4 image for the IFAD case shows the all-destination selector, quarter, basket, scoring mode, ranking headers, Afghanistan’s row and both relevant small-sample cautions together.
+**Applied-selection final-live captures refreshed.** December 4 public-release figures show Elena’s applied window/pooled and quarterly results, Ana’s channels/gap, the six-row Western Union payout view, both Lea baskets, IFAD’s descriptive ranking with separate policy/caution capture, and the automatic default. Original assets remain historical. Runtime identity comes from the supplied log plus separately observed behavior, not screenshot appearance alone.
 
-Evidence: `report-assets/live-ranking-complete.jpg`, existing case figures and screenshot evidence records.
+Evidence: `report-assets/final-live-e09b2d0/manifest.json`, existing case figures and screenshot evidence records.
 
 Report section: Part 2, all five case figures.
 
@@ -84,7 +84,7 @@ Report section: §3.9 and main-results crosswalk (Appendix A).
 
 **Implemented and supported by recorded deliberate failures.** The R6 mapping covers 13 main-result groups and 38 deliberate faults: 37 assertion failures and one production selection-guard rejection, followed by restored passing checks. Separate quarterly mean-for-median evidence includes wrong results 3.6667 instead of 1 and 30 instead of 15. Other recorded failures include a channel mean of 4.381724137931035 instead of the expected 4.01 and incorrect dollar scaling.
 
-Evidence: `verification/r6/README.md`, raw mutation/restoration logs and tests. The correct-code suite recorded **220 passes in 91.30 seconds** on the Git-free `7dbb343` snapshot. This baseline pass is separate from the historical fault injections, which were not needlessly repeated after documentation-only changes. The fresh test-only repair candidate separately passed all 220 tests in 92.36 seconds; calculation assertions and mutation targets remain unchanged. The evidence is bounded to the demonstrated mechanisms, not universal protection against every possible error.
+Evidence: `verification/r6/README.md`, raw mutation/restoration logs and tests. The correct-code suite recorded **220 passes in 91.30 seconds** on the Git-free `7dbb343` snapshot. This baseline pass is separate from the historical fault injections. The current presentation candidate recorded 247 passes in 87.33 seconds; unchanged numerical mutation targets did not need replay. The fresh test-only repair candidate separately passed all 220 tests in 92.36 seconds; calculation assertions and mutation targets remain unchanged. The evidence is bounded to the demonstrated mechanisms, not universal protection against every possible error.
 
 Report section: §4.1 and test-change inventory (Appendix B).
 
@@ -108,7 +108,7 @@ Report section: §4.2–4.4.
 
 ## R8.1 — Final-live decision video
 
-**Original final recording retained, approximately 4:44.**
+**Historical original retained, approximately 4:44; final live replacement pending Edison.**
 
 - **a) Narration/actions:** Independent frame inspection observes readable channel values, the 0.59-percentage-point/USD 1.18 comparison, provider inspection and HTML creation. The supplied narration/screen-review summary identifies key decision passages; it does not itself enumerate every narrated action. Complete action-to-screen coverage is not claimed from that summary alone.
 - **b) User decision and next step:** A separately supplied review of transcribed narration and screen content identifies the user and alternatives, the chosen option at approximately **3:49–3:57**, and the next action at **4:03–4:11**. This is supplied review evidence, distinct from independent visual inspection; no independent coordinator audio review or invented transcript quotation is claimed.
@@ -121,10 +121,10 @@ Report section: §4.4.1 and feedback-disposition appendix (R8).
 
 ## R9.1 — Opening readability
 
-**Implemented locally with standard semantic tables; final-live verification pending.**
+**Implemented and verified on the public release with standard semantic tables.**
 
 - **a) Startup:** A fresh session automatically shows the default Mexico results, with 46 eligible quotes and median 4.485%, without requiring Update.
-- **b) Numbers:** The local candidate replaces affected numeric grids with standard semantic tables whose actual cell text is formatted. Existing raw-value sort/pagination is retained and explicit CSV downloads preserve full precision across all current-view pages. There is no affected numeric-grid alternate. Native grid menus/fullscreen/header sorting are replaced by labeled controls. Local DOM/accessibility-tree and keyboard checks are evidence for the candidate, not a screen-reader or new live-deployment claim. Exact machine-readable exports intentionally retain precision.
+- **b) Numbers:** The deployed release replaces affected numeric grids with standard semantic tables whose actual cell text is formatted. Existing raw-value sort/pagination is retained and explicit CSV downloads preserve full precision across all current-view pages. There is no affected numeric-grid alternate. Native grid menus/fullscreen/header sorting are replaced by labeled controls. Public DOM/accessibility-tree and keyboard checks confirm formatted cells; actual screen-reader testing is not claimed. Exact machine-readable exports intentionally retain precision.
 - **c) Headers:** Result tables use meaningful labels and units in place of code-derived headers.
 
 Evidence: startup/display/accessibility tests and recorded public observations.
@@ -177,11 +177,11 @@ Report section: §2.1 verification and feedback-disposition appendix (R10).
 
 ## O6 — Score interpretation
 
-**Current decision: retain the limitation explanation and defer additional scenario/ceiling UI; subsequent local remedy: suppress the redundant combined result under a narrow saved-result policy.** The stated arithmetic is correct: S = (2/3) relative cost + (1/3) non-transparent quote share. In 2025 Q3 all 1,010 quotes across 42 corridors are transparent. The disclosure term is therefore zero, and the retained internal combined-score order is exactly cost order. The local candidate withholds Score/status and weighted contributions in summary, technical and HTML views when the narrow rule applies, showing costs/counts/disclosure separately. Configured weights, calculations and row order remain unchanged. This is not yet deployed.
+**Current decision: retain the limitation explanation and defer additional scenario/ceiling UI; subsequent deployed remedy: suppress the redundant combined result under a narrow saved-result policy.** The stated arithmetic is correct: S = (2/3) relative cost + (1/3) non-transparent quote share. In 2025 Q3 all 1,010 quotes across 42 corridors are transparent. The disclosure term is therefore zero, and the retained internal combined-score order is exactly cost order. The deployed release withholds Score/status and weighted contributions in summary, technical and HTML views when the narrow rule applies, showing costs/counts/disclosure separately. Configured weights, calculations and row order remain unchanged. Verified public behavior and saved HTML confirm this publication policy.
 
 Disclosure is not constant throughout the supported data. Read-only prepared-data calculations for all corridors, USD 200 and the same weights in 2017 Q1 and 2021 Q1 found varying disclosure shares and combined orders different from cost-only orders, with the cost reference held fixed. The existing original-workbook ledger separately corroborates Mexico’s 2017 Q1 share of 1/26. The newer diagnostic ranking comparisons are prepared-data checks, not a new original-source verification or new priority recommendation.
 
-This bounds the finding. The local publication remedy addresses the demonstrated redundant result; it does not establish validated weights or universal composite-score rubric compliance. Other modes, nonzero constant disclosure and unavailable components are not silently reinterpreted. No formula, default period or data was changed to find a more favorable example. Additional scenario/ceiling interfaces are deferred. **Browser behavior after typing an out-of-range weight such as 1.5 remains explicitly unverified**; it is not claimed repaired or reproduced.
+This bounds the finding. The deployed publication remedy addresses the demonstrated redundant result; it does not establish validated weights or universal composite-score rubric compliance. Other modes, nonzero constant disclosure and unavailable components are not silently reinterpreted. No formula, default period or data was changed to find a more favorable example. Additional scenario/ceiling interfaces are deferred. **Browser behavior after typing an out-of-range weight such as 1.5 remains explicitly unverified**; it is not claimed repaired or reproduced.
 
 Evidence: component/default-weight implementation; `documentation/evidence/combined-score-evidence.json`; existing original-source ledger.
 
@@ -210,23 +210,25 @@ uv run pytest -q --basetemp ../../pytest-temp
 
 For a POSIX shell, set `export PYTHONUTF8=1` before the same pytest command. The new full-suite run and both encoding-mode checks were on Windows; a fresh POSIX or genuine GBK-default host run is not claimed. The explicit arguments now repair the five reads themselves; the environment setting is retained for consistency. No export-generation fix, universal portability guarantee or rubric-compliance guarantee is implied. The prior 220-pass/91.30-second run remains a separate pre-repair record.
 
-The original approximately 4:44 recording addresses the earlier duration issue; supplied narration-review evidence and independent frame observations are described separately under R8. The video bytes remain unchanged.
+The original approximately 4:44 recording is retained as historical evidence of the earlier duration response; the final live replacement is pending Edison. supplied narration-review evidence and independent frame observations are described separately under R8. The video bytes remain unchanged.
 
 [Report pp. 46, 49–50](validation.pdf#page=46) <!-- report-source-pages: 42,45 -->
 
 ## Remaining qualifications
 
-All optional dispositions are recorded as current decisions. The historical latest-quarter combined result had the stated one-varying-input rubric exposure. The local candidate suppresses its publication under the authorized narrow rule; live verification and acceptance remain pending, and documentation does not guarantee compliance. Supplied host evidence now supports recorded7dbb343/source configuration within its documented chronology,not an indefinitely current deployment. The supplied video review identifies the stated key decision passages but its summary alone does not enumerate every narrated action. Typed-weight behavior remains unverified. The explicit test-only encoding repair is implemented and verified as described under O9. Source accuracy, sampling identities, rate units and component conventions remain unresolved where recorded.
+All optional dispositions are recorded as current decisions. The historical latest-quarter combined result had the stated one-varying-input rubric exposure. The deployed release suppresses its publication under the authorized narrow rule; public verification passed, while rubric interpretation remains uncertain, and documentation does not guarantee compliance. The fresh owner log supports recorded e09b2d0 and its watched source within the documented startup chronology; separate public checks confirm release behavior. The supplied video review identifies the stated key decision passages but its summary alone does not enumerate every narrated action. Typed-weight behavior remains unverified. The explicit test-only encoding repair is implemented and verified as described under O9. Source accuracy, sampling identities, rate units and component conventions remain unresolved where recorded.
 
 The exact CSV/HTML pair originally named in the supplied report remains unlocated; its unsupported pairwise-equality claim is no longer used in the report. The recovered 46×18 CSV/three-row MoneyGram CSV and Mexico/Nepal/Cuba HTMLs support the saved values, payouts, cautions and complete-record scope actually audited, as described in report §4.4. The full CSV’s 828 cells were compared to saved results, not to the missing HTML. Original-source ledgers and the separate recorded verification outputs remain distinguishable from that record. Neither passing tests, historical screenshots nor this letter establishes full feedback completion. Completed fixes and already reconciled optional items are not reopened for confirmation.
 
 
-No independent audio listening was available for any portion of the approximately 4:44 recording. The supplied review covers the stated key passages; a full action log for 0:22–3:49, 3:57–4:03 and 4:11–4:44 is not available, and none of those intervals is declared defective. Recorded runtime/source identity is now supported by the supplied host evidence; no later state is claimed. The historical risk, the local narrow publication remedy and its pending final-live verification remain distinct.
+No independent audio listening was available for any portion of the approximately 4:44 recording. The supplied review covers the stated key passages; a full action log for 0:22–3:49, 3:57–4:03 and 4:11–4:44 is not available, and none of those intervals is declared defective. Recorded e09b2d0 identity and public checks now support the deployed narrow remedy. The original-video review remains historical; Edison’s new recording and continuous audio/action sign-off remain pending.
 
 
-## Local-candidate verification and final-material handoff
+## Verified public release and final-material handoff
 
-See [actual local evidence](documentation/evidence/presentation-remedies/README.md) and [required final-live replacements/recording script](documentation/PRESENTATION-REMEDIES-HANDOFF.md). Local tests/downloads are not relabeled live checks. The full grouped quarterly warning remains once beside the chart; separate zero-eligible information remains available and is explicitly associated with all quarterly tables. Existing R5 numerical values and R6 calculation-error evidence remain valid for unchanged computation; a new source-workbook run is not claimed. Original demo and all PDF/screenshot bytes remain unchanged. R8 narration/action certification, final-live captures, PDF rebuild/visual review and page reconciliation remain pending.
+**Verified public release:** `e09b2d02bf877b47b347573e9a5191694d59f307`. Fresh default Mexico / 2025 Q3 / USD 200 results appear automatically (4.485%, 46 eligible of 46). Standard semantic cell text, numeric sorting, provider pagination 25 + 21 without overlap, “MoneyGram 2025 Q3” search 3/46, stale-setting export blocking and Update recovery to USD 500 (3.040%, 45/46) were observed. Mexico negative-cost, Cuba four-quote and Nepal 100.33% cautions remain. All-corridor 2017 Q1 retains combined-score publication with varying disclosure. Actual CSVs contain 46 original-order, 46 sorted and 3 filtered rows; complete HTMLs contain 46 Mexico, 4 Cuba, 31 Nepal and 496 all-2017-Q1 rows despite view-only search. Saved-ID/order/cost/payout comparisons report zero failures. See [live evidence](documentation/evidence/deployment-e09b2d0/README.md). This is accessibility-tree/keyboard inspection, not actual screen-reader testing or new original-workbook verification.
+
+Existing R5/R6/R10 evidence remains valid for unchanged calculations/inputs; no expensive source or mutation replay was repeated. The approved candidate full suite passed 247 tests in 87.33 seconds. The original demo and both PDFs remain unchanged; historical screenshot assets remain retained. Edison’s recording/review, final PDF rebuild/visual review and page reconciliation remain pending. See [handoff](documentation/FINAL-LIVE-HANDOFF.md).
 
 
-Local candidate final correct-code test result: **247 passed in 87.33 seconds**, after the recorded quarterly-warning duplication correction. The prior220-pass encoding/release records are historical, not this run. No original-workbook or numerical mutation replay was needed for unchanged calculations.
+Approved candidate final correct-code test result: **247 passed in 87.33 seconds**, after the recorded quarterly-warning duplication correction. The prior 220-pass encoding/release records are historical, not this run. No original-workbook or numerical mutation replay was needed for unchanged calculations.

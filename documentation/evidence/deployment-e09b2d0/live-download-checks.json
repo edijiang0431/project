@@ -1,0 +1,66 @@
+{
+  "scope": "Actual PUBLIC LIVE browser files at recorded e09b2d0 compared to saved results; not new publisher verification",
+  "prepared_sha256": "fe8d6f2921450494ca27ff9503e50e1d24f53934af1bc4bddb02566bac205910",
+  "records": [
+    {
+      "file": "mexico.html",
+      "provider_rows": 46,
+      "exact_numeric_costs": 46,
+      "ids_order_payouts_match": true,
+      "score_publication_suppressed": true,
+      "sha256": "69c0cce59a27cd133a19117051f40c58b9afd699bca68b4148c57edc7493fab6"
+    },
+    {
+      "file": "cuba.html",
+      "provider_rows": 4,
+      "exact_numeric_costs": 4,
+      "ids_order_payouts_match": true,
+      "score_publication_suppressed": true,
+      "sha256": "092bce17324759fddf2d5a21b6a3a3eaa6f1e3b2c3ac70cebad1ee11df5c9e11"
+    },
+    {
+      "file": "nepal.html",
+      "provider_rows": 31,
+      "exact_numeric_costs": 31,
+      "ids_order_payouts_match": true,
+      "score_publication_suppressed": true,
+      "sha256": "a4f4017f0bd6e1063ab7a62ca92f14d48b4ae01f29633803e4444d42096dc9aa"
+    },
+    {
+      "file": "varying-2017.html",
+      "provider_rows": 496,
+      "exact_numeric_costs": 494,
+      "ids_order_payouts_match": true,
+      "score_publication_suppressed": false,
+      "sha256": "0e32e7952c2c60172ff499439f62b84808302cc9634f7be97d8ed34f4602a9d8"
+    },
+    {
+      "file": "mexico-all.csv",
+      "rows": 46,
+      "columns": 18,
+      "exact_order_numeric_costs_payouts_match": true,
+      "capture_order": "Original saved-view order for mexico-all.csv; raw Total cost ascending across all pages for sorted and MoneyGram CSV",
+      "utf8_bom": true,
+      "sha256": "643a8d16b423476ab83c16048c023765c4e12ac8c1bf45e70f70089be78dbd12"
+    },
+    {
+      "file": "mexico-sorted.csv",
+      "rows": 46,
+      "columns": 18,
+      "exact_order_numeric_costs_payouts_match": true,
+      "capture_order": "Original saved-view order for mexico-all.csv; raw Total cost ascending across all pages for sorted and MoneyGram CSV",
+      "utf8_bom": true,
+      "sha256": "7d33ce95659097e8eb982c0e5eae9fdcc64803ffbca18ed5f61ba1227807c989"
+    },
+    {
+      "file": "mexico-moneygram.csv",
+      "rows": 3,
+      "columns": 18,
+      "exact_order_numeric_costs_payouts_match": true,
+      "capture_order": "Original saved-view order for mexico-all.csv; raw Total cost ascending across all pages for sorted and MoneyGram CSV",
+      "utf8_bom": true,
+      "sha256": "3f6781ec43a6c2a88b51fd36f55bb580fb67437039b8b2d06102ae614334079c"
+    }
+  ],
+  "failures": 0
+}

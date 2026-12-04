@@ -1,0 +1,39 @@
+{
+  "recorded_at_utc": "2026-12-04T20:58:26Z",
+  "recorded_at_pacific": "2026-12-04T12:58:26-08:00",
+  "status": "hosted_runtime_confirmed_bounded_live_checks_passed",
+  "approved_candidate": "00645cea62f6966c673b7cd16c731cc201e62387",
+  "concurrent_commit_preserved": "521ce8c336c807e6fd2dd4286547dc546985ab94",
+  "concurrent_author": "Nicharee Ratanajaratkul",
+  "concurrent_change": ".devcontainer/devcontainer.json only; preserved without execution or setting changes",
+  "published_watched_branch": "feature/mvp-change-requests",
+  "published_sha": "e09b2d02bf877b47b347573e9a5191694d59f307",
+  "published_runtime_equals_reviewed_candidate": true,
+  "integration_changes_from_reviewed_candidate": [
+    ".devcontainer/devcontainer.json"
+  ],
+  "fallback_preserved": "e3592d7eb10361d2e4456db2c66dfb3ccd88e953",
+  "full_suite_reused": "247 passed in 87.33s; no runtime/test/data/dependency difference from approved candidate",
+  "last_attributable_hosted_sha": "e09b2d02bf877b47b347573e9a5191694d59f307",
+  "actual_current_hosted_sha": "e09b2d02bf877b47b347573e9a5191694d59f307",
+  "public_observation": "Superseding the earlier delayed-update observation: actual public app shows standard semantic tables, readable accessible cell text, and the narrow saved-selection score-publication policy.",
+  "hosting_management": "share.streamlit.io shows Sign in/Continue to sign-in; no authenticated management/log access",
+  "live_downloads_new_release": "PASS: actual full/sorted/filtered Mexico CSVs 46/46/3 rows and HTML Mexico46/Cuba4/Nepal31/all2017Q1 496 records; live-download-checks.json failures=0.",
+  "final_live_figures": "Capture in progress under workspace outputs/final-live-figures-e09b2d0; original historical screenshots retained.",
+  "recording": "No usable autonomous recording/narration/audio-review capability. Human-ready exact-decision script/shotlist/review form under workspace outputs/final-live-video; no MP4.",
+  "original_demo_sha256": "650f8347f95a9fad671514c8dacc7d5b3d5c5e318f8b4a865b174a6050f65179",
+  "pdf_regeneration": false,
+  "final_zip": false,
+  "owner_action_needed": null,
+  "not_inferred": "GitHub branch tip and visible features are not treated as runtime SHA proof.",
+  "owner_latest_log_report": "Superseded by inspected original streamlit-log-20261204T210733Z-original.txt: startup21:06:39UTC, server21:07:02.493UTC, final runtime line e09b2d02bf877b47b347573e9a5191694d59f307; no later entries in supplied log.",
+  "investigation": "GitHub ls-remote rechecked e09b2d0; watched app path contains5reviewed presentation changes; no root/app .streamlit config or fileWatcher override found. Cloud management is signed out. Exact host-side cause unestablished.",
+  "logging_caveat": "log_runtime_commit is st.cache_resource: a missing later line alone is not proof of unchanged copied code. Old public UI independently corroborates missing new presentation.",
+  "documented_recovery": "Authenticated owner: share.streamlit.io workspace > existing project/feature-mvp-change-requests app overflow > Reboot > confirm Reboot. Same app/source settings; do not delete/recreate/edit settings. Then inspect fresh startup/runtimeSHA and later chronology.",
+  "references": [
+    "https://docs.streamlit.io/deploy/streamlit-community-cloud/manage-your-app/reboot-your-app",
+    "https://docs.streamlit.io/deploy/streamlit-community-cloud/manage-your-app/edit-your-app"
+  ],
+  "identity_evidence": "fresh-log-inspection.json and byte-identicalstreamlit-log-20261204T210733Z-original.txt",
+  "updated_at_utc": "2026-12-04T21:24:58.3525080Z"
+}

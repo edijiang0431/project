@@ -1,3 +1,5 @@
+> Current status: e09b2d0 is verified live; affected figures are refreshed. This file retains historical implementation/build evidence. Follow [FINAL-LIVE-HANDOFF.md](FINAL-LIVE-HANDOFF.md) for current video/PDF gates. Existing PDFs remain unchanged and out of sync.
+
 # Local presentation candidate: deployment, recording and document handoff
 
 Baseline: e3592d7eb10361d2e4456db2c66dfb3ccd88e953 on docs/final-submission-7db. Implementation branch: local/presentation-remedies-e359. The final local commit containing this file is the proposed candidate; inspect its tested-code-blobs manifest before any authorized deployment. The supplied host evidence continues to establish recorded 7dbb343 only, within its dated scope.

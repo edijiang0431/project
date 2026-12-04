@@ -1,0 +1,85 @@
+{
+  "public_url": "https://project-c2b8ykvnwmkqm8o59iqymy.streamlit.app/",
+  "runtime_sha": "e09b2d02bf877b47b347573e9a5191694d59f307",
+  "capture_date_pacific": "2026-12-04",
+  "method": "Actual public app browser viewport screenshots,1280x720; unedited JPEG bytes. File timestamps are preservation metadata, not independently signed capture times. Applied settings visible in sidebar and/or saved/table context. Original evidence retained.",
+  "figures": [
+    {
+      "file": "case-2-1-pooled.jpg",
+      "sha256": "c9ee537cfca1f933efc53598cb7f5137751afe5a54d40b651b211c9c0038ad91",
+      "bytes": 110638,
+      "capture_file_mtime_utc": "2026-12-04T21:34:01.856660+00:00",
+      "selection": "Mexico; requested2024Q4\u20132025Q3; three available quarters; USD200; Cost & disclosure; pooled4.610%,138/138."
+    },
+    {
+      "file": "case-2-1-chart.jpg",
+      "sha256": "890f0536f24d720781d06475856ec98622e3bc19288b21ea44f0c361333e4723",
+      "bytes": 76283,
+      "capture_file_mtime_utc": "2026-12-04T21:33:47.877470+00:00",
+      "selection": "Same Elena selection; zero-based quarterly chart, complete axes, missing2025Q2 gap."
+    },
+    {
+      "file": "case-2-1-values.jpg",
+      "sha256": "52f694a341e2bcffcf0d0696410283d05f9ec6d56f150c892aee3e53001fa2ff",
+      "bytes": 114652,
+      "capture_file_mtime_utc": "2026-12-04T21:31:36.845082+00:00",
+      "selection": "Same Elena selection; standard quarterly table4.62/4.715/4.485 each46; Q2Unavailable/No survey data. Gap placeholder quote counts are0, not a zero cost."
+    },
+    {
+      "file": "case-2-2-channels.jpg",
+      "sha256": "d2ab8e58508a5afdd7ce789c5e0285deaf59fc2b513699cb8cd2e214da87aded",
+      "bytes": 107186,
+      "capture_file_mtime_utc": "2026-12-04T21:22:19.755931+00:00",
+      "selection": "Mexico/2025Q3/USD200/Cost & disclosure; channel medians4.01/4.6/4.73, counts29/15/2."
+    },
+    {
+      "file": "case-2-2-gap.jpg",
+      "sha256": "3fa92449e8963763ffbd593090707786100ceb90e8f13af4f964087a2769dbcf",
+      "bytes": 98347,
+      "capture_file_mtime_utc": "2026-12-04T21:22:21.684940+00:00",
+      "selection": "Same Ana selection;0.59percentagepoints/USD1.18; two-quote channel caution."
+    },
+    {
+      "file": "case-2-3-provider.jpg",
+      "sha256": "9a56bd0f8623f46ebb648c5cb56ce92c5c1334f14d7c37173f9ab13652a9b28e",
+      "bytes": 103625,
+      "capture_file_mtime_utc": "2026-12-04T21:30:59.803464+00:00",
+      "selection": "Mexico/2025Q3/USD200/Cost & disclosure; Western Union search6/46; fourCash/twoBankaccount. Further columns remain horizontally available."
+    },
+    {
+      "file": "case-2-4-usd200.jpg",
+      "sha256": "bf5dedf57a58f1f63d1a2276551b3c7ffa31b371ab5c222bcbc5a7d8ce3fa138",
+      "bytes": 107700,
+      "capture_file_mtime_utc": "2026-12-04T21:32:30.011605+00:00",
+      "selection": "Philippines/2025Q3/USD200/Cost & disclosure; applied saved settings3.960%,58/58."
+    },
+    {
+      "file": "case-2-4-usd500.jpg",
+      "sha256": "ed6c8a5b9295e65974a1c718654529f0ed2672d1ddd0dea9b7a7ace26e421c61",
+      "bytes": 107712,
+      "capture_file_mtime_utc": "2026-12-04T21:32:41.477546+00:00",
+      "selection": "Philippines/2025Q3/USD500/Cost & disclosure; applied saved settings2.860%,57/58."
+    },
+    {
+      "file": "case-2-5-ranking.jpg",
+      "sha256": "a3d3566810a2e0d81fe1d6542416185a1aa6bab0677e0685e2dfb2b442d7aeaf",
+      "bytes": 84931,
+      "capture_file_mtime_utc": "2026-12-04T21:21:00.883147+00:00",
+      "selection": "All42destinations(empty selector)/2025Q3/USD200/Cost & disclosure; original saved order; firstfour cost rows; page1/2."
+    },
+    {
+      "file": "case-2-5-policy-cautions.jpg",
+      "sha256": "5bc5c0761c5232f58fc1a902093f7d83c0d71761d1a9c1259d7ccd47c5a46a9a",
+      "bytes": 118416,
+      "capture_file_mtime_utc": "2026-12-04T21:21:14.422193+00:00",
+      "selection": "Same IFAD selection; score-withheld notice and Cuba4/Somalia5 cautions. Paired with ranking image, not a fabricated composite."
+    },
+    {
+      "file": "opening-mexico.jpg",
+      "sha256": "de397eebe4657bd29c8308a67d4fc3dbfb2a66e1b8c0e4a60297278b7158b044",
+      "bytes": 102086,
+      "capture_file_mtime_utc": "2026-12-04T21:21:35.172193+00:00",
+      "selection": "Fresh defaultMexico/2025Q3/USD200/Cost & disclosure; automatic4.485%,46/46."
+    }
+  ]
+}

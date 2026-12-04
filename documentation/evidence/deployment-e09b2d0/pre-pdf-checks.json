@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "candidate_runtime": "e09b2d02bf877b47b347573e9a5191694d59f307",
+  "checked_markdown_files": [
+    "README.md",
+    "validation.md",
+    "response-letter.md",
+    "documentation\\FINAL-LIVE-HANDOFF.md",
+    "documentation\\evidence\\deployment-e09b2d0\\README.md"
+  ],
+  "local_links_exact_case": 67,
+  "required_points": [
+    "R1.1",
+    "R2.1",
+    "R3.1",
+    "R3.2",
+    "R4.1",
+    "R5.1",
+    "R6.1",
+    "R7.1",
+    "R8.1",
+    "R9.1",
+    "R10.1"
+  ],
+  "optional_points": [
+    "O1",
+    "O2",
+    "O3",
+    "O4",
+    "O5",
+    "O6",
+    "O7",
+    "O8",
+    "O9"
+  ],
+  "report_locator_marker_sets": 20,
+  "live_figures_validated": 11,
+  "protected_tracked_diff": [],
+  "unchanged_pdf_demo_sha256": {
+    "validation.pdf": "835fd8691d3e9e1d314e28a6ea9fcc7b33234ce5ff8de91f6c25cdf0acf31520",
+    "response-letter.pdf": "988e2b6e3ffb915b6d9236dbefcf9a6f811d2081753e862167161253f5cda29c",
+    "demo.mp4": "650f8347f95a9fad671514c8dacc7d5b3d5c5e318f8b4a865b174a6050f65179"
+  },
+  "pdfs_intentionally_out_of_sync": true,
+  "pdf_build_executed": false,
+  "video_pending": "Edison file and continuous audio/action review",
+  "limitations": "No application tests/source calculations repeated; no new screen-reader/audio review; final PDF pagination/layout parity deferred until authorized build."
+}

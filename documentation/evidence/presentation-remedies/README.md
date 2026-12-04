@@ -1,3 +1,5 @@
+> Historical local test record, preserved with its original scope. Later public e09b2d0 identity/checks are recorded in [deployment evidence](../deployment-e09b2d0/README.md).
+
 # Local presentation remedies — December 4, 2026 (Pacific)
 
 Baseline e3592d7eb10361d2e4456db2c66dfb3ccd88e953; isolated local branch local/presentation-remedies-e359. This is local implementation evidence, not a new public deployment. The supplied host evidence continues to identify only recorded7dbb343. The local server ran the dirty implementation checkout and its Git HEAD logger consequently printed e3592d7; [tested code blobs](tested-code-blobs.json) bind this run to the actual source, independently of that old log line.
