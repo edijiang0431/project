@@ -47,9 +47,61 @@ def disclosure_text(no, total, share):
     return f'{int(no)} / {int(total)} ({100 * share:.6f}%)' if total > 0 and pd.notna(share) else 'Unavailable'
 
 
+SCORE_PUBLICATION_EXPLANATION = (
+    'Combined score withheld for this saved Cost & disclosure selection: the disclosure '
+    'contribution is zero for every selected corridor, leaving cost as the only contributing '
+    'component. Compare median costs and disclosure evidence directly. The saved mode and '
+    'weights, internal calculations and row order are unchanged.'
+)
+
+
+def score_publication_suppressed(results):
+    """Apply the narrow publication rule to saved results, never pending controls.
+
+    A missing positive-weight component retains the ordinary unavailable-score
+    presentation. A zero-weight component contributes zero without imputation.
+    Constant nonzero disclosure and rank agreement do not trigger this rule.
+    """
+    m, df = results.metadata, results.corridor_summary
+    if m.scoring_mode != COST_MODE or df.empty:
+        return False
+    if not math.isfinite(m.weights.cost) or m.weights.cost <= 0:
+        return False
+    for component in ('cost', 'transparency'):
+        weight = getattr(m.weights, component)
+        if not math.isfinite(weight) or weight < 0:
+            return False
+        if weight > 0:
+            values = df[component + '_normalized']
+            if not np.isfinite(values).all():
+                return False
+    if not np.isfinite(df.campaign_priority_score).all():
+        return False
+    return bool(m.weights.transparency == 0 or
+                (df.transparency_normalized * m.weights.transparency).eq(0).all())
+
+
+def score_publication_message(results):
+    return SCORE_PUBLICATION_EXPLANATION if score_publication_suppressed(results) else ''
+
+
+def published_calculated_fields(results):
+    """Copy exact fields for publication, omitting only withheld score/status."""
+    df = results.corridor_summary.copy(deep=True)
+    if score_publication_suppressed(results):
+        df = df.drop(columns=['campaign_priority_score', 'unscored_reasons'])
+    return df
+
+
+def published_score_contributions(results):
+    """Withhold the reconstructable weighted score table in suppressed states."""
+    df = score_contributions(results)
+    return df.iloc[:0].copy() if score_publication_suppressed(results) else df
+
+
 def comparison_table(results):
     df = results.corridor_summary
-    return pd.DataFrame({
+    out = pd.DataFrame({
         'Receiving country': df.receiving_country,
         'Median total cost (%)': df.median_total_cost.map(lambda v: pretty(v, 3)),
         'Eligible cost quotes': df.observations,
@@ -57,6 +109,7 @@ def comparison_table(results):
         'Score': df.campaign_priority_score.map(lambda v: pretty(v, 6)),
         'Scoring status': df.unscored_reasons.map(lambda reasons: '; '.join(reasons) if reasons else 'Available'),
     }).reset_index(drop=True)
+    return out.drop(columns=['Score', 'Scoring status']) if score_publication_suppressed(results) else out
 
 
 def score_contributions(results):

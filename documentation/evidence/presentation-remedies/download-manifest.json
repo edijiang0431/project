@@ -1,0 +1,38 @@
+[
+  {
+    "evidence_path": "downloads/mexico-all.csv",
+    "original_download_filename": "current_view.csv",
+    "bytes": 7444,
+    "sha256": "afe587171321c140375576c74e69bd42c93f258843d1460acfc3fcf6b1017829"
+  },
+  {
+    "evidence_path": "downloads/mexico-moneygram.csv",
+    "original_download_filename": "current_view (1).csv",
+    "bytes": 856,
+    "sha256": "1c28999a5464a0f8ba1e3bab528ef8b3eda6674c20558f7b89475c26dd052386"
+  },
+  {
+    "evidence_path": "downloads/mexico.html",
+    "original_download_filename": "remitright_briefing_20261204_202820_25a125b9cd98.html",
+    "bytes": 128726,
+    "sha256": "2447b144f117f39b3d20b38a7572ece7df5f077e7ad09a6990f5db94ca7ac90c"
+  },
+  {
+    "evidence_path": "downloads/cuba.html",
+    "original_download_filename": "remitright_briefing_20261204_203230_347e8dc8b007.html",
+    "bytes": 101558,
+    "sha256": "d30bbe57b2ffa787cc322756998be692f5ee462cd9b4880f4448249a8d6396c1"
+  },
+  {
+    "evidence_path": "downloads/nepal.html",
+    "original_download_filename": "remitright_briefing_20261204_203258_761e979c0c88.html",
+    "bytes": 119010,
+    "sha256": "f8e71daba9cfef93d8238ce04fa1612447b7a6efafeaf5a8dae42dfb4c9d9f6e"
+  },
+  {
+    "evidence_path": "downloads/varying-2017.html",
+    "original_download_filename": "remitright_briefing_20261204_203437_87f4f35ba346.html",
+    "bytes": 714354,
+    "sha256": "23c47db25225188e920e1ccf7d0b284752f72aa90b0c14497cbed8a89085afa8"
+  }
+]

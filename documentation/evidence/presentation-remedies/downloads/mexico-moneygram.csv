@@ -1,0 +1,4 @@
+﻿Service ID,Provider,Receiving country,Survey quarter,Quote collection date,Service channel,Recipient payout method,Total cost (%),Exchange-rate disclosure,Transfer fee (stated currency),Fee currency,Exchange-rate margin (%),Transfer fee (USD),Exchange-rate margin (USD),Fee plus exchange-rate margin (USD),Published total cost (USD),Components minus published total (USD),Dollar breakdown availability
+1212255417,MoneyGram,Mexico,2025 Q3,2025-08-20,Internet-only,Cash,7.02,Transparent,11.99,USD,1.02,11.99,2.04,14.030000000000001,14.04,-0.00999999999999801,Available
+1212255489,MoneyGram,Mexico,2025 Q3,2025-08-20,Internet-only,Cash,2.6,Transparent,2.99,USD,1.1,2.99,2.2,5.19,5.2,-0.009999999999999787,Available
+1212255632,MoneyGram,Mexico,2025 Q3,2025-08-20,Internet-only,Bank account,1.71,Transparent,1.9,USD,0.76,1.9,1.52,3.42,3.42,0.0,Available

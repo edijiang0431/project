@@ -114,10 +114,18 @@ def test_dashboard_shows_payout_beside_each_matching_quote():
     app = AppTest.from_file(str(APP), default_timeout=90).run()
     app.button(key='update').click().run()
     assert not app.exception
-    tables = [item.value for item in app.dataframe
-              if 'Recipient payout method' in item.value.columns and len(item.value) == 46]
-    assert tables, 'Provider evidence has no payout column beside the 46 Mexico quotes'
+    from collections import Counter
+    from tests.test_accessible_tables import Cells, markup
+    first = Cells(markup(app, 'Provider evidence'))
+    assert 'Recipient payout method' in first.headers
+    width = len(first.headers)
+    assert len(first.cells) == 25 * width
+    app.number_input(key='readable:Provider evidence:page').set_value(2).run()
+    second = Cells(markup(app, 'Provider evidence'))
+    assert len(second.cells) == 21 * width
+    cells = first.cells + second.cells
+    assert len(set(cells[first.headers.index('Service ID')::width])) == 46
     expected = {'Cash': 31, 'Bank account': 14, 'Own/partner Bank account': 1}
-    assert tables[-1]['Recipient payout method'].value_counts().to_dict() == expected
+    assert dict(Counter(cells[first.headers.index('Recipient payout method')::width])) == expected
     result = app.session_state['analysis_session'].last_successful_results
     assert result.corridor_summary.iloc[0].median_total_cost == pytest.approx(4.485)

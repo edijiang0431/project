@@ -1,3 +1,5 @@
+> Superseded as current status by the local presentation candidate. The build below is valid historical e3592d7 evidence. Both PDFs remain byte-identical to that baseline and are temporarily out of sync with current Markdown. No regeneration in this task. Follow [the current final-live/recording handoff](PRESENTATION-REMEDIES-HANDOFF.md) before a future authorized build.
+
 # Final document build record — December 4, 2026
 
 **Completed:** root validation.pdf is50pages and response-letter.pdf is7pages,both generated from their root editableMarkdown. This is a newbuild of the authoritative45-page reconstruction,not replacement with the older50-page report. The report's continuedsource-page2 flow marker avoids a near-empty continuation page; source text/attribution/images/citations are preserved. Source-page15's existingflow marker retains code continuity.

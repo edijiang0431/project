@@ -1,0 +1,295 @@
+{
+  "baseline": "e3592d7eb10361d2e4456db2c66dfb3ccd88e953",
+  "local_branch": "local/presentation-remedies-e359",
+  "protected_paths_unchanged": [
+    "prof-build-M2/src/calculate_summaries.py",
+    "prof-build-M2/src/contracts.py",
+    "prof-build-M2/src/dashboard_workflow.py",
+    "prof-build-M2/data",
+    "prof-build-M2/inputs",
+    "prof-build-M2/pyproject.toml",
+    "prof-build-M2/uv.lock",
+    "requirements.txt",
+    "cases",
+    "verification",
+    "demo.mp4",
+    "validation.pdf",
+    "response-letter.pdf",
+    "report-assets"
+  ],
+  "tested_code_blobs_match": true,
+  "full_suite": "247 passed in 87.33s",
+  "local_links_exact_case_and_existence": [
+    {
+      "source": "README.md",
+      "target": "documentation/evidence/presentation-remedies/README.md"
+    },
+    {
+      "source": "README.md",
+      "target": "documentation/PRESENTATION-REMEDIES-HANDOFF.md"
+    },
+    {
+      "source": "README.md",
+      "target": "validation.pdf"
+    },
+    {
+      "source": "README.md",
+      "target": "validation.md"
+    },
+    {
+      "source": "README.md",
+      "target": "response-letter.pdf"
+    },
+    {
+      "source": "README.md",
+      "target": "response-letter.md"
+    },
+    {
+      "source": "README.md",
+      "target": "demo.mp4"
+    },
+    {
+      "source": "README.md",
+      "target": "documentation/README.md"
+    },
+    {
+      "source": "README.md",
+      "target": "documentation/evidence/current-scope-decisions.md"
+    },
+    {
+      "source": "README.md",
+      "target": "hardening-notes.md"
+    },
+    {
+      "source": "README.md",
+      "target": "documentation/evidence/deployment-2026-12-04/README.md"
+    },
+    {
+      "source": "README.md",
+      "target": "documentation/evidence/encoding-repair/README.md"
+    },
+    {
+      "source": "README.md",
+      "target": "documentation/evidence/final-review/export-evidence.json"
+    },
+    {
+      "source": "README.md",
+      "target": "documentation/evidence/final-review/video-checklist.md"
+    },
+    {
+      "source": "validation.md",
+      "target": "documentation/evidence/deployment-2026-12-04/README.md"
+    },
+    {
+      "source": "validation.md",
+      "target": "report-assets/original-page-07.jpeg"
+    },
+    {
+      "source": "validation.md",
+      "target": "report-assets/original-page-08.jpeg"
+    },
+    {
+      "source": "validation.md",
+      "target": "report-assets/live-quarterly-values-complete.jpg"
+    },
+    {
+      "source": "validation.md",
+      "target": "report-assets/original-page-13.jpeg"
+    },
+    {
+      "source": "validation.md",
+      "target": "report-assets/original-page-17.jpeg"
+    },
+    {
+      "source": "validation.md",
+      "target": "report-assets/original-page-20.jpeg"
+    },
+    {
+      "source": "validation.md",
+      "target": "report-assets/original-page-21.jpeg"
+    },
+    {
+      "source": "validation.md",
+      "target": "report-assets/live-ranking-complete.jpg"
+    },
+    {
+      "source": "validation.md",
+      "target": "report-assets/original-page-28.jpeg"
+    },
+    {
+      "source": "validation.md",
+      "target": "documentation/evidence/final-review/export-evidence.json"
+    },
+    {
+      "source": "validation.md",
+      "target": "documentation/evidence/final-review/historical-pair-disposition.json"
+    },
+    {
+      "source": "validation.md",
+      "target": "documentation/evidence/final-review/video-checklist.md"
+    },
+    {
+      "source": "validation.md",
+      "target": "documentation/evidence/encoding-repair/README.md"
+    },
+    {
+      "source": "validation.md",
+      "target": "documentation/evidence/presentation-remedies/README.md"
+    },
+    {
+      "source": "validation.md",
+      "target": "documentation/PRESENTATION-REMEDIES-HANDOFF.md"
+    },
+    {
+      "source": "response-letter.md",
+      "target": "documentation/evidence/deployment-2026-12-04/README.md"
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=19"
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=42"
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=4"
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=4"
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=6"
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=35"
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=39"
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=42"
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=43"
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=43"
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=12"
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=5"
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=5"
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=5"
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=42"
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=5"
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=2"
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=5"
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=46"
+    },
+    {
+      "source": "response-letter.md",
+      "target": "validation.pdf#page=46"
+    },
+    {
+      "source": "response-letter.md",
+      "target": "documentation/evidence/presentation-remedies/README.md"
+    },
+    {
+      "source": "response-letter.md",
+      "target": "documentation/PRESENTATION-REMEDIES-HANDOFF.md"
+    },
+    {
+      "source": "documentation/PRESENTATION-REMEDIES-HANDOFF.md",
+      "target": "evidence/presentation-remedies/tested-code-blobs.json"
+    },
+    {
+      "source": "documentation/evidence/presentation-remedies/README.md",
+      "target": "tested-code-blobs.json"
+    },
+    {
+      "source": "documentation/evidence/presentation-remedies/README.md",
+      "target": "targeted-integration.txt"
+    },
+    {
+      "source": "documentation/evidence/presentation-remedies/README.md",
+      "target": "full-suite.txt"
+    },
+    {
+      "source": "documentation/evidence/presentation-remedies/README.md",
+      "target": "quarterly-correction.txt"
+    },
+    {
+      "source": "documentation/evidence/presentation-remedies/README.md",
+      "target": "quarterly-correction-final.txt"
+    },
+    {
+      "source": "documentation/evidence/presentation-remedies/README.md",
+      "target": "quarterly-verified.txt"
+    },
+    {
+      "source": "documentation/evidence/presentation-remedies/README.md",
+      "target": "final-full-suite.txt"
+    },
+    {
+      "source": "documentation/evidence/presentation-remedies/README.md",
+      "target": "compare_internal.py"
+    },
+    {
+      "source": "documentation/evidence/presentation-remedies/README.md",
+      "target": "baseline-internal.json"
+    },
+    {
+      "source": "documentation/evidence/presentation-remedies/README.md",
+      "target": "candidate-internal.json"
+    },
+    {
+      "source": "documentation/evidence/presentation-remedies/README.md",
+      "target": "download-manifest.json"
+    },
+    {
+      "source": "documentation/evidence/presentation-remedies/README.md",
+      "target": "download-checks.json"
+    },
+    {
+      "source": "documentation/evidence/presentation-remedies/README.md",
+      "target": "../../PRESENTATION-REMEDIES-HANDOFF.md"
+    }
+  ],
+  "pdfs_intentionally_stale": true,
+  "no_push_merge_deployment_final_zip": true,
+  "demo_sha256": "650f8347f95a9fad671514c8dacc7d5b3d5c5e318f8b4a865b174a6050f65179"
+}

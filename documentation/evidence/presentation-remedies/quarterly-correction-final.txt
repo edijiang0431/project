@@ -1,0 +1,36 @@
+...................F                                                     [100%]
+================================== FAILURES ===================================
+_______ test_cautions_remain_near_open_pooled_and_quarterly_companions ________
+
+quotes =   id   period source_code  ... corridor period_start           corridor_label
+0  0  2024_1Q         USA  ...   USAMEX ...ed States to India
+5  5  2024_2Q         USA  ...   USAIND   2024-04-01   United States to India
+
+[6 rows x 44 columns]
+prep = PreparationMetadata(report_schema_version=1, source_filename='fixture.xlsx', source_sha256='00000000000000000000000000...amp('2026-01-01 00:00:00+0000', tz='UTC'), validation_summary=('fixture',), change_summary=(), preparation_warnings=())
+
+    def test_cautions_remain_near_open_pooled_and_quarterly_companions(quotes, prep):
+        app = app_for(quotes, prep)
+        app.multiselect(key='destinations').set_value([])
+        app.multiselect(key='periods').set_value([])
+        app.button(key='update').click().run()
+        assert '<table' in markup(app, 'Corridor comparison')
+        assert '<table' in markup(app, 'Usable-cost coverage')
+        assert '<table' in markup(app, 'Quarterly values and gaps')
+        assert not app.exception
+        assert any('Mexico: 3 eligible cost quotes' in w.value for w in app.tabs[0].warning)
+        assert any('Mexico: 2024 Q1 (2), 2024 Q2 (1)' in w.value for w in app.tabs[1].warning)
+>       assert any('No eligible cost quotes' in w.value and 'India: 2024 Q2 (0)' in w.value for w in app.tabs[1].warning)
+E       assert False
+E        +  where False = any(<generator object test_cautions_remain_near_open_pooled_and_quarterly_companions.<locals>.<genexpr> at 0x000001EDF0FB5BE0>)
+
+tests\test_accessible_tables.py:153: AssertionError
+---------------------------- Captured stderr call -----------------------------
+2026-12-04 12:39:45.756 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-04 12:39:45.758 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:508 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:508 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+=========================== short test summary info ===========================
+FAILED tests/test_accessible_tables.py::test_cautions_remain_near_open_pooled_and_quarterly_companions
+1 failed, 19 passed in 5.89s

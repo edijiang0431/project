@@ -4,6 +4,8 @@ import math
 import pandas as pd
 import streamlit as st
 
+from .dashboard_presentation import score_publication_suppressed
+
 
 LABELS = {
     'source_code': 'Origin country code', 'destination_code': 'Receiving country code',
@@ -214,7 +216,7 @@ def readable_frame(data, positions, undisclosed=None):
 def comparison_display(results):
     """Build the comparison view with numeric values ready for display formatting."""
     df = results.corridor_summary
-    return pd.DataFrame({
+    out = pd.DataFrame({
         'Receiving country': df.receiving_country,
         'Median total cost (%)': df.median_total_cost,
         'Eligible cost quotes': df.observations,
@@ -225,3 +227,4 @@ def comparison_display(results):
         'Score': df.campaign_priority_score,
         'Scoring status': df.unscored_reasons.map(lambda reasons: '; '.join(reasons) or 'Available'),
     })
+    return out.drop(columns=['Score', 'Scoring status']) if score_publication_suppressed(results) else out

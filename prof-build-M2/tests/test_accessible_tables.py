@@ -111,8 +111,8 @@ def test_provider_companion_scope_sort_pages_and_saved_guards():
     assert not app.exception
     saved = app.session_state['analysis_session'].last_successful_results
     before = {name: getattr(saved, name).copy(deep=True) for name in SCHEMAS}
-    assert not app.get('html')  # Optional; no semantic rows calculated by default.
-    app.checkbox(key='readable:Provider evidence:show').check().run()
+    assert app.get('html')  # Standard semantic route is present without an opt-in.
+    assert not any(item.key.endswith(':show') for item in app.checkbox if item.key)
     assert not app.exception
     assert Cells(markup(app, 'Provider evidence')).headers[0] == 'Service ID'
     assert len(Cells(markup(app, 'Provider evidence')).cells) == 25 * 18
@@ -144,13 +144,17 @@ def test_cautions_remain_near_open_pooled_and_quarterly_companions(quotes, prep)
     app.multiselect(key='destinations').set_value([])
     app.multiselect(key='periods').set_value([])
     app.button(key='update').click().run()
-    app.checkbox(key='readable:Corridor comparison:show').check()
-    app.checkbox(key='readable:Usable-cost coverage:show').check()
-    app.checkbox(key='readable:Quarterly values and gaps:show').check().run()
+    assert '<table' in markup(app, 'Corridor comparison')
+    assert '<table' in markup(app, 'Usable-cost coverage')
+    assert '<table' in markup(app, 'Quarterly values and gaps')
     assert not app.exception
     assert any('Mexico: 3 eligible cost quotes' in w.value for w in app.tabs[0].warning)
     assert any('Mexico: 2024 Q1 (2), 2024 Q2 (1)' in w.value for w in app.tabs[1].warning)
-    assert any('No eligible cost quotes' in w.value and 'India: 2024 Q2 (0)' in w.value for w in app.tabs[1].warning)
+    assert any('No eligible cost quotes' in item.value and 'India: 2024 Q2 (0)' in item.value for item in app.tabs[1].info)
+    # Standard views share one grouped warning and a separate zero-quote note.
+    assert sum(w.value.count('Treat quarterly medians based on 1–5 eligible cost quotes cautiously') for w in app.tabs[1].warning) == 1
+    assert not any('India: 2024 Q2 (0)' in w.value for w in app.tabs[1].warning)
+    assert any('apply to all quarterly tables below' in w.value for w in app.tabs[1].warning)
     assert Cells(markup(app, 'Usable-cost coverage')).cells[8:16] == [
         'India', '2024_2Q', '0', '1', '0', '0', '1', 'No usable cost']
     assert 'Unavailable' in Cells(markup(app, 'Quarterly values and gaps')).cells

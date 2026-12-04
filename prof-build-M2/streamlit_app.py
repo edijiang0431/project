@@ -11,10 +11,11 @@ import streamlit as st
 from src.contracts import CHANNELS, RELEVANCE, ScoringWeights, period_key
 from src.dashboard_workflow import DashboardSession
 from src.accessible_tables import companion
-from src.dashboard_display import display_table, numeric_grid, comparison_display, number
+from src.dashboard_display import comparison_display, number
 from src.dashboard_presentation import (
     COMMUNITY_MODE, COST_MODE, MODES, POOLING, DIRECTION, default_weights,
     current_warnings, score_contributions, small_sample_messages,
+    score_publication_suppressed, score_publication_message, published_calculated_fields,
     period_grid, trend_figure, recent_provider_rows, channel_period_details, quarter_label,
     pricing_caveats,
     COST_SAMPLE_CAUTION, cost_sample_messages,
@@ -54,17 +55,7 @@ def log_runtime_commit():
 
 
 def table(data, name, undisclosed=None, scope="Saved analysis results; selections shown under Saved analysis apply.", cautions=()):
-    """Only displayed text is rounded; numeric sorting and CSV retain precision."""
-    # This threshold chooses transport, never limits rows or calculation inputs.
-    if data.size > 262144:
-        frame, config, explanation = numeric_grid(data, undisclosed)
-        st.caption(explanation)
-        st.dataframe(frame, column_config=config, hide_index=True, width='stretch')
-    else:
-        styled = display_table(data, undisclosed)
-        with pd.option_context('styler.render.max_elements', max(262144, data.size),
-                               'styler.render.max_rows', None, 'styler.render.max_columns', None):
-            st.dataframe(styled, hide_index=True, width='stretch')
+    """Semantic cells are formatted; sorting and CSV use original numeric values."""
     companion(data, name, scope, cautions, undisclosed)
 
 
@@ -158,7 +149,7 @@ def raw_table(data, name, cautions=(), scope="Saved analysis technical values; t
     if data.empty:
         st.info('No rows for this view. No values have been substituted for missing evidence.')
         return
-    st.caption('Display values are rounded; numeric sorting and table CSV downloads retain stored precision. Missing values are unavailable, not zero. Technical identifiers remain available.')
+    st.caption('Table text is rounded; explicit sorting and CSV downloads retain stored precision. Missing values are unavailable, not zero. Technical identifiers remain available.')
     table(data, name, cautions=cautions, scope=scope)
 
 
@@ -233,26 +224,33 @@ def show_results(results, record_cautions=None):
     else:
         summary, trends, channels, fees, providers = st.tabs(['Corridor comparison', 'Survey quarters', 'Channels', 'Fees and FX margins', 'Provider evidence'])
         with summary:
-            st.caption('Pooled actual costs and counts come first. Missing scores do not erase descriptive price evidence.')
+            st.caption('Pooled actual costs and counts come first. Configured mode and weights above are saved inputs; the comparison below states whether a combined result is presented.')
+            policy_message = score_publication_message(results)
+            if policy_message:
+                st.info(policy_message)
             table(comparison_display(results), 'Corridor comparison', cautions=pooled_cautions)
             st.caption(COST_SAMPLE_CAUTION)
             ranking_cautions = cost_sample_messages(results, 'ranking')
             if ranking_cautions:
                 st.warning('Corridor median cautions:\n\n' + '\n'.join('- ' + message for message in ranking_cautions))
-            if results.corridor_summary.campaign_priority_score.isna().any():
+            if not score_publication_suppressed(results) and results.corridor_summary.campaign_priority_score.isna().any():
                 st.info('Some scores are unavailable. See Scoring status and the input guidance below; missing components remain unavailable.')
             for message in current_warnings(results):
                 st.info(message)
             absent = [d.destination_name for d in m.resolved_destinations if d.destination_code not in set(results.corridor_summary.destination_code)]
             if absent:
                 st.info('No matching quotes in the selected periods for: ' + ', '.join(absent))
-            st.caption(DIRECTION)
-            with st.expander('Score components, contributions and exact calculated fields'):
+            if not score_publication_suppressed(results):
+                st.caption(DIRECTION)
+            with st.expander('Components and calculated fields'):
                 st.write('Contribution = applicable weight times component. A missing zero-weight component contributes zero but its component value stays unavailable. Positive-weight missing components leave the total score unavailable.')
                 st.write('Relative cost uses all available USA-origin corridors for the selected periods and basket, before displayed-country filtering. At least two valid reference medians are required. Equal medians normalize to zero; actual costs are unchanged.')
                 st.write(vars(m.cost_reference) if m.cost_reference is not None else 'Reference metadata unavailable.')
-                raw_table(score_contributions(results), 'Score contributions', cautions=pooled_cautions)
-                raw_table(results.corridor_summary, 'Corridor calculated fields', cautions=pooled_cautions)
+                if not score_publication_suppressed(results):
+                    raw_table(score_contributions(results), 'Score contributions', cautions=pooled_cautions)
+                else:
+                    st.info(policy_message)
+                raw_table(published_calculated_fields(results), 'Corridor calculated fields', cautions=pooled_cautions)
         with trends:
             st.caption(POOLING)
             if m.calendar_window:
@@ -275,11 +273,11 @@ def show_results(results, record_cautions=None):
                 st.info('No eligible cost quotes; no median is available for:\n\n' + '\n'.join('- ' + message for message in zero_cost_quarters))
             st.subheader('Usable-cost coverage for the selected basket')
             st.caption('Eligible costs / all matching quotes. Transparent quotes with missing costs are separate from non-transparent exclusions. Missing surveys and zero-quote selections have unavailable coverage.')
-            quarter_cautions = (COST_SAMPLE_CAUTION, *negative_cautions)
-            if trend_cautions:
-                quarter_cautions += (QUARTERLY_COST_SAMPLE_CAUTION + '\n\n' + '\n'.join('- ' + message for message in trend_cautions),)
-            if zero_cost_quarters:
-                quarter_cautions += ('No eligible cost quotes; no median is available for:\n' + '\n'.join(zero_cost_quarters),)
+            # Grouped lists remain once beside the chart; keep zero-eligible
+            # information separate while associating it with every table.
+            quarter_cautions = (COST_SAMPLE_CAUTION,
+                                'The grouped corridor-quarter cautions and separate zero-eligible explanations beside the cost chart above apply to all quarterly tables below.',
+                                *negative_cautions)
             table(cost_coverage(results), 'Usable-cost coverage', cautions=quarter_cautions)
             st.caption('Hover for country, quarter, actual median cost percentage and eligible quote count. One observed point does not establish a trend.')
             st.subheader('Disclosure trend')

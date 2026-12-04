@@ -102,7 +102,7 @@ def test_ui_initial_results_and_blocks_stale_export(quotes, prep, tmp_path, monk
     assert_clean(app)
     assert not app.button(key='export').disabled
     assert any('Some scores are unavailable' in item.value for item in app.info)
-    assert any('at least two reference corridors' in str(value) for item in app.dataframe for value in item.value.to_numpy().flat)
+    assert any('at least two reference corridors' in item.proto.body for item in app.get('html'))
     app.button(key='export').click().run()
     assert_clean(app)
     assert any(button.key == 'download' for button in app.download_button)

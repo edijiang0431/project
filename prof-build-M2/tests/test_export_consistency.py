@@ -24,7 +24,11 @@ def test_briefing_cautions_and_numbers_match_saved_analysis(quotes, prep, tmp_pa
     ranking = html.split('<h2>Corridor comparison</h2>', 1)[1].split('<details>', 1)[0]
     assert 'Mexico: 3 eligible cost quotes' in ranking
     assert 'India: 2 eligible cost quotes' in ranking
-    assert '<td>0.666666667</td>' in ranking
+    # Zero disclosure contribution: publish costs and evidence, withhold score/status.
+    assert '<th>Score</th>' not in ranking
+    assert '<th>Scoring status</th>' not in ranking
+    assert 'Combined score withheld' in ranking
+    assert result.corridor_summary.campaign_priority_score.max() == pytest.approx(2 / 3)
     assert '<td>0 / 3 (0%)</td>' in ranking
     quarterly = html.split('<h2>Quarter-specific evidence</h2>', 1)[1].split('<img', 1)[0]
     assert 'Mexico: 2024 Q1 (2), 2024 Q2 (1)' in quarterly

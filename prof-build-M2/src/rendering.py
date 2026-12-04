@@ -13,7 +13,8 @@ from .data_cautions import published_cost_exceeds_principal, EXCEEDS_EXPLANATION
 from .dashboard_presentation import (
     COMMUNITY_MODE, COST_MODE, POOLING, DIRECTION, QUARTERLY_COST_SAMPLE_CAUTION,
     cost_axis_range, cost_sample_messages, current_warnings, pricing_caveats,
-    quarterly_cost_sample_groups, score_contributions, small_sample_messages,
+    quarterly_cost_sample_groups, published_score_contributions, small_sample_messages,
+    published_calculated_fields, score_publication_message,
 )
 from .evidence_summaries import channel_cost_comparison, cost_coverage, key_findings, fee_distribution, service_cost_breakdown
 
@@ -224,14 +225,21 @@ def body_sections(results,preview=None, *, cautions=None):
     if m.matching_row_count==0:
         return sections+['<h2>No matching quotes</h2><p>Showing 0 of 0 service rows</p><h2>Limitations & attribution</h2><p>'+escape(LIMITATIONS)+'</p><p>Remittance Prices Worldwide, World Bank Group · CC BY 4.0. Adaptation: cleaned USA quotes and derived summaries.</p>']
     comparison = comparison_display(results)
+    policy_message = score_publication_message(results)
+    contributions = published_score_contributions(results)
+    exact_title = ('Exact components and calculated fields' if policy_message
+                   else 'Exact score components and calculated fields')
+    exact_fields = ('<details><summary>' + exact_title + '</summary>'
+                    + ('<p class="notice">' + escape(policy_message) + '</p>' if policy_message else '')
+                    + (formatted_table(contributions, exact=True) if not contributions.empty else '')
+                    + formatted_table(published_calculated_fields(results), exact=True) + '</details>')
     sections += [
         '<h2>Corridor comparison</h2><p>' + escape(EXPLANATION) + '</p>',
+        '<p class="notice">' + escape(policy_message) + '</p>' if policy_message else '',
         record_notices,
         caution_list('Corridor median cautions', cost_sample_messages(results, 'ranking')),
         formatted_table(readable_frame(comparison, range(len(comparison)))),
-        '<details><summary>Exact score components and calculated fields</summary>'
-        + formatted_table(score_contributions(results), exact=True)
-        + formatted_table(results.corridor_summary, exact=True) + '</details>',
+        exact_fields,
         '<h2>Fees & exchange-rate margins</h2><p>Fees: actual currency units. FX margins: percent, grouped separately by currency. Each metric has its own eligible observation count.</p>',
         formatted_table(results.fee_summary),
         formatted_table(results.fx_margin_summary),

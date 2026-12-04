@@ -1,11 +1,11 @@
-"""Optional semantic tables; sorting/paging never changes the saved analysis/grid."""
+"""Standard semantic tables and raw CSV; viewing never changes saved analysis."""
 from html import escape
 import math
 
 import pandas as pd
 import streamlit as st
 
-from .dashboard_display import column_label, readable_frame
+from .dashboard_display import _display_parts, column_label, readable_frame
 
 PAGE_SIZE = 25
 DATE_COLUMNS = {'collection_date', 'period_start', 'evidence_date', 'relevance_evidence_date'}
@@ -44,19 +44,37 @@ def semantic_table(data, positions, name, undisclosed=None):
             f'<thead><tr>{headers}</tr></thead><tbody>{rows}</tbody></table></section>')
 
 
+def csv_bytes(data, sort_by=None, descending=False, undisclosed=None):
+    """Complete current view in raw stable-sort order, with lossless float text.
+
+    Labels and disclosure eligibility match the semantic table. Missing values
+    are empty CSV fields, never zero. A share retains its raw 0-to-1 value and
+    therefore has an explicit ratio header rather than the display's % header.
+    """
+    out, _, _, _ = _display_parts(data, undisclosed)
+    if 'non_transparent_quote_share' in data:
+        out.rename(columns={column_label('non_transparent_quote_share'):
+                            'Quotes without disclosed exchange rate (0 to 1)'}, inplace=True)
+    positions = page_positions(data, sort_by, descending, page_size=max(1, len(data)))
+    return out.iloc[positions].to_csv(index=False, na_rep='').encode('utf-8-sig')
+
+
 def companion(data, name, scope, cautions=(), undisclosed=None):
-    """Lazily open a bounded readable view beside an unchanged interactive grid."""
+    """Always render the standard semantic view with complete raw-value CSV."""
     key = 'readable:' + name
-    if not st.checkbox('Show accessible table — ' + name, key=key + ':show'):
-        return
     st.caption(scope)
     st.caption('These cells use readable display values. Original table order preserves the saved ranking or provider view order. '
-               'Grid header sorting is separate. Sorting and paging here affect only this companion. '
-               'Use the interactive table CSV or saved briefing for machine-readable values; copying these cells copies rounded text.')
+               'Sorting and paging affect only this current view. Copying these cells copies formatted text; '
+               'download the current-view CSV for full-precision numeric values. Empty CSV fields mean unavailable, never zero; '
+               'undisclosed total cost and exchange-rate margin remain empty.')
     if cautions:
         st.warning('\n\n'.join(cautions))
     if data.empty:
         st.info('Rows 0–0 of 0. No records for this view; no values have been substituted.')
+        st.caption('Download current-view CSV: all 0 rows; original saved-view order. View-only filters apply. '
+                   'Complete HTML briefings retain the full saved analysis.')
+        st.download_button('Download current-view CSV — ' + name, csv_bytes(data, undisclosed=undisclosed),
+                           file_name='current_view.csv', mime='text/csv', key=key + ':csv', on_click='ignore')
         return
 
     def first_page():
@@ -81,6 +99,13 @@ def companion(data, name, scope, cautions=(), undisclosed=None):
     except (TypeError, ValueError):
         st.error('This column has incompatible values or invalid dates. Choose another sort column or Original table order.')
         return
+    order = ('original saved-view order' if sort_by is None else
+             f'{column_label(sort_by)}, raw values, {"descending" if descending else "ascending"}; missing last; ties in original order')
+    st.caption(f'Download current-view CSV: all {len(data):,} rows across all pages; {order}. '
+               'View-only filters apply. Complete HTML briefings retain the full saved analysis.')
+    st.download_button('Download current-view CSV — ' + name,
+                       csv_bytes(data, sort_by, descending, undisclosed),
+                       file_name='current_view.csv', mime='text/csv', key=key + ':csv', on_click='ignore')
     start = (page - 1) * PAGE_SIZE + 1
     st.caption(f'Rows {start:,}–{start + len(positions) - 1:,} of {len(data):,}. '
                f'Page {page:,} of {pages:,}; at most {PAGE_SIZE} rows per page. All rows are available through these pages.')

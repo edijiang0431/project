@@ -1,0 +1,57 @@
+{
+  "scope": "Actual local browser files compared to saved results; not new publisher verification",
+  "prepared_sha256": "fe8d6f2921450494ca27ff9503e50e1d24f53934af1bc4bddb02566bac205910",
+  "records": [
+    {
+      "file": "mexico.html",
+      "provider_rows": 46,
+      "exact_numeric_costs": 46,
+      "ids_order_payouts_match": true,
+      "score_publication_suppressed": true,
+      "sha256": "2447b144f117f39b3d20b38a7572ece7df5f077e7ad09a6990f5db94ca7ac90c"
+    },
+    {
+      "file": "cuba.html",
+      "provider_rows": 4,
+      "exact_numeric_costs": 4,
+      "ids_order_payouts_match": true,
+      "score_publication_suppressed": true,
+      "sha256": "d30bbe57b2ffa787cc322756998be692f5ee462cd9b4880f4448249a8d6396c1"
+    },
+    {
+      "file": "nepal.html",
+      "provider_rows": 31,
+      "exact_numeric_costs": 31,
+      "ids_order_payouts_match": true,
+      "score_publication_suppressed": true,
+      "sha256": "f8e71daba9cfef93d8238ce04fa1612447b7a6efafeaf5a8dae42dfb4c9d9f6e"
+    },
+    {
+      "file": "varying-2017.html",
+      "provider_rows": 496,
+      "exact_numeric_costs": 494,
+      "ids_order_payouts_match": true,
+      "score_publication_suppressed": false,
+      "sha256": "23c47db25225188e920e1ccf7d0b284752f72aa90b0c14497cbed8a89085afa8"
+    },
+    {
+      "file": "mexico-all.csv",
+      "rows": 46,
+      "columns": 18,
+      "exact_order_numeric_costs_payouts_match": true,
+      "capture_order": "Original current-view order, BEFORE semantic sorting; filtered capture followed server reload",
+      "utf8_bom": true,
+      "sha256": "afe587171321c140375576c74e69bd42c93f258843d1460acfc3fcf6b1017829"
+    },
+    {
+      "file": "mexico-moneygram.csv",
+      "rows": 3,
+      "columns": 18,
+      "exact_order_numeric_costs_payouts_match": true,
+      "capture_order": "Original current-view order, BEFORE semantic sorting; filtered capture followed server reload",
+      "utf8_bom": true,
+      "sha256": "1c28999a5464a0f8ba1e3bab528ef8b3eda6674c20558f7b89475c26dd052386"
+    }
+  ],
+  "failures": 0
+}

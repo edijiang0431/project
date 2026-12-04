@@ -4,7 +4,9 @@ from pathlib import Path
 import pandas as pd
 import pytest
 from streamlit.testing.v1 import AppTest
-import pyarrow as pa
+from src.accessible_tables import csv_bytes
+from tests.test_accessible_tables import Cells, markup
+from tests.test_semantic_downloads import read_csv
 
 from src.contracts import SCHEMAS
 from src.dashboard_display import display_table, number
@@ -146,17 +148,26 @@ def test_real_startup_numerical_parity_and_serialized_display():
         app.session_state['relevance'], scoring_mode=COST_MODE, calendar_window=())
     for name in SCHEMAS:
         pd.testing.assert_frame_equal(getattr(saved, name), getattr(expected, name))
-    comparison = app.dataframe[0]
-    assert comparison.value['Median total cost (%)'].iloc[0] == saved.corridor_summary.iloc[0].median_total_cost
-    rendered = pa.ipc.open_stream(comparison.proto.arrow_data.styler.display_values).read_pandas()
-    assert rendered['Median total cost (%)'].iloc[0] == '4.485'
-    assert rendered['Flagged / total quotes (%)'].iloc[0] == '0 / 46 (0%)'
+    comparison = Cells(markup(app, 'Corridor comparison'))
+    assert comparison.cells[comparison.headers.index('Median total cost (%)')] == '4.485'
+    assert comparison.cells[comparison.headers.index('Flagged / total quotes (%)')] == '0 / 46 (0%)'
+    from src.dashboard_display import comparison_display
+    restored = read_csv(csv_bytes(comparison_display(saved)))
+    assert restored['Median total cost (%)'].iloc[0] == saved.corridor_summary.iloc[0].median_total_cost
     assert any('-2.44%' in w.value for w in app.warning)
-    providers = [d for d in app.dataframe if 'Recipient payout method' in d.value]
-    assert providers and len(providers[-1].value) == 46
-    assert 'Walmart2World' in providers[-1].value['Provider'].tolist()
-    for table in app.dataframe:
-        assert not any('_' in col for col in table.value.columns)
+    providers = Cells(markup(app, 'Provider evidence'))
+    assert 'Recipient payout method' in providers.headers
+    assert len(providers.cells) == 25 * len(providers.headers)
+    provider_cells = providers.cells[:]
+    app.number_input(key='readable:Provider evidence:page').set_value(2).run()
+    second = Cells(markup(app, 'Provider evidence'))
+    assert len(second.cells) == 21 * len(second.headers)
+    provider_cells.extend(second.cells)
+    assert 'Walmart2World' in provider_cells[providers.headers.index('Provider')::len(providers.headers)]
+    assert len(set(provider_cells[providers.headers.index('Service ID')::len(providers.headers)])) == 46
+    for item in app.get('html'):
+        assert not any('_' in col for col in Cells(item.proto.body).headers)
+
 
 
 def test_undisclosed_and_close_scores_are_display_only():

@@ -1,6 +1,6 @@
-# Current status: final PDFs built and checked
+# Current status: local presentation candidate; PDF refresh pending
 
-Report:50pages;letter:7pages. The root PDFs match their editable sources and all20report locators are reconciled. See [final build record](PDF-HANDOFF.md) and [supplied deployment evidence](evidence/deployment-2026-12-04/README.md). No final ZIP or full-compliance guarantee.
+The retained baseline PDFs have50/7pages and matched e3592d7 sources. The newly edited Markdown describes a local-only presentation candidate; the PDFs deliberately remain unchanged and are now out of sync. See [current handoff](PRESENTATION-REMEDIES-HANDOFF.md). See [final build record](PDF-HANDOFF.md) and [supplied deployment evidence](evidence/deployment-2026-12-04/README.md). No final ZIP or full-compliance guarantee.
 
 # Editable submission documentation
 
@@ -48,4 +48,4 @@ The final source incorporates explicitly approved prose/figure/status changes. A
 
 No application/data/dependency/deployment or demo-byte change is part of this documentation work. Root `demo.mp4` is the unchanged supplied recording (SHA-256 `650f8347f95a9fad671514c8dacc7d5b3d5c5e318f8b4a865b174a6050f65179`). No full test suite, source-workbook run or deliberate-error replay was repeated for document edits. Existing records remain attributed to their original scope/date.
 
-The exact deployed SHA, typed-weight behavior, complete narration-to-screen coverage and unresolved publisher conventions retain their stated qualifications. The latest-quarter constant-component explanation does not eliminate the rubric risk; UTF-8 instructions are not a completed encoding repair or compliance guarantee.
+The exact deployed SHA, typed-weight behavior, complete narration-to-screen coverage and unresolved publisher conventions retain their stated qualifications. The latest-quarter constant-component explanation does not eliminate the rubric risk; The five explicit UTF-8 test reads were subsequently repaired and verified; keeping the environment instructions is not a universal portability or compliance guarantee.

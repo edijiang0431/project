@@ -1,0 +1,1595 @@
+{
+  "prepared_sha256": "fe8d6f2921450494ca27ff9503e50e1d24f53934af1bc4bddb02566bac205910",
+  "selections": [
+    {
+      "periods": [
+        "2025_3Q"
+      ],
+      "countries": [
+        "MEX"
+      ],
+      "amount": 200,
+      "frames": {
+        "corridor_summary": {
+          "rows": 1,
+          "columns": [
+            "source_code",
+            "destination_code",
+            "sending_country",
+            "receiving_country",
+            "median_total_cost",
+            "observations",
+            "total_quotes",
+            "non_transparent_quotes",
+            "non_transparent_quote_share",
+            "relevance_rating",
+            "relevance_rationale",
+            "relevance_evidence_source",
+            "relevance_evidence_date",
+            "cost_normalized",
+            "transparency_normalized",
+            "relevance_normalized",
+            "cost_weight",
+            "transparency_weight",
+            "relevance_weight",
+            "campaign_priority_score",
+            "unscored_reasons"
+          ],
+          "dtypes": [
+            "string",
+            "string",
+            "string",
+            "string",
+            "float64",
+            "int64",
+            "int64",
+            "int64",
+            "float64",
+            "float64",
+            "string",
+            "string",
+            "datetime64[s]",
+            "float64",
+            "float64",
+            "float64",
+            "float64",
+            "float64",
+            "float64",
+            "float64",
+            "object"
+          ],
+          "values_and_index_sha256": "6620bce31cfb60410b678cb15fec686700d4fa4194f9be6096a7b44c917c9758"
+        },
+        "period_summary": {
+          "rows": 1,
+          "columns": [
+            "source_code",
+            "destination_code",
+            "sending_country",
+            "receiving_country",
+            "reporting_period",
+            "period_start",
+            "median_total_cost",
+            "observations",
+            "total_quotes",
+            "non_transparent_quotes",
+            "non_transparent_quote_share"
+          ],
+          "dtypes": [
+            "string",
+            "string",
+            "string",
+            "string",
+            "string",
+            "datetime64[us]",
+            "float64",
+            "int64",
+            "int64",
+            "int64",
+            "float64"
+          ],
+          "values_and_index_sha256": "8b3bc88ebd15d6d15b02839fb87f7e6d0377a2a1a5e8d269d32013b8052cded3"
+        },
+        "channel_summary": {
+          "rows": 3,
+          "columns": [
+            "source_code",
+            "destination_code",
+            "sending_country",
+            "receiving_country",
+            "channel_category",
+            "median_total_cost",
+            "observations",
+            "total_quotes",
+            "non_transparent_quotes",
+            "non_transparent_quote_share"
+          ],
+          "dtypes": [
+            "string",
+            "string",
+            "string",
+            "string",
+            "string",
+            "float64",
+            "int64",
+            "int64",
+            "int64",
+            "float64"
+          ],
+          "values_and_index_sha256": "7e479e60ed9ed859feb5238b6532d2f305c8d21fad642e537a09cb2f8ffc04fb"
+        },
+        "provider_details": {
+          "rows": 46,
+          "columns": [
+            "source_code",
+            "destination_code",
+            "sending_country",
+            "receiving_country",
+            "service_id",
+            "provider",
+            "reporting_period",
+            "collection_date",
+            "access_point",
+            "channel_category",
+            "pickup_method",
+            "transparent",
+            "transfer_amount_usd",
+            "transfer_fee",
+            "fee_currency",
+            "exchange_rate_margin",
+            "total_cost_pct"
+          ],
+          "dtypes": [
+            "string",
+            "string",
+            "string",
+            "string",
+            "string",
+            "string",
+            "string",
+            "datetime64[us]",
+            "string",
+            "string",
+            "string",
+            "string",
+            "int64",
+            "float64",
+            "string",
+            "float64",
+            "float64"
+          ],
+          "values_and_index_sha256": "28f622ca473d1ebc741479fc782aa1de4e42f06d37f811c42b720ac573fcaacb"
+        },
+        "fee_summary": {
+          "rows": 1,
+          "columns": [
+            "source_code",
+            "destination_code",
+            "sending_country",
+            "receiving_country",
+            "fee_currency",
+            "median_transfer_fee",
+            "fee_observations"
+          ],
+          "dtypes": [
+            "string",
+            "string",
+            "string",
+            "string",
+            "string",
+            "float64",
+            "int64"
+          ],
+          "values_and_index_sha256": "1b03705c2becd34038b8a98a3c75d87aa26b06912ac18be2910f55fdb46c5061"
+        },
+        "fx_margin_summary": {
+          "rows": 1,
+          "columns": [
+            "source_code",
+            "destination_code",
+            "sending_country",
+            "receiving_country",
+            "fee_currency",
+            "median_exchange_margin",
+            "fx_margin_observations"
+          ],
+          "dtypes": [
+            "string",
+            "string",
+            "string",
+            "string",
+            "string",
+            "float64",
+            "int64"
+          ],
+          "values_and_index_sha256": "8c9c3afbf3c133a6167be5c0e9b32ca5dccfa24b62891aeda17a3f99a7e29ab1"
+        }
+      },
+      "scores": [
+        [
+          "MEX",
+          "0.20973198022378342"
+        ]
+      ]
+    },
+    {
+      "periods": [
+        "2025_3Q"
+      ],
+      "countries": [
+        "CUB"
+      ],
+      "amount": 200,
+      "frames": {
+        "corridor_summary": {
+          "rows": 1,
+          "columns": [
+            "source_code",
+            "destination_code",
+            "sending_country",
+            "receiving_country",
+            "median_total_cost",
+            "observations",
+            "total_quotes",
+            "non_transparent_quotes",
+            "non_transparent_quote_share",
+            "relevance_rating",
+            "relevance_rationale",
+            "relevance_evidence_source",
+            "relevance_evidence_date",
+            "cost_normalized",
+            "transparency_normalized",
+            "relevance_normalized",
+            "cost_weight",
+            "transparency_weight",
+            "relevance_weight",
+            "campaign_priority_score",
+            "unscored_reasons"
+          ],
+          "dtypes": [
+            "string",
+            "string",
+            "string",
+            "string",
+            "float64",
+            "int64",
+            "int64",
+            "int64",
+            "float64",
+            "float64",
+            "string",
+            "string",
+            "datetime64[s]",
+            "float64",
+            "float64",
+            "float64",
+            "float64",
+            "float64",
+            "float64",
+            "float64",
+            "object"
+          ],
+          "values_and_index_sha256": "c217f35f5821672af86209eb8484689912d19128ea597770ae007929a9d4d682"
+        },
+        "period_summary": {
+          "rows": 1,
+          "columns": [
+            "source_code",
+            "destination_code",
+            "sending_country",
+            "receiving_country",
+            "reporting_period",
+            "period_start",
+            "median_total_cost",
+            "observations",
+            "total_quotes",
+            "non_transparent_quotes",
+            "non_transparent_quote_share"
+          ],
+          "dtypes": [
+            "string",
+            "string",
+            "string",
+            "string",
+            "string",
+            "datetime64[us]",
+            "float64",
+            "int64",
+            "int64",
+            "int64",
+            "float64"
+          ],
+          "values_and_index_sha256": "7cdbc75c22fa4d992fddfa5a1dd12c7937a9dfd560660e879cd574eaa2684fef"
+        },
+        "channel_summary": {
+          "rows": 1,
+          "columns": [
+            "source_code",
+            "destination_code",
+            "sending_country",
+            "receiving_country",
+            "channel_category",
+            "median_total_cost",
+            "observations",
+            "total_quotes",
+            "non_transparent_quotes",
+            "non_transparent_quote_share"
+          ],
+          "dtypes": [
+            "string",
+            "string",
+            "string",
+            "string",
+            "string",
+            "float64",
+            "int64",
+            "int64",
+            "int64",
+            "float64"
+          ],
+          "values_and_index_sha256": "15d7df400e27a00b6cb09635069b76aef82155c10618ff69886b56b70cbf22d1"
+        },
+        "provider_details": {
+          "rows": 4,
+          "columns": [
+            "source_code",
+            "destination_code",
+            "sending_country",
+            "receiving_country",
+            "service_id",
+            "provider",
+            "reporting_period",
+            "collection_date",
+            "access_point",
+            "channel_category",
+            "pickup_method",
+            "transparent",
+            "transfer_amount_usd",
+            "transfer_fee",
+            "fee_currency",
+            "exchange_rate_margin",
+            "total_cost_pct"
+          ],
+          "dtypes": [
+            "string",
+            "string",
+            "string",
+            "string",
+            "string",
+            "string",
+            "string",
+            "datetime64[us]",
+            "string",
+            "string",
+            "string",
+            "string",
+            "int64",
+            "float64",
+            "string",
+            "float64",
+            "float64"
+          ],
+          "values_and_index_sha256": "b33011a58da2ae34192cead87849c5ec84984169258ce09667e6a39265768693"
+        },
+        "fee_summary": {
+          "rows": 1,
+          "columns": [
+            "source_code",
+            "destination_code",
+            "sending_country",
+            "receiving_country",
+            "fee_currency",
+            "median_transfer_fee",
+            "fee_observations"
+          ],
+          "dtypes": [
+            "string",
+            "string",
+            "string",
+            "string",
+            "string",
+            "float64",
+            "int64"
+          ],
+          "values_and_index_sha256": "aa1184aa46ae580d1cb24a65ab787df41d270afc48109146ce4b077d40941c4c"
+        },
+        "fx_margin_summary": {
+          "rows": 1,
+          "columns": [
+            "source_code",
+            "destination_code",
+            "sending_country",
+            "receiving_country",
+            "fee_currency",
+            "median_exchange_margin",
+            "fx_margin_observations"
+          ],
+          "dtypes": [
+            "string",
+            "string",
+            "string",
+            "string",
+            "string",
+            "float64",
+            "int64"
+          ],
+          "values_and_index_sha256": "87b46e6a6c430618c0c9ac17a1dfbda3e5e8eebbdb6fa72c83c3b792d31e5df3"
+        }
+      },
+      "scores": [
+        [
+          "CUB",
+          "0.5495706479313036"
+        ]
+      ]
+    },
+    {
+      "periods": [
+        "2023_2Q"
+      ],
+      "countries": [
+        "NPL"
+      ],
+      "amount": 200,
+      "frames": {
+        "corridor_summary": {
+          "rows": 1,
+          "columns": [
+            "source_code",
+            "destination_code",
+            "sending_country",
+            "receiving_country",
+            "median_total_cost",
+            "observations",
+            "total_quotes",
+            "non_transparent_quotes",
+            "non_transparent_quote_share",
+            "relevance_rating",
+            "relevance_rationale",
+            "relevance_evidence_source",
+            "relevance_evidence_date",
+            "cost_normalized",
+            "transparency_normalized",
+            "relevance_normalized",
+            "cost_weight",
+            "transparency_weight",
+            "relevance_weight",
+            "campaign_priority_score",
+            "unscored_reasons"
+          ],
+          "dtypes": [
+            "string",
+            "string",
+            "string",
+            "string",
+            "float64",
+            "int64",
+            "int64",
+            "int64",
+            "float64",
+            "float64",
+            "string",
+            "string",
+            "datetime64[s]",
+            "float64",
+            "float64",
+            "float64",
+            "float64",
+            "float64",
+            "float64",
+            "float64",
+            "object"
+          ],
+          "values_and_index_sha256": "637b9712ec3b2a887d4fd779ad2fd484667b0352b874c673125ba4d7482a050f"
+        },
+        "period_summary": {
+          "rows": 1,
+          "columns": [
+            "source_code",
+            "destination_code",
+            "sending_country",
+            "receiving_country",
+            "reporting_period",
+            "period_start",
+            "median_total_cost",
+            "observations",
+            "total_quotes",
+            "non_transparent_quotes",
+            "non_transparent_quote_share"
+          ],
+          "dtypes": [
+            "string",
+            "string",
+            "string",
+            "string",
+            "string",
+            "datetime64[us]",
+            "float64",
+            "int64",
+            "int64",
+            "int64",
+            "float64"
+          ],
+          "values_and_index_sha256": "9b1bcb48d7dbcca98fb178e73a79fe12bb80a24a3e6ac8dd95e543e86cb14781"
+        },
+        "channel_summary": {
+          "rows": 2,
+          "columns": [
+            "source_code",
+            "destination_code",
+            "sending_country",
+            "receiving_country",
+            "channel_category",
+            "median_total_cost",
+            "observations",
+            "total_quotes",
+            "non_transparent_quotes",
+            "non_transparent_quote_share"
+          ],
+          "dtypes": [
+            "string",
+            "string",
+            "string",
+            "string",
+            "string",
+            "float64",
+            "int64",
+            "int64",
+            "int64",
+            "float64"
+          ],
+          "values_and_index_sha256": "e8db94a872f6e7209897f1c3f869f0868119984032e4b9af84921aca811abebb"
+        },
+        "provider_details": {
+          "rows": 31,
+          "columns": [
+            "source_code",
+            "destination_code",
+            "sending_country",
+            "receiving_country",
+            "service_id",
+            "provider",
+            "reporting_period",
+            "collection_date",
+            "access_point",
+            "channel_category",
+            "pickup_method",
+            "transparent",
+            "transfer_amount_usd",
+            "transfer_fee",
+            "fee_currency",
+            "exchange_rate_margin",
+            "total_cost_pct"
+          ],
+          "dtypes": [
+            "string",
+            "string",
+            "string",
+            "string",
+            "string",
+            "string",
+            "string",
+            "datetime64[us]",
+            "string",
+            "string",
+            "string",
+            "string",
+            "int64",
+            "float64",
+            "string",
+            "float64",
+            "float64"
+          ],
+          "values_and_index_sha256": "e02d89cdaadb182a9c0d1e701ec6ef7e883c71164e0f023998d59b0710ecafba"
+        },
+        "fee_summary": {
+          "rows": 1,
+          "columns": [
+            "source_code",
+            "destination_code",
+            "sending_country",
+            "receiving_country",
+            "fee_currency",
+            "median_transfer_fee",
+            "fee_observations"
+          ],
+          "dtypes": [
+            "string",
+            "string",
+            "string",
+            "string",
+            "string",
+            "float64",
+            "int64"
+          ],
+          "values_and_index_sha256": "ad314e872cf4bdcbd8dfbc3324d6e437e36e852941217b8ea30a9ae89bf45c9d"
+        },
+        "fx_margin_summary": {
+          "rows": 1,
+          "columns": [
+            "source_code",
+            "destination_code",
+            "sending_country",
+            "receiving_country",
+            "fee_currency",
+            "median_exchange_margin",
+            "fx_margin_observations"
+          ],
+          "dtypes": [
+            "string",
+            "string",
+            "string",
+            "string",
+            "string",
+            "float64",
+            "int64"
+          ],
+          "values_and_index_sha256": "747ac14975fa88bf121f8f463baba3276de2168fe04a0b2f6e5f6724825b563f"
+        }
+      },
+      "scores": [
+        [
+          "NPL",
+          "0.031283026844218985"
+        ]
+      ]
+    },
+    {
+      "periods": [
+        "2017_1Q"
+      ],
+      "countries": [],
+      "amount": 200,
+      "frames": {
+        "corridor_summary": {
+          "rows": 42,
+          "columns": [
+            "source_code",
+            "destination_code",
+            "sending_country",
+            "receiving_country",
+            "median_total_cost",
+            "observations",
+            "total_quotes",
+            "non_transparent_quotes",
+            "non_transparent_quote_share",
+            "relevance_rating",
+            "relevance_rationale",
+            "relevance_evidence_source",
+            "relevance_evidence_date",
+            "cost_normalized",
+            "transparency_normalized",
+            "relevance_normalized",
+            "cost_weight",
+            "transparency_weight",
+            "relevance_weight",
+            "campaign_priority_score",
+            "unscored_reasons"
+          ],
+          "dtypes": [
+            "string",
+            "string",
+            "string",
+            "string",
+            "float64",
+            "int64",
+            "int64",
+            "int64",
+            "float64",
+            "float64",
+            "string",
+            "string",
+            "datetime64[s]",
+            "float64",
+            "float64",
+            "float64",
+            "float64",
+            "float64",
+            "float64",
+            "float64",
+            "object"
+          ],
+          "values_and_index_sha256": "0e69edc4c60bc70bffb87dfae6d27f951db9ba442261667dfb6265cb94691051"
+        },
+        "period_summary": {
+          "rows": 42,
+          "columns": [
+            "source_code",
+            "destination_code",
+            "sending_country",
+            "receiving_country",
+            "reporting_period",
+            "period_start",
+            "median_total_cost",
+            "observations",
+            "total_quotes",
+            "non_transparent_quotes",
+            "non_transparent_quote_share"
+          ],
+          "dtypes": [
+            "string",
+            "string",
+            "string",
+            "string",
+            "string",
+            "datetime64[us]",
+            "float64",
+            "int64",
+            "int64",
+            "int64",
+            "float64"
+          ],
+          "values_and_index_sha256": "1c585c5bc11474645a93c71a38baf35bc629314092a4a0e2492486393cbf1f71"
+        },
+        "channel_summary": {
+          "rows": 94,
+          "columns": [
+            "source_code",
+            "destination_code",
+            "sending_country",
+            "receiving_country",
+            "channel_category",
+            "median_total_cost",
+            "observations",
+            "total_quotes",
+            "non_transparent_quotes",
+            "non_transparent_quote_share"
+          ],
+          "dtypes": [
+            "string",
+            "string",
+            "string",
+            "string",
+            "string",
+            "float64",
+            "int64",
+            "int64",
+            "int64",
+            "float64"
+          ],
+          "values_and_index_sha256": "f1fe7266581e74bb245fe245eb8a2c8dbd227a5ca9cf29c6b4430f62a803d2cd"
+        },
+        "provider_details": {
+          "rows": 496,
+          "columns": [
+            "source_code",
+            "destination_code",
+            "sending_country",
+            "receiving_country",
+            "service_id",
+            "provider",
+            "reporting_period",
+            "collection_date",
+            "access_point",
+            "channel_category",
+            "pickup_method",
+            "transparent",
+            "transfer_amount_usd",
+            "transfer_fee",
+            "fee_currency",
+            "exchange_rate_margin",
+            "total_cost_pct"
+          ],
+          "dtypes": [
+            "string",
+            "string",
+            "string",
+            "string",
+            "string",
+            "string",
+            "string",
+            "datetime64[us]",
+            "string",
+            "string",
+            "string",
+            "string",
+            "int64",
+            "float64",
+            "string",
+            "float64",
+            "float64"
+          ],
+          "values_and_index_sha256": "4d883ffbd4c4937828d85154b769733ce8ebc37940ef8197819fa57236818a3b"
+        },
+        "fee_summary": {
+          "rows": 42,
+          "columns": [
+            "source_code",
+            "destination_code",
+            "sending_country",
+            "receiving_country",
+            "fee_currency",
+            "median_transfer_fee",
+            "fee_observations"
+          ],
+          "dtypes": [
+            "string",
+            "string",
+            "string",
+            "string",
+            "string",
+            "float64",
+            "int64"
+          ],
+          "values_and_index_sha256": "66579668ea902bb66a5e5f1fa71a5749a14967704b7788c705a0465e6bc53b8b"
+        },
+        "fx_margin_summary": {
+          "rows": 42,
+          "columns": [
+            "source_code",
+            "destination_code",
+            "sending_country",
+            "receiving_country",
+            "fee_currency",
+            "median_exchange_margin",
+            "fx_margin_observations"
+          ],
+          "dtypes": [
+            "string",
+            "string",
+            "string",
+            "string",
+            "string",
+            "float64",
+            "int64"
+          ],
+          "values_and_index_sha256": "a43e07fc4169db6e2d7e0310eb2c21eb44d72ac67f93cbd077dddcbfa09ecd76"
+        }
+      },
+      "scores": [
+        [
+          "CUB",
+          "0.6666666666666666"
+        ],
+        [
+          "THA",
+          "0.6264367816091952"
+        ],
+        [
+          "GUY",
+          "0.6141215106732348"
+        ],
+        [
+          "IDN",
+          "0.458128078817734"
+        ],
+        [
+          "CPV",
+          "0.45566502463054165"
+        ],
+        [
+          "JAM",
+          "0.4336870026525198"
+        ],
+        [
+          "LBN",
+          "0.41543513957307054"
+        ],
+        [
+          "KEN",
+          "0.3957307060755336"
+        ],
+        [
+          "JOR",
+          "0.37931034482758613"
+        ],
+        [
+          "PAK",
+          "0.3165024630541871"
+        ],
+        [
+          "AFG",
+          "0.314039408866995"
+        ],
+        [
+          "CHN",
+          "0.3037766830870279"
+        ],
+        [
+          "GHA",
+          "0.2873563218390805"
+        ],
+        [
+          "ERI",
+          "0.28694581280788173"
+        ],
+        [
+          "ZAF",
+          "0.27545155993431847"
+        ],
+        [
+          "SOM",
+          "0.26272577996715923"
+        ],
+        [
+          "YEM",
+          "0.26272577996715923"
+        ],
+        [
+          "EGY",
+          "0.24835796387520526"
+        ],
+        [
+          "CRI",
+          "0.24794745484400654"
+        ],
+        [
+          "COL",
+          "0.22906403940886694"
+        ],
+        [
+          "ETH",
+          "0.22167487684729062"
+        ],
+        [
+          "BRA",
+          "0.21182266009852213"
+        ],
+        [
+          "GTM",
+          "0.21100164203612476"
+        ],
+        [
+          "HTI",
+          "0.2011494252873563"
+        ],
+        [
+          "LBR",
+          "0.2011494252873563"
+        ],
+        [
+          "NPL",
+          "0.19293924466338258"
+        ],
+        [
+          "ARM",
+          "0.180623973727422"
+        ],
+        [
+          "DOM",
+          "0.180623973727422"
+        ],
+        [
+          "UKR",
+          "0.180623973727422"
+        ],
+        [
+          "MEX",
+          "0.17374005305039786"
+        ],
+        [
+          "SSD",
+          "0.138752052545156"
+        ],
+        [
+          "PHL",
+          "0.13300492610837436"
+        ],
+        [
+          "BGD",
+          "0.13054187192118222"
+        ],
+        [
+          "PER",
+          "0.11740558292282434"
+        ],
+        [
+          "SLV",
+          "0.09852216748768473"
+        ],
+        [
+          "NIC",
+          "0.09852216748768473"
+        ],
+        [
+          "PAN",
+          "0.09852216748768473"
+        ],
+        [
+          "VNM",
+          "0.09852216748768473"
+        ],
+        [
+          "HND",
+          "0.09523809523809523"
+        ],
+        [
+          "NGA",
+          "0.09154351395730706"
+        ],
+        [
+          "ECU",
+          "0.036945812807881784"
+        ],
+        [
+          "IND",
+          "0.0"
+        ]
+      ]
+    },
+    {
+      "periods": [
+        "2025_3Q"
+      ],
+      "countries": [],
+      "amount": 200,
+      "frames": {
+        "corridor_summary": {
+          "rows": 42,
+          "columns": [
+            "source_code",
+            "destination_code",
+            "sending_country",
+            "receiving_country",
+            "median_total_cost",
+            "observations",
+            "total_quotes",
+            "non_transparent_quotes",
+            "non_transparent_quote_share",
+            "relevance_rating",
+            "relevance_rationale",
+            "relevance_evidence_source",
+            "relevance_evidence_date",
+            "cost_normalized",
+            "transparency_normalized",
+            "relevance_normalized",
+            "cost_weight",
+            "transparency_weight",
+            "relevance_weight",
+            "campaign_priority_score",
+            "unscored_reasons"
+          ],
+          "dtypes": [
+            "string",
+            "string",
+            "string",
+            "string",
+            "float64",
+            "int64",
+            "int64",
+            "int64",
+            "float64",
+            "float64",
+            "string",
+            "string",
+            "datetime64[s]",
+            "float64",
+            "float64",
+            "float64",
+            "float64",
+            "float64",
+            "float64",
+            "float64",
+            "object"
+          ],
+          "values_and_index_sha256": "ce846d2658c631f31f4233fcc2cdb12da8c5649bb523be3299aa3ac06b545f5f"
+        },
+        "period_summary": {
+          "rows": 42,
+          "columns": [
+            "source_code",
+            "destination_code",
+            "sending_country",
+            "receiving_country",
+            "reporting_period",
+            "period_start",
+            "median_total_cost",
+            "observations",
+            "total_quotes",
+            "non_transparent_quotes",
+            "non_transparent_quote_share"
+          ],
+          "dtypes": [
+            "string",
+            "string",
+            "string",
+            "string",
+            "string",
+            "datetime64[us]",
+            "float64",
+            "int64",
+            "int64",
+            "int64",
+            "float64"
+          ],
+          "values_and_index_sha256": "100b25a5bdf3f3e9dd49d0cdb573cadd4bc02a551e0c58de1d50fb5569f0d503"
+        },
+        "channel_summary": {
+          "rows": 95,
+          "columns": [
+            "source_code",
+            "destination_code",
+            "sending_country",
+            "receiving_country",
+            "channel_category",
+            "median_total_cost",
+            "observations",
+            "total_quotes",
+            "non_transparent_quotes",
+            "non_transparent_quote_share"
+          ],
+          "dtypes": [
+            "string",
+            "string",
+            "string",
+            "string",
+            "string",
+            "float64",
+            "int64",
+            "int64",
+            "int64",
+            "float64"
+          ],
+          "values_and_index_sha256": "69007feac5aa8192cabaee917ff461cf692c6fb3f7415205db0dd76abeae70cd"
+        },
+        "provider_details": {
+          "rows": 1010,
+          "columns": [
+            "source_code",
+            "destination_code",
+            "sending_country",
+            "receiving_country",
+            "service_id",
+            "provider",
+            "reporting_period",
+            "collection_date",
+            "access_point",
+            "channel_category",
+            "pickup_method",
+            "transparent",
+            "transfer_amount_usd",
+            "transfer_fee",
+            "fee_currency",
+            "exchange_rate_margin",
+            "total_cost_pct"
+          ],
+          "dtypes": [
+            "string",
+            "string",
+            "string",
+            "string",
+            "string",
+            "string",
+            "string",
+            "datetime64[us]",
+            "string",
+            "string",
+            "string",
+            "string",
+            "int64",
+            "float64",
+            "string",
+            "float64",
+            "float64"
+          ],
+          "values_and_index_sha256": "bb410ae6b786df9bfb6c2b15e0946e2e822c3f845b30aef915e91ca781444689"
+        },
+        "fee_summary": {
+          "rows": 42,
+          "columns": [
+            "source_code",
+            "destination_code",
+            "sending_country",
+            "receiving_country",
+            "fee_currency",
+            "median_transfer_fee",
+            "fee_observations"
+          ],
+          "dtypes": [
+            "string",
+            "string",
+            "string",
+            "string",
+            "string",
+            "float64",
+            "int64"
+          ],
+          "values_and_index_sha256": "db0e0e82891dc662781e7c5b46975950315bfd92656ca9f9afdd29291525c7c2"
+        },
+        "fx_margin_summary": {
+          "rows": 42,
+          "columns": [
+            "source_code",
+            "destination_code",
+            "sending_country",
+            "receiving_country",
+            "fee_currency",
+            "median_exchange_margin",
+            "fx_margin_observations"
+          ],
+          "dtypes": [
+            "string",
+            "string",
+            "string",
+            "string",
+            "string",
+            "float64",
+            "int64"
+          ],
+          "values_and_index_sha256": "8389f1781cdd1bed96819a1185220c4ed37c2736d156f46ab33bf5644f6baf4e"
+        }
+      },
+      "scores": [
+        [
+          "AFG",
+          "0.6666666666666666"
+        ],
+        [
+          "CUB",
+          "0.5495706479313036"
+        ],
+        [
+          "BGD",
+          "0.526151444184231"
+        ],
+        [
+          "GUY",
+          "0.5079365079365079"
+        ],
+        [
+          "ARM",
+          "0.46630236794171226"
+        ],
+        [
+          "ERI",
+          "0.4610981004423627"
+        ],
+        [
+          "LBN",
+          "0.41946396044756695"
+        ],
+        [
+          "JAM",
+          "0.4048920114493886"
+        ],
+        [
+          "THA",
+          "0.37054384595368206"
+        ],
+        [
+          "LBR",
+          "0.3674212854540724"
+        ],
+        [
+          "SOM",
+          "0.3674212854540724"
+        ],
+        [
+          "VNM",
+          "0.3476450689565443"
+        ],
+        [
+          "CRI",
+          "0.3309914129586261"
+        ],
+        [
+          "CPV",
+          "0.3153786104605777"
+        ],
+        [
+          "IDN",
+          "0.31225604996096795"
+        ],
+        [
+          "JOR",
+          "0.3101743429612282"
+        ],
+        [
+          "EGY",
+          "0.2903981264637002"
+        ],
+        [
+          "HTI",
+          "0.263335935467083"
+        ],
+        [
+          "ZAF",
+          "0.25813166796773357"
+        ],
+        [
+          "BRA",
+          "0.25188654696851415"
+        ],
+        [
+          "NPL",
+          "0.2253447827218319"
+        ],
+        [
+          "MEX",
+          "0.20973198022378342"
+        ],
+        [
+          "KEN",
+          "0.2092115534738486"
+        ],
+        [
+          "GHA",
+          "0.1956804579755399"
+        ],
+        [
+          "COL",
+          "0.18735362997658073"
+        ],
+        [
+          "DOM",
+          "0.16965912047879256"
+        ],
+        [
+          "PER",
+          "0.15925058548009366"
+        ],
+        [
+          "SSD",
+          "0.15925058548009366"
+        ],
+        [
+          "GTM",
+          "0.15664845173041894"
+        ],
+        [
+          "NIC",
+          "0.156128024980484"
+        ],
+        [
+          "PHL",
+          "0.15508717148061407"
+        ],
+        [
+          "HND",
+          "0.1415560759823055"
+        ],
+        [
+          "CHN",
+          "0.11345303148581837"
+        ],
+        [
+          "UKR",
+          "0.10981004423627372"
+        ],
+        [
+          "ECU",
+          "0.08118657298985166"
+        ],
+        [
+          "SLV",
+          "0.05932864949258391"
+        ],
+        [
+          "ETH",
+          "0.05516523549310433"
+        ],
+        [
+          "PAN",
+          "0.05516523549310433"
+        ],
+        [
+          "YEM",
+          "0.05516523549310433"
+        ],
+        [
+          "IND",
+          "0.029143897996356992"
+        ],
+        [
+          "PAK",
+          "0.016653655997918262"
+        ],
+        [
+          "NGA",
+          "0.0"
+        ]
+      ]
+    },
+    {
+      "periods": [
+        "2025_3Q"
+      ],
+      "countries": [
+        "PHL"
+      ],
+      "amount": 500,
+      "frames": {
+        "corridor_summary": {
+          "rows": 1,
+          "columns": [
+            "source_code",
+            "destination_code",
+            "sending_country",
+            "receiving_country",
+            "median_total_cost",
+            "observations",
+            "total_quotes",
+            "non_transparent_quotes",
+            "non_transparent_quote_share",
+            "relevance_rating",
+            "relevance_rationale",
+            "relevance_evidence_source",
+            "relevance_evidence_date",
+            "cost_normalized",
+            "transparency_normalized",
+            "relevance_normalized",
+            "cost_weight",
+            "transparency_weight",
+            "relevance_weight",
+            "campaign_priority_score",
+            "unscored_reasons"
+          ],
+          "dtypes": [
+            "string",
+            "string",
+            "string",
+            "string",
+            "float64",
+            "int64",
+            "int64",
+            "int64",
+            "float64",
+            "float64",
+            "string",
+            "string",
+            "datetime64[s]",
+            "float64",
+            "float64",
+            "float64",
+            "float64",
+            "float64",
+            "float64",
+            "float64",
+            "object"
+          ],
+          "values_and_index_sha256": "a8f62656139bf32b1243a84351a1b159d1eb2b2b7d4074f888695faeab43a53a"
+        },
+        "period_summary": {
+          "rows": 1,
+          "columns": [
+            "source_code",
+            "destination_code",
+            "sending_country",
+            "receiving_country",
+            "reporting_period",
+            "period_start",
+            "median_total_cost",
+            "observations",
+            "total_quotes",
+            "non_transparent_quotes",
+            "non_transparent_quote_share"
+          ],
+          "dtypes": [
+            "string",
+            "string",
+            "string",
+            "string",
+            "string",
+            "datetime64[us]",
+            "float64",
+            "int64",
+            "int64",
+            "int64",
+            "float64"
+          ],
+          "values_and_index_sha256": "e9e5e6237ea7bd181fe3438d9e2714a6d32ebabd5946c05a2bd983c67abf8b64"
+        },
+        "channel_summary": {
+          "rows": 3,
+          "columns": [
+            "source_code",
+            "destination_code",
+            "sending_country",
+            "receiving_country",
+            "channel_category",
+            "median_total_cost",
+            "observations",
+            "total_quotes",
+            "non_transparent_quotes",
+            "non_transparent_quote_share"
+          ],
+          "dtypes": [
+            "string",
+            "string",
+            "string",
+            "string",
+            "string",
+            "float64",
+            "int64",
+            "int64",
+            "int64",
+            "float64"
+          ],
+          "values_and_index_sha256": "645e4f3b4249cbce45e0a424d0390e945119ea508a8cceb54711f51f29fcd68f"
+        },
+        "provider_details": {
+          "rows": 58,
+          "columns": [
+            "source_code",
+            "destination_code",
+            "sending_country",
+            "receiving_country",
+            "service_id",
+            "provider",
+            "reporting_period",
+            "collection_date",
+            "access_point",
+            "channel_category",
+            "pickup_method",
+            "transparent",
+            "transfer_amount_usd",
+            "transfer_fee",
+            "fee_currency",
+            "exchange_rate_margin",
+            "total_cost_pct"
+          ],
+          "dtypes": [
+            "string",
+            "string",
+            "string",
+            "string",
+            "string",
+            "string",
+            "string",
+            "datetime64[us]",
+            "string",
+            "string",
+            "string",
+            "string",
+            "int64",
+            "float64",
+            "string",
+            "float64",
+            "float64"
+          ],
+          "values_and_index_sha256": "62f0b480350d81d2ef594937af12253fd2ccb91c919a1e80b68bfe3737255c0f"
+        },
+        "fee_summary": {
+          "rows": 1,
+          "columns": [
+            "source_code",
+            "destination_code",
+            "sending_country",
+            "receiving_country",
+            "fee_currency",
+            "median_transfer_fee",
+            "fee_observations"
+          ],
+          "dtypes": [
+            "string",
+            "string",
+            "string",
+            "string",
+            "string",
+            "float64",
+            "int64"
+          ],
+          "values_and_index_sha256": "aff8126c6162c15e2eb2ab4928d6c92f986da187699f4870c0a006413d359f79"
+        },
+        "fx_margin_summary": {
+          "rows": 1,
+          "columns": [
+            "source_code",
+            "destination_code",
+            "sending_country",
+            "receiving_country",
+            "fee_currency",
+            "median_exchange_margin",
+            "fx_margin_observations"
+          ],
+          "dtypes": [
+            "string",
+            "string",
+            "string",
+            "string",
+            "string",
+            "float64",
+            "int64"
+          ],
+          "values_and_index_sha256": "cedb688b5817215f0c064715753c7fa30e8160e97d4f68316d61f21cb8bdc055"
+        }
+      },
+      "scores": [
+        [
+          "PHL",
+          "0.18867924528301885"
+        ]
+      ]
+    }
+  ]
+}

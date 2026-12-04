@@ -1,0 +1,42 @@
+........................................................................ [ 29%]
+........................................................................ [ 58%]
+........................................................................ [ 87%]
+.............................F.                                          [100%]
+================================== FAILURES ===================================
+_______________ test_visible_lists_beside_table_and_cost_chart ________________
+
+quotes =   id   period source_code  ... corridor period_start           corridor_label
+0  0  2024_1Q         USA  ...   USAMEX ...ed States to India
+5  5  2024_2Q         USA  ...   USAIND   2024-04-01   United States to India
+
+[6 rows x 44 columns]
+prep = PreparationMetadata(report_schema_version=1, source_filename='fixture.xlsx', source_sha256='00000000000000000000000000...amp('2026-01-01 00:00:00+0000', tz='UTC'), validation_summary=('fixture',), change_summary=(), preparation_warnings=())
+
+    def test_visible_lists_beside_table_and_cost_chart(quotes, prep):
+        app = app_for(quotes, prep)
+        app.multiselect(key='destinations').set_value([])
+        app.multiselect(key='periods').set_value([])
+        app.button(key='update').click().run()
+        assert_clean(app)
+        comparison, quarters = app.tabs[0], app.tabs[1]
+        ranking_text = '\n'.join(item.value for item in comparison.warning)
+        trend_text = '\n'.join(item.value for item in quarters.warning)
+        assert 'Mexico: 3 eligible cost quotes' in ranking_text
+        assert 'India: 2 eligible cost quotes' in ranking_text
+        assert 'Mexico: 2024 Q1 (2), 2024 Q2 (1)' in trend_text
+        assert 'India: 2024 Q1 (2)' in trend_text
+>       assert trend_text.count('Treat quarterly medians based on 1–5 eligible cost quotes cautiously') == 1
+E       AssertionError: assert 4 == 1
+E        +  where 4 = <built-in method count of str object at 0x0000022AC679D7E0>('Treat quarterly medians based on 1–5 eligible cost quotes cautiously')
+E        +    where <built-in method count of str object at 0x0000022AC679D7E0> = 'Treat quarterly medians based on 1–5 eligible cost quotes cautiously; this rule does not establish statistical reliab...Q1 (2)\n- Mexico: 2024 Q1 (2), 2024 Q2 (1)\n\nNo eligible cost quotes; no median is available for:\nIndia: 2024 Q2 (0)'.count
+
+tests\test_small_sample_cautions.py:80: AssertionError
+---------------------------- Captured stderr call -----------------------------
+2026-12-04 12:38:33.217 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-04 12:38:33.219 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+------------------------------ Captured log call ------------------------------
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:508 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+WARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:508 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+=========================== short test summary info ===========================
+FAILED tests/test_small_sample_cautions.py::test_visible_lists_beside_table_and_cost_chart
+1 failed, 246 passed in 84.89s (0:01:24)
