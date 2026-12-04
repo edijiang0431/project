@@ -1,3 +1,5 @@
+> Superseded current status: the e09b2d0 documentation build is complete (53/7pages), source/PDF content and page locators checked, all pages visually inspected. Austin records; Edison reviews/integrates. See [current handoff](FINAL-LIVE-HANDOFF.md). The remainder is historical evidence, not current pending-build instructions.
+
 > Current status: e09b2d0 is verified live; affected figures are refreshed. This file retains historical implementation/build evidence. Follow [FINAL-LIVE-HANDOFF.md](FINAL-LIVE-HANDOFF.md) for current video/PDF gates. Existing PDFs remain unchanged and out of sync.
 
 # Local presentation candidate: deployment, recording and document handoff

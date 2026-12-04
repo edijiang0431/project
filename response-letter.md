@@ -1,6 +1,6 @@
 # Response to the professor’s RemitRight LA feedback
 
-> **Live presentation verified; final media/PDF assembly pending.** The editable sources describe the verified e09b2d0 public release. The existing 50-page validation.pdf and seven-page response-letter.pdf remain unchanged baseline PDFs and are temporarily out of sync with Markdown. Edison is preparing a replacement demo; the original demo.mp4 is preserved. Do not submit this intermediate document set. Regenerate/reconcile/visually inspect both PDFs only after final video information and Markdown are settled; no final ZIP has been created. Numeric report locators below still address the retained baseline and must be regenerated from the final report page map.
+> **Verified live application; final video pending.** This documentation describes recorded deployed release `e09b2d02bf877b47b347573e9a5191694d59f307` and its checked public behavior. Austin is recording the replacement demo; Edison will cross-check, integrate and submit it. The existing root demo.mp4 is historical and must be replaced before submission. No new recording, duration, timestamps or completed playback review are claimed.
 
 <!-- Final report page locators are generated from the report page map; build evidence in documentation/PDF-HANDOFF.md. -->
 
@@ -20,7 +20,7 @@ Evidence: `prof-build-M2/tests/test_recipient_payout.py`; provider schema and HT
 
 Report section: §2.3 and feedback-disposition appendix (R1).
 
-[Report pp. 19–21, 43–45](validation.pdf#page=19) <!-- report-source-pages: 16,17,18,40,41 -->
+[Report pp. 21–23, 46–49](validation.pdf#page=21) <!-- report-source-pages: 16,17,18,40,41 -->
 
 ## R2.1 — Flag results resting on few quotes
 
@@ -35,7 +35,7 @@ Evidence: `test_small_sample_cautions.py`, quarterly regression coverage and sav
 
 Report section: §4.2 and feedback-disposition appendix (R2).
 
-[Report pp. 42, 45–46](validation.pdf#page=42) <!-- report-source-pages: 39,41,42 -->
+[Report pp. 45, 48–49](validation.pdf#page=45) <!-- report-source-pages: 39,41,42 -->
 
 ## R3.1 — Compare a named current tool for the same decision
 
@@ -43,7 +43,7 @@ Report section: §4.2 and feedback-disposition appendix (R2).
 
 Report section: §1.5 and §2.2.
 
-[Report pp. 4, 15–18](validation.pdf#page=4) <!-- report-source-pages: 3,12,13,14,15 -->
+[Report pp. 4–5, 16–20](validation.pdf#page=4) <!-- report-source-pages: 3,12,13,14,15 -->
 
 ## R3.2 — Give supported reasons for unbuilt features
 
@@ -53,7 +53,7 @@ Fixed-profile, paired-basket and company-weighted analyses need appropriate popu
 
 Report section: §1.6.
 
-[Report pp. 4–5](validation.pdf#page=4) <!-- report-source-pages: 3,4 -->
+[Report pp. 4–6](validation.pdf#page=4) <!-- report-source-pages: 3,4 -->
 
 ## R4.1 — Show selections in every case screenshot
 
@@ -63,7 +63,7 @@ Evidence: `report-assets/final-live-e09b2d0/manifest.json`, existing case figure
 
 Report section: Part 2, all five case figures.
 
-[Report pp. 6–28](validation.pdf#page=6) <!-- report-source-pages: 5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,quarter-values-table,quarter-values-figure -->
+[Report pp. 7–31](validation.pdf#page=7) <!-- report-source-pages: 5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,quarter-values-table,quarter-values-figure -->
 
 ## R5.1 — Check main results from the original publisher workbook
 
@@ -78,7 +78,7 @@ This verifies audited calculations, not the factual accuracy of every publisher 
 
 Report section: §3.9 and main-results crosswalk (Appendix A).
 
-[Report pp. 35–38, 47–50](validation.pdf#page=35) <!-- report-source-pages: 32,33,34,35,43,44,45 -->
+[Report pp. 38–41, 50–53](validation.pdf#page=38) <!-- report-source-pages: 32,33,34,35,43,44,45 -->
 
 ## R6.1 — Show tests catching wrong main results
 
@@ -88,7 +88,7 @@ Evidence: `verification/r6/README.md`, raw mutation/restoration logs and tests. 
 
 Report section: §4.1 and test-change inventory (Appendix B).
 
-[Report pp. 39–41, 49–50](validation.pdf#page=39) <!-- report-source-pages: 36,37,38,45 -->
+[Report pp. 42–44, 52–53](validation.pdf#page=42) <!-- report-source-pages: 36,37,38,45 -->
 
 ## R7.1 — Hardening in all five categories
 
@@ -104,11 +104,11 @@ Evidence: `verification/r7/` and hardening notes.
 
 Report section: §4.2–4.4.
 
-[Report pp. 42–44](validation.pdf#page=42) <!-- report-source-pages: 39,40 -->
+[Report pp. 45–47](validation.pdf#page=45) <!-- report-source-pages: 39,40 -->
 
 ## R8.1 — Final-live decision video
 
-**Historical original retained, approximately 4:44; final live replacement pending Edison.**
+**Historical original retained, approximately 4:44; final live replacement pending Austin’s recording and Edison’s review.**
 
 - **a) Narration/actions:** Independent frame inspection observes readable channel values, the 0.59-percentage-point/USD 1.18 comparison, provider inspection and HTML creation. The supplied narration/screen-review summary identifies key decision passages; it does not itself enumerate every narrated action. Complete action-to-screen coverage is not claimed from that summary alone.
 - **b) User decision and next step:** A separately supplied review of transcribed narration and screen content identifies the user and alternatives, the chosen option at approximately **3:49–3:57**, and the next action at **4:03–4:11**. This is supplied review evidence, distinct from independent visual inspection; no independent coordinator audio review or invented transcript quotation is claimed.
@@ -117,7 +117,7 @@ Evidence: original `demo.mp4`; `documentation/evidence/supplied-video-review.md`
 
 Report section: §4.4.1 and feedback-disposition appendix (R8).
 
-[Report pp. 43–46](validation.pdf#page=43) <!-- report-source-pages: 40,41,42 -->
+[Report pp. 46–49](validation.pdf#page=46) <!-- report-source-pages: 40,41,42 -->
 
 ## R9.1 — Opening readability
 
@@ -131,7 +131,7 @@ Evidence: startup/display/accessibility tests and recorded public observations.
 
 Report section: §4.4 and feedback-disposition appendix (R9).
 
-[Report pp. 43–45](validation.pdf#page=43) <!-- report-source-pages: 40,41 -->
+[Report pp. 46–49](validation.pdf#page=46) <!-- report-source-pages: 40,41 -->
 
 ## R10.1 — Reproducible Elena verification in the hand-in
 
@@ -143,37 +143,37 @@ This is prepared-data case verification, separate from R5 original-workbook veri
 
 Report section: §2.1 verification and feedback-disposition appendix (R10).
 
-[Report pp. 12–13, 45](validation.pdf#page=12) <!-- report-source-pages: 9,10,41 -->
+[Report pp. 13–14, 48–49](validation.pdf#page=13) <!-- report-source-pages: 9,10,41 -->
 
 ## O1 — Sender payment, rates and recipient amount
 
 **Current decision: defer the additional payment/rates/proceeds view.** Existing payout and historical cost components remain available. An additional view needs defensible mapping of sender-payment fields, source currency/rate units, selected basket and quoted charges to the amount actually received. A prospective transaction also needs current terms. Existing source fields are not assumed absent, but they must not be conflated or used to invent a recipient amount. This is the team’s current scope decision, not a claim about its original rationale. No new cash-tax calculation or current tax advice is added to historical quotes.
 
-[Report pp. 5, 19–21, 45](validation.pdf#page=5) <!-- report-source-pages: 4,16,17,18,41 -->
+[Report pp. 6, 21–23, 48–49](validation.pdf#page=6) <!-- report-source-pages: 4,16,17,18,41 -->
 
 ## O2 — U.S.-dollar payouts and currency mix
 
 **Current decision: defer payout-currency classification pending defensible source mapping.** Recorded cash/bank payout method does not itself identify currency. Country or a rate of one is not sufficient on its own to classify payout currency. Source fields, definitions and units need an evidenced mapping before a currency split is asserted. The source question remains open; no classification or source correction is claimed implemented.
 
-[Report pp. 5, 46](validation.pdf#page=5) <!-- report-source-pages: 4,42 -->
+[Report pp. 6, 49](validation.pdf#page=6) <!-- report-source-pages: 4,42 -->
 
 ## O3 — Composition changes and pooled reversals
 
 **Existing qualified case analysis retained; built-in diagnostic absent.** Elena’s profile matching and start-period sensitivity are supporting analyses. Pooled dashboard medians describe combined quote rows, not unchanged products. The report’s documented scope distinguishes the matching population from dashboard summaries; CR-11 remains open. No built-in composition/reversal diagnostic, future implementation promise or historical rejection is claimed.
 
-[Report pp. 5, 12–14, 46](validation.pdf#page=5) <!-- report-source-pages: 4,9,10,11,42 -->
+[Report pp. 6, 13–15, 49](validation.pdf#page=6) <!-- report-source-pages: 4,9,10,11,42 -->
 
 ## O4 — Negative costs and unusual reference rates
 
 **Negative-total cautions adopted; reference-rate concern remains open.** Saved app results and HTML retain the count, lowest cost, service ID and quarter while preserving published values. A general rate-outlier or negative-margin-only annotation is not claimed implemented. The earlier reference-rate warning was deliberately removed; investigation is not a verified source correction or complete resolution of O4.
 
-[Report pp. 42–44, 46](validation.pdf#page=42) <!-- report-source-pages: 39,40,42 -->
+[Report pp. 45–47, 49](validation.pdf#page=45) <!-- report-source-pages: 39,40,42 -->
 
 ## O5 — Firm breadth and concentration
 
 **Raw-name evidence retained; app enhancement absent.** Provider inspection and the IFAD case expose recorded provider names and supporting counts. The app does not consolidate parent companies/brand aliases or add a largest-firm-share panel. A company-weighted result needs an ownership map and a justified weighting rule; sample composition is not market share. CR-14 remains open.
 
-[Report pp. 5, 26–27, 46](validation.pdf#page=5) <!-- report-source-pages: 4,23,24,42 -->
+[Report pp. 6, 28–29, 49](validation.pdf#page=6) <!-- report-source-pages: 4,23,24,42 -->
 
 ## O6 — Score interpretation
 
@@ -185,19 +185,19 @@ This bounds the finding. The deployed publication remedy addresses the demonstra
 
 Evidence: component/default-weight implementation; `documentation/evidence/combined-score-evidence.json`; existing original-source ledger.
 
-[Report pp. 2–4, 26, 33, 46](validation.pdf#page=2) <!-- report-source-pages: 2,3,23,30,42 -->
+[Report pp. 2–5, 28–29, 36–37, 49](validation.pdf#page=2) <!-- report-source-pages: 2,3,23,30,42 -->
 
 ## O7 — Same-quote baskets
 
 **Existing paired case analysis retained; built-in paired panel absent.** Lea compares 57 matched records: 50 favor two larger transfers, six tie, one favors five smaller transfers, with a median paired advantage of USD 13.10 under historical repeated-price assumptions. Separate pooled medians use different eligible populations and give USD 11.00. These are distinct results, not interchangeable switching savings. The report documents that population/assumption difference; CR-12 remains open.
 
-[Report pp. 5, 22–25, 34, 46, 48](validation.pdf#page=5) <!-- report-source-pages: 4,19,20,21,22,31,42,44 -->
+[Report pp. 6, 24–27, 37, 49, 51](validation.pdf#page=6) <!-- report-source-pages: 4,19,20,21,22,31,42,44 -->
 
 ## O8 — Large Los Angeles communities outside RPW coverage
 
 **Current decision: retain the documented coverage limitation and defer the app notice.** The ACS context includes Korea, Iran and Taiwan, while the prepared RPW U.S.-origin corridor coverage does not. ACS population cannot supply the missing price observations or establish remittance participation, low need or low cost. No integrated app notice or inferred price for these corridors is claimed.
 
-[Report pp. 46](validation.pdf#page=46) <!-- report-source-pages: 42 -->
+[Report pp. 49](validation.pdf#page=49) <!-- report-source-pages: 42 -->
 
 ## O9 — Encoding and video length
 
@@ -210,9 +210,9 @@ uv run pytest -q --basetemp ../../pytest-temp
 
 For a POSIX shell, set `export PYTHONUTF8=1` before the same pytest command. The new full-suite run and both encoding-mode checks were on Windows; a fresh POSIX or genuine GBK-default host run is not claimed. The explicit arguments now repair the five reads themselves; the environment setting is retained for consistency. No export-generation fix, universal portability guarantee or rubric-compliance guarantee is implied. The prior 220-pass/91.30-second run remains a separate pre-repair record.
 
-The original approximately 4:44 recording is retained as historical evidence of the earlier duration response; the final live replacement is pending Edison. supplied narration-review evidence and independent frame observations are described separately under R8. The video bytes remain unchanged.
+The original approximately 4:44 recording is retained as historical evidence of the earlier duration response; the final live replacement is pending Austin’s recording and Edison’s review. Supplied narration-review evidence and independent frame observations are described separately under R8. The video bytes remain unchanged.
 
-[Report pp. 46, 49–50](validation.pdf#page=46) <!-- report-source-pages: 42,45 -->
+[Report pp. 49, 52–53](validation.pdf#page=49) <!-- report-source-pages: 42,45 -->
 
 ## Remaining qualifications
 
@@ -221,14 +221,11 @@ All optional dispositions are recorded as current decisions. The historical late
 The exact CSV/HTML pair originally named in the supplied report remains unlocated; its unsupported pairwise-equality claim is no longer used in the report. The recovered 46×18 CSV/three-row MoneyGram CSV and Mexico/Nepal/Cuba HTMLs support the saved values, payouts, cautions and complete-record scope actually audited, as described in report §4.4. The full CSV’s 828 cells were compared to saved results, not to the missing HTML. Original-source ledgers and the separate recorded verification outputs remain distinguishable from that record. Neither passing tests, historical screenshots nor this letter establishes full feedback completion. Completed fixes and already reconciled optional items are not reopened for confirmation.
 
 
-No independent audio listening was available for any portion of the approximately 4:44 recording. The supplied review covers the stated key passages; a full action log for 0:22–3:49, 3:57–4:03 and 4:11–4:44 is not available, and none of those intervals is declared defective. Recorded e09b2d0 identity and public checks now support the deployed narrow remedy. The original-video review remains historical; Edison’s new recording and continuous audio/action sign-off remain pending.
+No independent audio listening was available for any portion of the approximately 4:44 recording. The supplied review covers the stated key passages; a full action log for 0:22–3:49, 3:57–4:03 and 4:11–4:44 is not available, and none of those intervals is declared defective. Recorded e09b2d0 identity and public checks now support the deployed narrow remedy. The original-video review remains historical; Austin’s new recording and Edison’s continuous audio/action sign-off remain pending.
 
 
 ## Verified public release and final-material handoff
 
 **Verified public release:** `e09b2d02bf877b47b347573e9a5191694d59f307`. Fresh default Mexico / 2025 Q3 / USD 200 results appear automatically (4.485%, 46 eligible of 46). Standard semantic cell text, numeric sorting, provider pagination 25 + 21 without overlap, “MoneyGram 2025 Q3” search 3/46, stale-setting export blocking and Update recovery to USD 500 (3.040%, 45/46) were observed. Mexico negative-cost, Cuba four-quote and Nepal 100.33% cautions remain. All-corridor 2017 Q1 retains combined-score publication with varying disclosure. Actual CSVs contain 46 original-order, 46 sorted and 3 filtered rows; complete HTMLs contain 46 Mexico, 4 Cuba, 31 Nepal and 496 all-2017-Q1 rows despite view-only search. Saved-ID/order/cost/payout comparisons report zero failures. See [live evidence](documentation/evidence/deployment-e09b2d0/README.md). This is accessibility-tree/keyboard inspection, not actual screen-reader testing or new original-workbook verification.
 
-Existing R5/R6/R10 evidence remains valid for unchanged calculations/inputs; no expensive source or mutation replay was repeated. The approved candidate full suite passed 247 tests in 87.33 seconds. The original demo and both PDFs remain unchanged; historical screenshot assets remain retained. Edison’s recording/review, final PDF rebuild/visual review and page reconciliation remain pending. See [handoff](documentation/FINAL-LIVE-HANDOFF.md).
-
-
-Approved candidate final correct-code test result: **247 passed in 87.33 seconds**, after the recorded quarterly-warning duplication correction. The prior 220-pass encoding/release records are historical, not this run. No original-workbook or numerical mutation replay was needed for unchanged calculations.
+Existing R5/R6/R10 evidence remains valid for unchanged calculations/inputs; no expensive source or mutation replay was repeated. The approved candidate full suite passed 247 tests in 87.33 seconds. The historical original demo and screenshot assets remain retained. Both PDFs are rebuilt from their editable sources, with report locators reconciled. Austin’s recording and Edison’s final review/integration remain pending. See [handoff](documentation/FINAL-LIVE-HANDOFF.md).

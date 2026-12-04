@@ -11,6 +11,11 @@ From repository root, in the existing project environment: `python -B documentat
 The log is byte-identical to the supplied original. The status record preserves the initial delayed-update investigation; later fields supersede that initial observation. No cause of the hosting delay is asserted. No subsequent owner reboot is claimed as an agent action.
 
 
-## Pre-PDF documentation preflight
+## Historical pre-PDF documentation preflight —53ff678
 
 `python -B documentation/evidence/deployment-e09b2d0/pre_pdf_preflight.py` uses the separate document-tool environment (Mistune and Pillow), not changed application dependencies. It checks local links/exact filename case, all 11 required/nine optional headings, all 20 locator source-marker sets, 11 figure hashes/dimensions, build-script syntax and protected tracked files. Its output is [pre-pdf-checks.json](pre-pdf-checks.json). It intentionally does not compare stale PDFs with revised Markdown or claim a final PDF build.
+
+
+## Final document build
+
+The historical pre-PDF unchanged-PDF assertion is intentionally superseded by the authorized final build. Current evidence: [document checks](../../final-document-checks.json), [build verification](../../final-build-verification.json) and [current handoff](../../FINAL-LIVE-HANDOFF.md). PDFs now match their editable sources; the historical original demo is preserved pending Austin/Edison.

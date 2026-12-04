@@ -6,7 +6,7 @@
 
 # RemitRight LA Validation
 
-> **Live presentation verified; final media/PDF assembly pending.** The editable sources describe the verified e09b2d0 public release. The existing 50-page validation.pdf and seven-page response-letter.pdf remain unchanged baseline PDFs and are temporarily out of sync with Markdown. Edison is preparing a replacement demo; the original demo.mp4 is preserved. Do not submit this intermediate document set. Regenerate/reconcile/visually inspect both PDFs only after final video information and Markdown are settled; no final ZIP has been created.
+> **Verified live application; final video pending.** This documentation describes recorded deployed release `e09b2d02bf877b47b347573e9a5191694d59f307` and its checked public behavior. Austin is recording the replacement demo; Edison will cross-check, integrate and submit it. The existing root demo.mp4 is historical and must be replaced before submission. No new recording, duration, timestamps or completed playback review are claimed.
 
 ## Introduction
 
@@ -19,6 +19,8 @@ The app uses prepared U.S.-origin service quotes from the World Bank's Remittanc
 **Version and capture scope.** The public app was verified at `e09b2d02bf877b47b347573e9a5191694d59f307`. The historical numerical baseline 57465d4, logging-only 7dbb343 and test-only UTF-8 repair retain their separate evidence. This release changes score publication and table presentation, preserving full-precision calculations, weights, data and dependencies. December 4 final-live case figures below replace affected grid/companion screenshots; original images remain retained as historical assets. Unchanged supporting figures retain their original dates.
 
 The [supplied original startup log](documentation/evidence/deployment-e09b2d0/streamlit-log-20261204T210733Z-original.txt) identifies the public app, watched `feature/mvp-change-requests` branch and `prof-build-M2/streamlit_app.py` entrypoint. New startup: December 4, 2026, 21:06:39 UTC (13:06:39 PST); server start: 21:07:02.493 UTC. Its final untimestamped runtime line records `e09b2d02bf877b47b347573e9a5191694d59f307`. No later deployment appears in this log. The 21:07:33.935Z filename is export metadata, not the exact SHA-line time or proof of an indefinitely later state. Earlier 7dbb343 entries and the [earlier configuration capture](documentation/evidence/deployment-2026-12-04/README.md) remain historical evidence. Public behavior and actual downloads were checked separately after the new startup; identity is not inferred solely from visible features.
+
+The [historical numerical-source commit][ref-007] and its [release README][ref-005] remain supporting records; the [watched application source][ref-006] is a repository locator rather than independent runtime identity evidence.
 
 The live provenance panel reports prepared-data SHA-256 fe8d6f2921450494ca27ff9503e50e1d24f53934af1bc4bddb02566bac205910 and original-workbook SHA-256 f1d7265b1856d61812c158d3d03fae686dbff58735deabe016a6bfe23482d2a8, consistent with the checked release files and R5 input. A matching reported fingerprint is useful consistency evidence, not an independent inspection of every hosted file.
 
@@ -46,7 +48,7 @@ For a workshop question, separate Internet-only, Counter-only, Mixed and Other/u
 
 Researchers also need to challenge a summary. Provider search, sorting and filters expose dates, service identifiers and known or unavailable cost components. They help inspect which records support a result, particularly a high-cost corridor with few quotes, as in the IFAD case. View filters do not recalculate the corridor analysis or remove records from the complete briefing. Service matching, paired-basket calculations and additional composition summaries therefore remain separate work or open requests. Quote inspection is evidence access, not a substitute for those analyses. [Provider-view][ref-024] [implementation][ref-025]; [IFAD research-priority case][ref-026]
 
-**Local standard tables.** The candidate replaces the affected numeric grids with the existing formatted semantic tables. Sorting uses original numeric/date values, ties remain stable and missing values stay last. Each 25-row page identifies the range and total. Explicit CSV controls download the complete current view across pages with full precision; copying cells copies formatted text. Provider search changes that CSV scope, not complete saved HTML. Native grid menus/header sorting/fullscreen are replaced by explicit controls. This is locally checked presentation, not a final-live claim.
+**Standard semantic tables.** The deployed release replaces the affected numeric grids with the existing formatted semantic tables. Sorting uses original numeric/date values, ties remain stable and missing values stay last. Each 25-row page identifies the range and total. Explicit CSV controls download the complete current view across pages with full precision; copying cells copies formatted text. Provider search changes that CSV scope, not complete saved HTML. Native grid menus/header sorting/fullscreen are replaced by explicit controls. Public accessibility-tree, keyboard and download checks confirm this presentation; no actual screen-reader test is claimed.
 
 ## 1.4 Use inspectable scores and optional population context
 
@@ -64,7 +66,7 @@ Mexico is an illustrative opening corridor, USD 200 is a publisher-defined baske
 
 **A combined score can add no second signal.** In 2025 Q3 all 1,010 matching quotes across the 42 corridors are transparent, so the disclosure term is zero and score order is exactly median-cost order. The formula is calculated correctly, but adds no disclosure evidence for that selection. Other supported historical selections contain nonzero disclosure shares: the original-source check for Mexico in 2017 Q1 finds one flagged quote among 26. Read-only prepared-data checks for 2017 Q1 and 2021 Q1 also show that varying disclosure can change combined ranking order; those diagnostic comparisons are not a new original-workbook verification or priority recommendation. Neither choosing another period nor explaining the formula eliminates the rubric's concern about a combined score determined by one input. We therefore keep actual costs, counts and component definitions visible and interpret the latest-quarter ranking as historical price evidence, not independently corroborated corridor priority.
 
-<!-- source-page: 3 -->
+<!-- source-page: 3 flow -->
 
 [Data dictionary: transparent][ref-028]; [disclosure calculation][ref-029]; [shared-reference implementation][ref-030]
 
@@ -640,7 +642,7 @@ Does the number measure what Ana cares about? Partly. Median cost identifies exp
 
 For this latest-quarter selection, the zero disclosure component gives no second independent reason for the corridor order. Section1.4 distinguishes correct internal arithmetic from conditional suppression and its remaining scope limits. The final-live figures show descriptive cost order without a redundant combined Score; this does not validate the weights or guarantee rubric compliance.
 
-<!-- source-page: 24 -->
+<!-- source-page: 24 flow -->
 
 Who is in the rows, and who is not? Each row is a sampled service quote, not a customer, transaction or independent provider. The prepared-CSV check found six Afghanistan quotes: MoneyGram (3), Western Union (2) and Walmart2World (1). More quotes in Bangladesh do not establish more users or greater need. These summaries are not weighted by actual use and do not show all recipients' circumstances.
 
@@ -792,7 +794,7 @@ Non-transparent, missing or non-USD fee components remain unknown/unavailable; t
 
 ## 3.6 Relative cost and the two score modes
 
-**Internal calculation versus publication.** The numerical checks below retain the unchanged internal formula. The Cost & disclosure value 0.209732 is historical/live-baseline and internal arithmetic evidence; it is not published as a combined result by the remedied local selection. Community-mode publication is unchanged. Source ledger comparisons remain valid and are not relabeled as new source-workbook runs.
+**Internal calculation versus publication.** The numerical checks below retain the unchanged internal formula. The Cost & disclosure value 0.209732 is historical/live-baseline and internal arithmetic evidence; it is not published as a combined result by the verified deployed selection. Community-mode publication is unchanged. Source ledger comparisons remain valid and are not relabeled as new source-workbook runs.
 
 Relative cost is (corridor median - reference minimum) / (reference maximum - reference minimum). The reference uses **all** **available USA-origin corridors for the selected periods and basket**, before filtering the countries displayed. It is not recalculated using only the visible shortlist. With fewer than two valid reference corridors it is unavailable; with equal reference medians it is zero, which does not mean free transfers.
 
@@ -807,7 +809,7 @@ These are unitless weighted indices, not cost percentages, probabilities or prov
 
 For ACS evidence, we checked the saved official [Census ACS 2024 five-year Table B05006, Los Angeles County][ref-088]. The source describes **2020–2024**, not a single 2024 census count. Mexico's country-of-birth estimate is **1,141,433**, with a **90% margin of**
 
-<!-- source-page: 31 -->
+<!-- source-page: 31 flow -->
 
 **error of ±9,233**; the county foreign-born total is **3,279,681**. The app's 0–5 rating is 5 × country estimate / county total, then divided by five in scoring. The normalized input is therefore **0.348031714**, or **34.803171%**. This checks the arithmetic of a project-defined population proxy, not the validity of population as a measure of remittance need.
 
@@ -1035,7 +1037,7 @@ The physical pair originally named in the supplied report was not recovered from
 
 ### 4.4.1 Demo evidence checklist
 
-Edison is preparing the final live recording; no new recording or review is claimed complete. The following checklist covers only the preserved historical original, approximately 4:44.47. The table distinguishes separately supplied narration/screen-review evidence from re-inspection of saved frames attributed to that recording. It is not a new continuous playback or independent audio transcript.
+Austin is preparing the final live recording; Edison will cross-check and integrate it; no new recording or review is claimed complete. The following checklist covers only the preserved historical original, approximately 4:44.47. The table distinguishes separately supplied narration/screen-review evidence from re-inspection of saved frames attributed to that recording. It is not a new continuous playback or independent audio transcript.
 
 | Time (approx.) | Check and supported evidence | Remaining qualification |
 |---|---|---|
@@ -1065,7 +1067,7 @@ Twenty-eight saved frames at 5 + 10n seconds (n = 0…27) were re-inspected. No 
 | R5 Original workbook | Recorded 24,149 comparisons passed across the audited groups. Part 3 shows the original source, reproduction command, outputs and side-by-side results. The committed ledger independently reconciled in the extracted release. The original-workbook computation is the recorded R5 archive run. |
 | R6 Fault detection | Part 4 maps deliberate calculation failures to the 13 result groups, including the separate quarterly median test. The historical focused run recorded 47 passes. The historical release suite recorded 220 passes; the current presentation candidate recorded 247 passes in 87.33 seconds. |
 | R7 Hardening | All five categories have recorded local evidence in Part 4. Part 4 includes measured repair evidence, unresolved publisher limitations and hosted CSV/HTML parity. |
-| R8 Decision video | Edison’s final public-release recording and complete audio/action review remain pending. The original approximately 4:44 recording is preserved as historical evidence. A supplied narration/screen review identifies the user and alternatives, chosen option at 3:49–3:57 and next action at 4:03–4:11. Independent visual inspection is distinct from supplied audio/transcript review; a summary of key passages alone does not enumerate every narrated action. The earlier 6:36 recording is historical. |
+| R8 Decision video | Austin’s final public-release recording and Edison’s complete audio/action review remain pending. The original approximately 4:44 recording is preserved as historical evidence. A supplied narration/screen review identifies the user and alternatives, chosen option at 3:49–3:57 and next action at 4:03–4:11. Independent visual inspection is distinct from supplied audio/transcript review; a summary of key passages alone does not enumerate every narrated action. The earlier 6:36 recording is historical. |
 | R9 Opening readability | Automatic startup and readable headers remain. The deployed release replaces affected numeric grids with standard semantic tables and explicit full-precision current-view CSVs. Public accessibility-tree checks confirm formatted cells; actual screen-reader testing is not claimed. See the local test record, current public evidence and final-live handoff. |
 | R10 ZIP portability | Elena’s script ran successfully again from the release archive and verified the bundled prepared input. Part 2 gives the bundled-file command. |
 
@@ -1075,7 +1077,7 @@ Twenty-eight saved frames at 5 + 10n seconds (n = 0…27) were re-inspected. No 
 
 **O1 current scope decision (December 4).** Defer the additional payment/rates/proceeds view. Existing payout and cost components remain available; an additional view needs defensible mapping of payment fields, currency/rate units, selected basket and quoted charges, with current terms needed for prospective recipient amounts. This is a current decision, not a claim about the team’s historical rationale.
 
-<!-- source-page: 42 -->
+<!-- source-page: 42 flow -->
 
 | Optional item | What the supplied implementation and report support |
 | --- | --- |
@@ -1083,12 +1085,12 @@ Twenty-eight saved frames at 5 + 10n seconds (n = 0…27) were re-inspected. No 
 | O3 Changing quote composition and pooled reversals | Pooled results describe the combined sample. Elena's case tests composition and start-date sensitivity separately. No built-in composition or reversal diagnostic was found. |
 | O4 Negative costs and benchmark anomalies | Integrated negative-total cautions carry through to HTML. A general rate-outlier or negative-margin-only annotation was not established. Retain published values while investigating rate units. |
 | O5 Firm concentration | Provider evidence and the IFAD case expose raw names and counts. The integrated app has no parent-company grouping or largest-firm-share result. |
-| O6 Score interpretation | Current decision: retain the explanation and defer additional scenario/ceiling UI; the subsequently authorized local publication guard withholds the redundant result under the narrow rule in Section 1.4. Disclosure is zero in the latest-quarter case but varies and can affect ranks in other checked historical selections. That does not eliminate the rubric risk. Browser behavior after typing an out-of-range weight such as 1.5 remains explicitly unverified, not fixed or reproduced. |
+| O6 Score interpretation | Current decision: retain the explanation and defer additional scenario/ceiling UI; the subsequently authorized publication guard withholds the redundant result under the narrow rule in Section 1.4. Disclosure is zero in the latest-quarter case but varies and can affect ranks in other checked historical selections. That does not eliminate the rubric risk. Browser behavior after typing an out-of-range weight such as 1.5 remains explicitly unverified, not fixed or reproduced. |
 | O7 Identical baskets | Lea compares 57 matched quote records separately. The app still displays separate basket runs and marks unavailable costs. |
 | O8 Unsurveyed LA communities | Current decision: retain the documented coverage limitation and defer the app notice. The ACS labels include Korea, Iran and Taiwan, but RPW U.S.-origin coverage excludes those corridors. ACS population cannot fill missing price surveys or establish remittance activity or need. No app notice is claimed implemented. |
 | O9 Text encoding and video | Subsequently authorized test-only repair: five reads in test_integration.py (three), test_acs_evidence.py (one) and test_mvp_requests.py (one) now explicitly decode UTF-8, matching the unchanged export writer. Fresh candidate 5c4543b: cp1252 5/5, UTF-8 5/5; full suite 220 passed in 92.36 seconds. Assertions/expected values unchanged. Earlier UTF-8-only results remain historical; this is not an export-generation repair or a portability/rubric guarantee. |
 
-The Introduction cites the fresh owner log and separate e09b2d0 public checks. The original approximately4:44 video remains historical and unchanged; Edison’s final live replacement and its continuous audio/action review are pending. The supplied original-video review remains separately credited, not relabeled as review of a new recording.
+The Introduction cites the fresh owner log and separate e09b2d0 public checks. The original approximately4:44 video remains historical and unchanged; Austin’s final live replacement and Edison’s continuous audio/action review are pending. The supplied original-video review remains separately credited, not relabeled as review of a new recording.
 
 **Verified execution instructions (Windows PowerShell).** From `prof-build-M2`:
 
@@ -1405,15 +1407,11 @@ Section4.4 now relies only on the recovered CSV/HTML checks in their actual scop
 
 ## Presentation-release addendum — e09b2d0
 
-**Live presentation verified; final media/PDF assembly pending.** The editable sources describe the verified e09b2d0 public release. The existing 50-page validation.pdf and seven-page response-letter.pdf remain unchanged baseline PDFs and are temporarily out of sync with Markdown. Edison is preparing a replacement demo; the original demo.mp4 is preserved. Do not submit this intermediate document set. Regenerate/reconcile/visually inspect both PDFs only after final video information and Markdown are settled; no final ZIP has been created.
-
-**Verified public release:** `e09b2d02bf877b47b347573e9a5191694d59f307`. Fresh default Mexico / 2025 Q3 / USD 200 results appear automatically (4.485%, 46 eligible of 46). Standard semantic cell text, numeric sorting, provider pagination 25 + 21 without overlap, “MoneyGram 2025 Q3” search 3/46, stale-setting export blocking and Update recovery to USD 500 (3.040%, 45/46) were observed. Mexico negative-cost, Cuba four-quote and Nepal 100.33% cautions remain. All-corridor 2017 Q1 retains combined-score publication with varying disclosure. Actual CSVs contain 46 original-order, 46 sorted and 3 filtered rows; complete HTMLs contain 46 Mexico, 4 Cuba, 31 Nepal and 496 all-2017-Q1 rows despite view-only search. Saved-ID/order/cost/payout comparisons report zero failures. See [live evidence](documentation/evidence/deployment-e09b2d0/README.md). This is accessibility-tree/keyboard inspection, not actual screen-reader testing or new original-workbook verification.
-
 Six representative selections preserve all six internal result frames exactly, including order, index, types and full-precision scores, against a disposable e3592d7 export. The prepared fingerprint remains unchanged. The downloaded local Mexico/Cuba/Nepal/2017-Q1 briefings and full/filtered provider CSVs have their actual values, scope and hashes recorded. This is output consistency verification, not a repeated original-source R5 run. Existing source-number and numerical mutation evidence remains attributed to unchanged calculations; publication policy and table routing have separate regressions.
 
 The first full suite found duplicated quarterly caution lists after the table-route change (246 passed, one failed). The implementation was corrected to keep the full grouped caution once beside the chart, retain separate zero-eligible information, and associate all quarterly tables through an explicit reference. The original small-sample regression was preserved. The existing accessibility-table test now additionally asserts the single grouped warning, absence of zero IDs in warnings, separate zero information and explicit table association. The verification record gives actual final results and all commands.
 
-Appendix A numerical score values remain internal formula checks where publication is withheld; the latest-quarter shortlist is a sampled-cost order. All source claims, unresolved publisher conventions and current-price limits remain. Final-live identity and affected screenshot replacements are complete. Edison’s new video, report/letter regeneration and final page reconciliation remain pending. No universal rubric-compliance guarantee is made.
+Appendix A numerical score values remain internal formula checks where publication is withheld; the latest-quarter shortlist is a sampled-cost order. All source claims, unresolved publisher conventions and current-price limits remain. Final-live identity and affected screenshot replacements are complete. Austin’s final video and Edison’s cross-check/integration remain pending. Report/letter page references are reconciled to this documentation build. No universal rubric-compliance guarantee is made.
 
 
 Approved candidate final correct-code test result: **247 passed in 87.33 seconds**, after the recorded quarterly-warning duplication correction. The prior 220-pass encoding/release records are historical, not this run. No original-workbook or numerical mutation replay was needed for unchanged calculations.

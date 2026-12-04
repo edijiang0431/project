@@ -1,0 +1,13 @@
+{
+  "unchanged_body_match": {},
+  "changed_bodies": [
+    "page-1.jpg",
+    "page-2.jpg",
+    "page-3.jpg",
+    "page-4.jpg",
+    "page-5.jpg",
+    "page-6.jpg",
+    "page-7.jpg"
+  ],
+  "method": "Pixel comparison of 90dpi Poppler JPEG render excluding bottom70pixels/page-number footer; all initial pages visually reviewed."
+}

@@ -6,145 +6,152 @@
     ],
     "2": [
       2,
-      3
-    ],
-    "3": [
+      3,
       4
     ],
-    "4": [
+    "3": [
+      4,
       5
     ],
-    "5": [
+    "4": [
       6
     ],
-    "6": [
+    "5": [
       7
     ],
-    "7": [
+    "6": [
       8
     ],
-    "8": [
+    "7": [
       9
     ],
-    "quarter-values-table": [
+    "8": [
       10
     ],
-    "quarter-values-figure": [
+    "quarter-values-table": [
       11
     ],
-    "9": [
+    "quarter-values-figure": [
       12
     ],
-    "10": [
+    "9": [
       13
     ],
-    "11": [
+    "10": [
       14
     ],
-    "12": [
+    "11": [
       15
     ],
-    "13": [
+    "12": [
       16
     ],
-    "14": [
+    "13": [
       17,
       18
     ],
-    "15": [
-      18
-    ],
-    "16": [
-      19
-    ],
-    "17": [
+    "14": [
+      19,
       20
     ],
-    "18": [
+    "15": [
+      20
+    ],
+    "16": [
       21
     ],
-    "19": [
+    "17": [
       22
     ],
-    "20": [
+    "18": [
       23
     ],
-    "21": [
+    "19": [
       24
     ],
-    "22": [
+    "20": [
       25
     ],
-    "23": [
+    "21": [
       26
     ],
-    "24": [
+    "22": [
       27
     ],
-    "25": [
-      28
-    ],
-    "26": [
+    "23": [
+      28,
       29
     ],
-    "27": [
-      30
+    "24": [
+      29
     ],
-    "28": [
+    "25": [
+      30,
       31
     ],
-    "29": [
+    "26": [
       32
     ],
-    "30": [
+    "27": [
       33
     ],
-    "31": [
+    "28": [
       34
     ],
-    "32": [
+    "29": [
       35
     ],
-    "33": [
-      36
-    ],
-    "34": [
+    "30": [
+      36,
       37
     ],
-    "35": [
+    "31": [
+      37
+    ],
+    "32": [
       38
     ],
-    "36": [
+    "33": [
       39
     ],
-    "37": [
+    "34": [
       40
     ],
-    "38": [
+    "35": [
       41
     ],
-    "39": [
+    "36": [
       42
     ],
-    "40": [
-      43,
+    "37": [
+      43
+    ],
+    "38": [
       44
     ],
-    "41": [
+    "39": [
       45
     ],
-    "42": [
-      46
-    ],
-    "43": [
+    "40": [
+      46,
       47
     ],
+    "41": [
+      48,
+      49
+    ],
+    "42": [
+      49
+    ],
+    "43": [
+      50
+    ],
     "44": [
-      48
+      51
     ],
     "45": [
-      49,
-      50
+      52,
+      53
     ]
   },
   "headings": {
@@ -155,10 +162,10 @@
       1
     ],
     "1. Design": [
-      1
+      2
     ],
     "1.1 A research workflow for outreach and education": [
-      1
+      2
     ],
     "1.2 Define the comparison before interpreting it": [
       2
@@ -173,160 +180,163 @@
       4
     ],
     "1.6 Documented scope choices and unfinished work": [
-      4
+      5
     ],
     "2. Cases": [
-      6
+      7
     ],
     "2.1 Elena - illustrative NCLC consumer advocate": [
-      6
+      7
     ],
     "Case: Elena - what historical remittance-cost claims can an advocacy briefing support?": [
-      6
+      7
     ],
     "1. The person and the decision": [
-      6,
-      15,
-      19,
-      22,
-      26
+      7,
+      16,
+      21,
+      24,
+      28
     ],
     "2. Their real situation and alternatives": [
-      6,
-      15,
-      19,
-      22
+      7,
+      16,
+      21,
+      24
     ],
     "3. The app in use": [
-      7,
-      15,
-      19,
-      22,
-      26
+      8,
+      16,
+      21,
+      24,
+      28
     ],
     "Quarterly values and coverage: Mexico, USD 200": [
-      10
+      11
     ],
     "4. Reading the result for their decision": [
-      12,
-      17,
-      21,
-      25
-    ],
-    "5. The verdict: prove or break": [
-      14,
-      17,
-      21,
+      13,
+      19,
+      23,
       27
     ],
+    "5. The verdict: prove or break": [
+      15,
+      19,
+      23,
+      29
+    ],
     "CR-11: Show quarterly service composition beside historical trends": [
-      14
+      15
     ],
     "2.2 Ana - illustrative CHIRLA outreach researcher": [
-      15
+      16
     ],
     "Ana&#x27;s Mexico remittance workshop": [
-      15
+      16
     ],
     "2.3 Ana - fictional sender needing cash pickup": [
-      19
+      21
     ],
     "Ana: choosing a USD 200 cash-pickup transfer to Mexico": [
-      19
+      21
     ],
     "2.4 Lea - transfer schedule": [
-      22
+      24
     ],
     "Lea’s case: Five transfers or two?": [
-      22
+      24
     ],
     "5. The verdict: break": [
-      25
+      27
     ],
     "2.5 Ana - illustrative IFAD project officer": [
-      26
+      28
     ],
     "Choosing one corridor for further research": [
-      26
+      28
     ],
     "2. Her real situation and alternatives": [
-      26
+      28
     ],
     "4. Reading the result for her decision": [
-      26
+      28
     ],
     "3. Results": [
-      29
+      32
     ],
     "3.1 Data, method and evidence": [
-      29
+      32
     ],
     "3.2 Counts, eligibility and median total cost": [
-      29
+      32
     ],
     "3.3 Channel comparison and dollar difference": [
-      32
+      35
     ],
     "3.4 Quarterly trends, coverage and sample composition": [
-      32
+      35
     ],
     "3.5 Fees, FX margins and service-level dollars": [
-      33
-    ],
-    "3.6 Relative cost and the two score modes": [
-      33
-    ],
-    "3.7 Checking the Philippines schedule comparison": [
-      34
-    ],
-    "3.8 Results, reconciliation and limits": [
-      34
-    ],
-    "3.9 Original-workbook verification (R5)": [
-      35
-    ],
-    "Main results and definitions": [
-      35
-    ],
-    "Original source and reproducible command": [
-      35
-    ],
-    "Original and application results": [
       36
     ],
-    "Recorded runs and added case checks": [
+    "3.6 Relative cost and the two score modes": [
+      36
+    ],
+    "3.7 Checking the Philippines schedule comparison": [
       37
     ],
-    "4. Tests and hardening": [
+    "3.8 Results, reconciliation and limits": [
+      37
+    ],
+    "3.9 Original-workbook verification (R5)": [
+      38
+    ],
+    "Main results and definitions": [
+      38
+    ],
+    "Original source and reproducible command": [
+      38
+    ],
+    "Original and application results": [
       39
     ],
-    "4.1 Regression runs and deliberate calculation faults": [
+    "Recorded runs and added case checks": [
       40
     ],
-    "4.2 Hardening findings": [
+    "4. Tests and hardening": [
       42
     ],
-    "4.3 Release tests and original-source evidence": [
+    "4.1 Regression runs and deliberate calculation faults": [
       43
     ],
-    "4.4 Public app and export comparison": [
-      43
-    ],
-    "4.4.1 Demo evidence checklist": [
-      44
-    ],
-    "Appendix. Professor feedback disposition": [
+    "4.2 Hardening findings": [
       45
     ],
-    "Appendix A. Main results verification crosswalk": [
-      47,
+    "4.3 Release tests and original-source evidence": [
+      46
+    ],
+    "4.4 Public app and export comparison": [
+      46
+    ],
+    "4.4.1 Demo evidence checklist": [
+      47
+    ],
+    "Appendix. Professor feedback disposition": [
       48
     ],
+    "Appendix A. Main results verification crosswalk": [
+      50,
+      51
+    ],
     "Appendix B. Test changes since the MVP": [
-      49
+      52
     ],
     "Test-only encoding repair verification": [
-      49
+      52
+    ],
+    "Presentation-release addendum — e09b2d0": [
+      53
     ]
   },
   "actual_page_sources": {
@@ -334,52 +344,55 @@
     "2": "2",
     "3": "2",
     "4": "3",
-    "5": "4",
-    "6": "5",
-    "7": "6",
-    "8": "7",
-    "9": "8",
-    "10": "quarter-values-table",
-    "11": "quarter-values-figure",
-    "12": "9",
-    "13": "10",
-    "14": "11",
-    "15": "12",
-    "16": "13",
-    "17": "14",
-    "18": "15",
-    "19": "16",
-    "20": "17",
-    "21": "18",
-    "22": "19",
-    "23": "20",
-    "24": "21",
-    "25": "22",
-    "26": "23",
-    "27": "24",
-    "28": "25",
-    "29": "26",
-    "30": "27",
-    "31": "28",
-    "32": "29",
-    "33": "30",
-    "34": "31",
-    "35": "32",
-    "36": "33",
-    "37": "34",
-    "38": "35",
-    "39": "36",
-    "40": "37",
-    "41": "38",
-    "42": "39",
-    "43": "40",
-    "44": "40",
-    "45": "41",
-    "46": "42",
-    "47": "43",
-    "48": "44",
-    "49": "45",
-    "50": "45"
+    "5": "3",
+    "6": "4",
+    "7": "5",
+    "8": "6",
+    "9": "7",
+    "10": "8",
+    "11": "quarter-values-table",
+    "12": "quarter-values-figure",
+    "13": "9",
+    "14": "10",
+    "15": "11",
+    "16": "12",
+    "17": "13",
+    "18": "13",
+    "19": "14",
+    "20": "15",
+    "21": "16",
+    "22": "17",
+    "23": "18",
+    "24": "19",
+    "25": "20",
+    "26": "21",
+    "27": "22",
+    "28": "23",
+    "29": "24",
+    "30": "25",
+    "31": "25",
+    "32": "26",
+    "33": "27",
+    "34": "28",
+    "35": "29",
+    "36": "30",
+    "37": "31",
+    "38": "32",
+    "39": "33",
+    "40": "34",
+    "41": "35",
+    "42": "36",
+    "43": "37",
+    "44": "38",
+    "45": "39",
+    "46": "40",
+    "47": "40",
+    "48": "41",
+    "49": "42",
+    "50": "43",
+    "51": "44",
+    "52": "45",
+    "53": "45"
   },
   "fonts": {
     "Body": "C:\\Windows\\Fonts\\calibri.ttf",
